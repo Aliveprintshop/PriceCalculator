@@ -1122,6 +1122,16 @@ root.AliveEngine={
       /* The ready date the customer was shown, so the dashboard's due date
          matches it exactly (departments, closed days, busy mode). */
       due_date: /^\d{4}-\d{2}-\d{2}$/.test(ctx.dueDate || '') ? ctx.dueDate : undefined,
+      /* Ship-by date, service, transit days and the delivery date the
+         customer was promised (28 Nov 2026). The Worker keeps it in
+         raw_payload; the dashboard and the confirmation email read it back. */
+      delivery: ctx.delivery && typeof ctx.delivery === 'object' ? {
+        service: String(ctx.delivery.service || '').slice(0, 80),
+        ship_by: /^\d{4}-\d{2}-\d{2}$/.test(ctx.delivery.ship_by || '') ? ctx.delivery.ship_by : null,
+        transit_days: +ctx.delivery.transit_days > 0 ? Math.round(+ctx.delivery.transit_days) : null,
+        arrive_by: /^\d{4}-\d{2}-\d{2}$/.test(ctx.delivery.arrive_by || '') ? ctx.delivery.arrive_by : null,
+        zip: ctx.delivery.zip ? String(ctx.delivery.zip).slice(0, 10) : null
+      } : undefined,
       /* What the 7-day (x1.15) or 5-day (x1.25) multiplier added. Rush has
          never been a line item — it is folded into every unit price — so the
          shop could see "Super Rush" on an order but never how much of the
@@ -1932,6 +1942,21 @@ function keyDateRow(){
     else { k = 'Ships'; d = readyDate(S.rush); note = '<div class="keynote">Add your address to see your delivery date.</div>'; }
   }
   return '<div class="row due key"><span>' + k + '</span><b>' + esc(fmtDate(d)) + '</b></div>' + note;
+}
+/* What the order record keeps about delivery (28 Nov 2026): the same facts the
+   key date row shows the customer, so the dashboard and the confirmation email
+   promise exactly what checkout promised. */
+function deliveryForRecord(){
+  var ship = ymd(readyDate(S.rush));
+  if(S.ship === 'pickup') return {service:'Pickup at the shop', ship_by:ship, transit_days:0, arrive_by:ship, zip:null};
+  var up = shipUpgrade(), days = up ? up.days : groundDays();
+  return {
+    service: up ? ('FedEx ' + (up.name || 'air')) : 'FedEx Ground · Free Shipping',
+    ship_by: ship,
+    transit_days: days || null,
+    arrive_by: (validZip(S.form.zip) && days) ? ymd(arriveDate(days)) : null,
+    zip: validZip(S.form.zip) ? String(S.form.zip).slice(0, 5) : null
+  };
 }
 function arriveDate(days){ var d = readyDate(S.rush); for(var i = 0; i < (days || 0); i++) d = nextBizDay(d); return d; }
 function shipInfo(){
@@ -3205,6 +3230,7 @@ function submit(){
           shipping: {method: S.ship === 'pickup' ? 'pickup' : 'ship'},
           turnaround: S.rush,                            /* std | rush | super */
           dueDate: ymd(readyDate(S.rush)),
+          delivery: deliveryForRecord(),                 /* ship-by, service, transit, promised date */
           orderRef: ref,                                 /* one row per cart, not per attempt */
           rushFee: S.rush === 'std' ? 0 : rushExtra(S.rush),
           discount: tt.off,                              /* the Stripe-level promo */
