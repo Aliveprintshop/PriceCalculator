@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T20:19:14Z",
+ "generated_at": "2026-12-01T05:01:47Z",
  "source": "OTTO CAP public catalog",
  "product_count": 6,
  "products": [
@@ -10,7 +10,7 @@
    "category": "Caps",
    "subcategory": "Baseball Caps",
    "description": "Worn by the Best, Loved by All – The Most Popular Mid Profile Hat Our most popular 5 panel mid profile hat, trusted by brands worldwide and a true staple in modern headwear. Structured and refined, it offers a balanced silhouette that is both modern and timeless. The seamless front panel provides an ideal surface for precise decoration, letting artwork stand out. Built to last, this is the cap brands return to again and again. Key Product Features Cotton Blend Twill - Combines breathable comfort, long-lasting durability, and a soft feel Mid Profile - Our most popular profile, designed for a contoured fit Structured Front Panel - Full buckram construction delivers a firm, defined shape that holds its form Plastic Snap - Premium durable closure for a secure fit and easy adjustment Thinner / Value Sweatband - A cost-effective and lightweight fit",
-   "case_price": 9.7,
+   "case_price": 10.0,
    "case_sale_price": null,
    "sale_start_date": null,
    "sale_end_date": null,
@@ -793,23 +793,6 @@
      }
     },
     {
-     "name": "Khaki/Brown/Light Olive",
-     "code": "320734",
-     "hex": "#5D503A",
-     "otto_sku": "31-069-320734-A",
-     "images": {
-      "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-320734-F.medium.jpg",
-      "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-320734-B.medium.jpg",
-      "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-320734-F.medium.jpg",
-      "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-320734-B.medium.jpg",
-      "side_model": null,
-      "gallery": [
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-320734-FB.medium.jpg",
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-320734-I.medium.jpg"
-      ]
-     }
-    },
-    {
      "name": "Khaki/Dark Green",
      "code": "3217",
      "hex": "#B29A76",
@@ -840,6 +823,23 @@
       "gallery": [
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-501650-FB.medium.jpg",
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-501650-I.medium.jpg"
+      ]
+     }
+    },
+    {
+     "name": "Pink/Natural",
+     "code": "5031",
+     "hex": "#F3DAB2",
+     "otto_sku": "31-069-5031-A",
+     "images": {
+      "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-5031-F.medium.jpg",
+      "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-5031-B.medium.jpg",
+      "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-5031-F.medium.jpg",
+      "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-5031-B.medium.jpg",
+      "side_model": null,
+      "gallery": [
+       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-5031-FB.medium.jpg",
+       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-5031-I.medium.jpg"
       ]
      }
     },
@@ -1270,7 +1270,7 @@
    "category": "Caps",
    "subcategory": "Dad Hats",
    "description": "This is the kind of hat you reach for every day. Garment washed pigment dyed fabric gives it a soft, broken-in feel, while the unstructured crown creates a comfortable, low-profile fit. Finished with a metal press buckle for easy adjustment, it’s a timeless, no-fuss essential. Key Product Features Garment Washed Pigment Dyed Cotton Twill - Soft, worn-in fabric with a vintage look and comfortable feel from day one All-Day Wear - Lightweight and comfortable for daily use, from errands to casual outings Unstructured Soft Crown - Conforms to the head more closely Metal Press Buckle - Durable metal construction with secure press-fit closure Standard Cotton Twill Sweatband - Provides soft, reliable comfort all day long",
-   "case_price": 10.3,
+   "case_price": 10.6,
    "case_sale_price": null,
    "sale_start_date": null,
    "sale_end_date": null,
@@ -1754,7 +1754,7 @@
    "category": "Caps",
    "subcategory": "Trucker Caps",
    "description": "OTTO CAP®'s World Famous Foam Front Trucker Hats The world’s most recognized foam trucker hat. Trusted by brands, worn worldwide, and built to stand out. Designed with its iconic high crown and premium foam front, this cap gives your designs maximum visibility. Finished with a breathable mesh back and ultra-soft terry cloth sweatband, it’s engineered for all-day comfort and built for customization. Key Product Features Premium Non-Toxic Foam - Specially formulated for embroidery and heat transfers, ensuring it stays crinkle-free for precise, vibrant designs Seamless Front Panel - Foam construction paired with durable lining for a refined look and lasting structure 2mm Slim Rope - Subtle rope accent for a stylish finish Mesh Back - Provides enhanced airflow and breathability Plastic Snap - Premium durable closure for a secure fit and easy adjustment Terry Cloth Sweatband - Ultra-soft for ",
-   "case_price": 6.9,
+   "case_price": 7.2,
    "case_sale_price": null,
    "sale_start_date": null,
    "sale_end_date": null,
