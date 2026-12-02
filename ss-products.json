@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-26T23:15:51Z",
+ "generated_at": "2026-12-02T20:27:26Z",
  "source": "S&S Activewear API v2",
  "brands": [
   "Imperial",
   "Independent Trading Co.",
   "Valucap"
  ],
- "product_count": 171,
+ "product_count": 170,
  "products": [
   {
    "style": "1287",
@@ -28,38 +28,6 @@
    ],
    "size_upcharges": {},
    "colors": [
-    {
-     "name": "Black",
-     "code": "50",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100596_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100596_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100596_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       174,
-       983,
-       826,
-       800
-      ],
-      "b": [
-       19,
-       172,
-       983,
-       830,
-       800
-      ]
-     }
-    },
     {
      "name": "Buckthorn Brown/ Black/ Stone",
      "code": "60",
@@ -93,38 +61,6 @@
      }
     },
     {
-     "name": "Camo/ Black",
-     "code": "98",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100597_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100597_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100597_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       174,
-       983,
-       826,
-       800
-      ],
-      "b": [
-       17,
-       170,
-       983,
-       830,
-       800
-      ]
-     }
-    },
-    {
      "name": "Royal/ Nantucket/ Grey",
      "code": "75",
      "hex": "#374158",
@@ -151,38 +87,6 @@
        19,
        170,
        981,
-       830,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Stone/ Moss/ Charcoal",
-     "code": "24",
-     "hex": "#C7B99D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100600_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100600_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100600_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       175,
-       981,
-       826,
-       800
-      ],
-      "b": [
-       17,
-       170,
-       983,
        830,
        800
       ]
@@ -998,38 +902,6 @@
        348,
        983,
        652,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Orange",
-     "code": "66",
-     "hex": "#EA733D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/112033_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/112033_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/112033_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       323,
-       981,
-       677,
-       800
-      ],
-      "b": [
-       19,
-       345,
-       981,
-       657,
        800
       ]
      }
@@ -3557,38 +3429,6 @@
        800
       ]
      }
-    },
-    {
-     "name": "White/ Navy",
-     "code": "10",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100595_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100595_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100595_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       162,
-       981,
-       840,
-       800
-      ],
-      "b": [
-       19,
-       201,
-       983,
-       799,
-       800
-      ]
-     }
     }
    ],
    "source": "ss",
@@ -4624,36 +4464,6 @@
    ],
    "size_upcharges": {},
    "colors": [
-    {
-     "name": "Ash",
-     "code": "02",
-     "hex": "#DCDDDB",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/107167_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/107167_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       133,
-       28,
-       875,
-       964,
-       800
-      ],
-      "b": [
-       125,
-       28,
-       867,
-       964,
-       800
-      ]
-     }
-    },
     {
      "name": "Avocado",
      "code": "54",
@@ -7501,7 +7311,7 @@
     {
      "name": "Floral Mist",
      "code": "13",
-     "hex": "#FFFFFF",
+     "hex": "#CCCCCC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/100649_f_fl.jpg",
@@ -7598,7 +7408,7 @@
     {
      "name": "Green Floral",
      "code": "14",
-     "hex": "#FFFFFF",
+     "hex": "#CCCCCC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/100650_f_fl.jpg",
@@ -7631,7 +7441,7 @@
     {
      "name": "Hawaiin Biome",
      "code": "99",
-     "hex": "#FFFFFF",
+     "hex": "#CCCCCC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97214_f_fl.jpg",
@@ -7664,7 +7474,7 @@
     {
      "name": "Hawaiin Sky",
      "code": "11",
-     "hex": "#FFFFFF",
+     "hex": "#CCCCCC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97216_f_fl.jpg",
@@ -10554,38 +10364,6 @@
      }
     },
     {
-     "name": "Cardinal Red",
-     "code": "70",
-     "hex": "#8A1B33",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111721_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111721_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/111721_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       67,
-       983,
-       933,
-       800
-      ],
-      "b": [
-       19,
-       135,
-       983,
-       865,
-       800
-      ]
-     }
-    },
-    {
      "name": "Charcoal",
      "code": "59",
      "hex": "#4D464D",
@@ -10645,38 +10423,6 @@
        144,
        981,
        862,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Grass Green",
-     "code": "17",
-     "hex": "#008000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111724_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111724_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/111724_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       67,
-       981,
-       935,
-       800
-      ],
-      "b": [
-       19,
-       141,
-       983,
-       860,
        800
       ]
      }
@@ -10906,38 +10652,6 @@
      }
     },
     {
-     "name": "Orange",
-     "code": "66",
-     "hex": "#E25D3E",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111732_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111732_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/111732_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       67,
-       981,
-       933,
-       800
-      ],
-      "b": [
-       19,
-       145,
-       981,
-       857,
-       800
-      ]
-     }
-    },
-    {
      "name": "Pumpkin",
      "code": "13",
      "hex": "#963821",
@@ -11061,38 +10775,6 @@
        145,
        977,
        850,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Sunshine Yellow",
-     "code": "16",
-     "hex": "#F3EA5D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111737_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111737_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/111737_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       21,
-       68,
-       981,
-       933,
-       800
-      ],
-      "b": [
-       19,
-       138,
-       981,
-       864,
        800
       ]
      }
@@ -12433,7 +12115,7 @@
     {
      "name": "Grey Bone Fish",
      "code": "11",
-     "hex": "#FFFFFF",
+     "hex": "#CCCCCC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97221_f_fl.jpg",
@@ -12522,102 +12204,6 @@
        194,
        981,
        806,
-       800
-      ]
-     }
-    },
-    {
-     "name": "White Skulls",
-     "code": "14",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/97228_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/97228_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/97228_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       146,
-       981,
-       855,
-       800
-      ],
-      "b": [
-       19,
-       184,
-       981,
-       816,
-       800
-      ]
-     }
-    },
-    {
-     "name": "White Stars",
-     "code": "15",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/97229_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/97229_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/97229_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       157,
-       981,
-       843,
-       800
-      ],
-      "b": [
-       19,
-       187,
-       983,
-       813,
-       800
-      ]
-     }
-    },
-    {
-     "name": "White Tropical",
-     "code": "16",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/97230_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/97230_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/97230_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       160,
-       981,
-       843,
-       800
-      ],
-      "b": [
-       19,
-       197,
-       983,
-       803,
        800
       ]
      }
@@ -18775,40 +18361,6 @@
     "2XL": 3.0
    },
    "colors": [
-    {
-     "name": "Black",
-     "code": "50",
-     "hex": "#1B1D1E",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/50455_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/50455_b_fl.jpg",
-      "front_model": "https://cdn.ssactivewear.com/Images/ModelColor/50455_omf_fl.jpg",
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/ModelColor/50455_omb_fl.jpg",
-       "https://cdn.ssactivewear.com/Images/ModelColor/50455_oms_fl.jpg",
-       "https://cdn.ssactivewear.com/Images/Color/50455_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       82,
-       38,
-       918,
-       964,
-       800
-      ],
-      "b": [
-       70,
-       36,
-       930,
-       966,
-       800
-      ]
-     }
-    },
     {
      "name": "Charcoal Heather",
      "code": "09",
@@ -26989,36 +26541,6 @@
      }
     },
     {
-     "name": "Polka Dot",
-     "code": "13",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/94599_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/94599_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       19,
-       148,
-       983,
-       852,
-       800
-      ],
-      "b": [
-       19,
-       148,
-       983,
-       852,
-       800
-      ]
-     }
-    },
-    {
      "name": "Tiger Camo",
      "code": "12",
      "hex": "#000000",
@@ -30296,7 +29818,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139540_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30390,7 +29914,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139542_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30467,6 +29993,36 @@
        50,
        983,
        952,
+       800
+      ]
+     }
+    },
+    {
+     "name": "Desert Duck Camo",
+     "code": "95",
+     "hex": "#AB9381",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn.ssactivewear.com/Images/Color/144340_f_fl.jpg",
+      "back_flat": "https://cdn.ssactivewear.com/Images/Color/144340_b_fl.jpg",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": []
+     },
+     "crop": {
+      "f": [
+       21,
+       89,
+       981,
+       911,
+       800
+      ],
+      "b": [
+       19,
+       89,
+       981,
+       911,
        800
       ]
      }
@@ -30608,7 +30164,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139668_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30638,7 +30196,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139549_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30702,7 +30262,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139550_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30800,7 +30362,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139551_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30864,7 +30428,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139552_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30894,7 +30460,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139553_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30924,7 +30492,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139554_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30954,7 +30524,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139555_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -30984,7 +30556,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139556_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -31014,7 +30588,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139557_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -31044,7 +30620,9 @@
       "front_model": null,
       "back_model": null,
       "side_model": null,
-      "gallery": []
+      "gallery": [
+       "https://cdn.ssactivewear.com/Images/Color/139558_d_fl.jpg"
+      ]
      },
      "crop": {
       "f": [
@@ -45307,38 +44885,6 @@
      }
     },
     {
-     "name": "Orange",
-     "code": "66",
-     "hex": "#E25D3E",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/20178_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/20178_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/20178_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       33,
-       154,
-       977,
-       816,
-       800
-      ],
-      "b": [
-       19,
-       197,
-       983,
-       803,
-       800
-      ]
-     }
-    },
-    {
      "name": "Pink",
      "code": "30",
      "hex": "#C0869B",
@@ -46902,36 +46448,6 @@
      }
     },
     {
-     "name": "Brown",
-     "code": "55",
-     "hex": "#6B4A35",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/20135_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/20135_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       19,
-       177,
-       983,
-       823,
-       800
-      ],
-      "b": [
-       19,
-       182,
-       983,
-       820,
-       800
-      ]
-     }
-    },
-    {
      "name": "Charcoal",
      "code": "09",
      "hex": "#8A9B9E",
@@ -47612,38 +47128,6 @@
      }
     },
     {
-     "name": "Black/ Orange",
-     "code": "50",
-     "hex": "#1B151A",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/20369_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/20369_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/20369_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       23,
-       191,
-       981,
-       857,
-       800
-      ],
-      "b": [
-       19,
-       174,
-       983,
-       826,
-       800
-      ]
-     }
-    },
-    {
      "name": "Black/ White",
      "code": "51",
      "hex": "#1B151A",
@@ -47799,38 +47283,6 @@
        177,
        981,
        825,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Red/ White",
-     "code": "70",
-     "hex": "#EE344B",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/20383_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/20383_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/20383_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       10,
-       119,
-       1000,
-       849,
-       800
-      ],
-      "b": [
-       19,
-       177,
-       981,
-       823,
        800
       ]
      }
@@ -50950,38 +50402,6 @@
      }
     },
     {
-     "name": "Grey/ Navy",
-     "code": "39",
-     "hex": "#747474",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/71016_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/71016_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/71016_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       160,
-       983,
-       842,
-       800
-      ],
-      "b": [
-       19,
-       175,
-       983,
-       825,
-       800
-      ]
-     }
-    },
-    {
      "name": "Kelly",
      "code": "60",
      "hex": "#00774F",
@@ -52190,64 +51610,6 @@
    ],
    "source": "ss",
    "vendor_style": "VC300Y",
-   "spec_sheet": null,
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "VC350",
-   "name": "Valucap Bio-Washed Chino Twill Cap. VC350",
-   "brand": "Valucap",
-   "category": "Caps",
-   "subcategory": "Headwear",
-   "description": "100% cotton bio-washed chino twill. Unstructured, six-panel, low-profile. Pre-curved visor . Sewn eyelets. Hook-and-loop closure.",
-   "case_price": 1.79,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.2,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "OSFA"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Navy",
-     "code": "65",
-     "hex": "#333E59",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/35909_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/35909_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/35909_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       7,
-       159,
-       975,
-       801,
-       800
-      ],
-      "b": [
-       19,
-       189,
-       983,
-       811,
-       800
-      ]
-     }
-    }
-   ],
-   "source": "ss",
-   "vendor_style": "VC350",
    "spec_sheet": null,
    "decoration_spec_sheet": null
   },
