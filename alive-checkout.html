@@ -1566,7 +1566,7 @@ root.addEventListener('click', function(e){
 var CART = {
   K_ITEMS:'alive_cart_items_v1', K_PROMO:'alive_cart_promo_v1',
   _p:function(raw,fb){try{return raw?JSON.parse(raw):fb;}catch(e){return fb;}},
-  getItems:function(){try{return this._p(localStorage.getItem(this.K_ITEMS),[]);}catch(e){return [];}},
+  getItems:function(){try{var a=this._p(localStorage.getItem(this.K_ITEMS),[]);return Array.isArray(a)?a.map(healLayers):a;}catch(e){return [];}},
   setItems:function(v){try{localStorage.setItem(this.K_ITEMS,JSON.stringify(v||[]));}catch(e){}},
   removeItem:function(id){this.setItems(this.getItems().filter(function(it){return it.id!==id;}));},
   getPromo:function(){try{return this._p(localStorage.getItem(this.K_PROMO),null);}catch(e){return null;}},
@@ -2661,6 +2661,21 @@ function upPreview(src){
   SHARE_UP[src].then(function(u){ if(!u) delete SHARE_UP[src]; });   /* failed: try again next share */
   return SHARE_UP[src];
 }
+/* The stored file to draw for one design: the background-removed PNG when the
+   customer removed the background, otherwise the upload itself if it's an image. */
+function artUrlFor(a){
+  if(!a) return '';
+  if(a.bgRemoved && a.editUrl) return a.editUrl;
+  return /\.(png|jpe?g|webp|gif|svg)(\?|$)/i.test(a.url || '') ? a.url : '';
+}
+/* Links made before 4 Dec 2026 carry no layer url. Fill it from the item's
+   saved design, so those old links show the design too. */
+function healLayers(it){
+  var layers = it && it.mock && it.mock.layers; if(!layers) return it;
+  var art = (it.edit && it.edit.art) || {};
+  layers.forEach(function(l){ if(l && !l.url && !l.src){ var u = artUrlFor(art[l.k]); if(u) l.url = u; } });
+  return it;
+}
 function fillShareUrls(){
   var items = CART.getItems(), jobs = [];
   items.forEach(function(it){
@@ -2668,10 +2683,11 @@ function fillShareUrls(){
     var art = (it.edit && it.edit.art) || {};
     layers.forEach(function(l){
       if(!l || l.url) return;
-      var a = art[l.k] || {};
-      if(a.editUrl){ l.url = a.editUrl; return; }
-      if(/^data:/i.test(l.src || '')) jobs.push(upPreview(l.src).then(function(u){ if(u) l.url = u; }));
+      var a = art[l.k] || {}, keep = artUrlFor(a);
+      if(keep && (!a.bgRemoved || a.editUrl)){ l.url = keep; return; }
+      if(/^data:/i.test(l.src || '')) jobs.push(upPreview(l.src).then(function(u){ l.url = u || keep; }));
       else if(/^https?:/i.test(l.src || '')) l.url = l.src;
+      else if(keep) l.url = keep;
     });
   });
   if(!jobs.length) return Promise.resolve(false);
@@ -2701,7 +2717,7 @@ function loadSharedCart(code){
     if(!d || !Array.isArray(d.i)) return;
     var have = CART.getItems(), sig = function(it){ return JSON.stringify([it.style, it.color, it.sizes, it.locations, it.artworkNote, it.frontColors, it.backColors]); };
     var seen = {}; have.forEach(function(it){ seen[sig(it)] = 1; });
-    var add = d.i.filter(function(it){ return it && it.style && !seen[sig(it)]; }).map(function(it){ return Object.assign({}, it, {id:newId()}); });
+    var add = d.i.filter(function(it){ return it && it.style && !seen[sig(it)]; }).map(function(it){ return healLayers(Object.assign({}, it, {id:newId()})); });
     if(add.length) CART.setItems(have.concat(add));
     if(d.p && d.p.code && !CART.getPromo()) CART.setPromo(d.p);
     S.items = CART.getItems(); S.restored = d.i.length;
