@@ -2638,7 +2638,51 @@ function shareItems(){
     if(c.mock) c.mock = Object.assign({}, c.mock, {layers:(c.mock.layers || []).map(function(l){ return Object.assign({}, l, {src:''}); })});
     return c; });
 }
+/* A share link can't carry the artwork itself (a data: preview would blow up
+   the URL), so shareItems() strips `src` and the link relies on each layer's
+   `url`. The product page only fills `url` for a plain PNG/JPG that kept its
+   background, so background-removed designs, PDFs, AI files and the like
+   arrived blank on the other end (Austin, 4 Dec 2026). Before encoding, give
+   every such layer a stored URL: the saved background-removed PNG when there
+   is one, otherwise the preview uploaded once to the artwork store. Uploads
+   are cached per preview, so sharing again costs nothing. */
+var SHARE_UP = {};
+function dataToBlob(d){
+  var m = /^data:([^;,]+)?(;base64)?,(.*)$/i.exec(d || ''); if(!m) return null;
+  var bin = m[2] ? atob(m[3]) : decodeURIComponent(m[3]), b = new Uint8Array(bin.length);
+  for(var i = 0; i < bin.length; i++) b[i] = bin.charCodeAt(i);
+  return new Blob([b], {type:m[1] || 'image/png'});
+}
+function upPreview(src){
+  if(SHARE_UP[src]) return SHARE_UP[src];
+  var blob = dataToBlob(src); if(!blob) return Promise.resolve('');
+  var ext = /svg/.test(blob.type) ? 'svg' : /jpe?g/.test(blob.type) ? 'jpg' : /webp/.test(blob.type) ? 'webp' : 'png';
+  SHARE_UP[src] = ckUploadMock(blob, 'shared-design-preview.' + ext).then(function(j){ return (j && j.url) || ''; });
+  SHARE_UP[src].then(function(u){ if(!u) delete SHARE_UP[src]; });   /* failed: try again next share */
+  return SHARE_UP[src];
+}
+function fillShareUrls(){
+  var items = CART.getItems(), jobs = [];
+  items.forEach(function(it){
+    var layers = it.mock && it.mock.layers; if(!layers) return;
+    var art = (it.edit && it.edit.art) || {};
+    layers.forEach(function(l){
+      if(!l || l.url) return;
+      var a = art[l.k] || {};
+      if(a.editUrl){ l.url = a.editUrl; return; }
+      if(/^data:/i.test(l.src || '')) jobs.push(upPreview(l.src).then(function(u){ if(u) l.url = u; }));
+      else if(/^https?:/i.test(l.src || '')) l.url = l.src;
+    });
+  });
+  if(!jobs.length) return Promise.resolve(false);
+  return Promise.race([Promise.all(jobs), new Promise(function(r){ setTimeout(r, 15000); })]).then(function(){
+    CART.setItems(items); S.items = CART.getItems(); return true;
+  });
+}
 function encodeCart(){
+  return fillShareUrls().catch(function(){}).then(encodeCartNow);
+}
+function encodeCartNow(){
   var raw = new TextEncoder().encode(JSON.stringify({v:1, i:shareItems(), p:CART.getPromo()}));
   if(typeof CompressionStream === 'undefined') return Promise.resolve('j' + b64u(raw));
   return pipe(raw, new CompressionStream('deflate-raw')).then(function(z){ return 'z' + b64u(z); })
@@ -2679,7 +2723,9 @@ function legacyCopy(txt){
 }
 function openShare(){
   var t = totals();
+  var wait = openBox('<div class="tb sharebox" role="dialog" aria-modal="true"><h4>Save or share this cart</h4><p>Making your link…</p></div>', 'tipbox');
   encodeCart().then(function(code){
+    if(wait && wait.parentNode) wait.remove();
     var url = shareUrl(code);
     var subject = 'Custom order from Alive Print Shop — ' + t.pieces + ' pieces';
     var body = 'Here’s the order I put together at Alive Print Shop (' + t.pieces + ' pieces, ' + money(t.total) + ' before shipping and tax). Open the link to see it and check out:\n\n' + url;
@@ -2700,7 +2746,7 @@ function openShare(){
     };
     var nb = box.querySelector('[data-native]');
     if(nb) nb.onclick = function(){ navigator.share({title:subject, text:'My Alive Print Shop order', url:url}).catch(function(){}); };
-  }).catch(function(){ S.err = 'We couldn’t make a link for this cart. Please try again.'; render(); });
+  }).catch(function(){ if(wait && wait.parentNode) wait.remove(); S.err = 'We couldn’t make a link for this cart. Please try again.'; render(); });
 }
 
 
