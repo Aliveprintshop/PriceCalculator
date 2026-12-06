@@ -1,0 +1,37 @@
+name: AS Colour connection test
+
+# Manual only. Does NOT deploy the site and does NOT touch sync.yml / products.json.
+# The summary shows counts and field names only; no prices or keys are printed (this repo is public).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test the AS Colour API
+        env:
+          ASCOLOUR_SUBSCRIPTION_KEY: ${{ secrets.ASCOLOUR_SUBSCRIPTION_KEY }}
+          ASCOLOUR_EMAIL: ${{ secrets.ASCOLOUR_EMAIL }}
+          ASCOLOUR_PASSWORD: ${{ secrets.ASCOLOUR_PASSWORD }}
+          ASC_OUT: ascolour-out
+        run: python ascolour_test.py
+
+      - name: Save the style list (no prices; deleted after 3 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ascolour-test
+          path: ascolour-out/
+          retention-days: 3
+          if-no-files-found: ignore

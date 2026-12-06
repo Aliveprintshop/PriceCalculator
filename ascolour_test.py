@@ -1,0 +1,215 @@
+"""AS Colour connection test (manual GitHub Action: "AS Colour connection test").
+
+Finds out how AS Colour's API answers for our account, so the real sync can be
+built from facts rather than guesses.
+
+  - Secrets (Settings -> Secrets and variables -> Actions):
+      ASCOLOUR_SUBSCRIPTION_KEY  the API / subscription key AS Colour issued
+      ASCOLOUR_EMAIL             the email of the AS Colour wholesale login (optional)
+      ASCOLOUR_PASSWORD          that login's password (optional)
+    The key alone usually opens the catalogue and stock; the email and
+    password unlock our account pricing.
+  - It tries the known AS Colour API hosts and paths and reports, for each,
+    the HTTP status and a count. The public output (run summary + log) shows
+    COUNTS AND FIELD NAMES ONLY: no price values, no keys, no tokens.
+  - The artifact `ascolour-test` (3 days) holds the style list (codes, names,
+    colours, sizes, photo coverage) and which price fields exist. No prices.
+  - Duplicate check against products.json: AS Colour style codes already on
+    the site are listed; the real sync will skip them.
+
+Standard library only.
+"""
+import json, os, re, sys, urllib.error, urllib.parse, urllib.request
+
+OUT = os.environ.get("ASC_OUT", "ascolour-out")
+KEY = os.environ.get("ASCOLOUR_SUBSCRIPTION_KEY", "").strip()
+EMAIL = os.environ.get("ASCOLOUR_EMAIL", "").strip()
+PASSWORD = os.environ.get("ASCOLOUR_PASSWORD", "").strip()
+HOSTS = ["https://api.ascolour.com/v1", "https://api.ascolour.com"]
+PRICEY = re.compile(r"price|cost|rrp|msrp|wholesale|amount", re.I)
+lines = []
+
+
+def say(s=""):
+    print(s)
+    lines.append(s)
+
+
+def finish(code=0):
+    p = os.environ.get("GITHUB_STEP_SUMMARY")
+    if p:
+        with open(p, "a", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
+    sys.exit(code)
+
+
+if not KEY:
+    say("## AS Colour connection test\n\n**Missing secret.** Add `ASCOLOUR_SUBSCRIPTION_KEY` "
+        "(and, if you have them, `ASCOLOUR_EMAIL` and `ASCOLOUR_PASSWORD`) under Settings → "
+        "Secrets and variables → Actions, then run again.")
+    finish(1)
+
+
+def call(url, method="GET", body=None, token=None, key_header="Subscription-Key"):
+    h = {"Accept": "application/json", "User-Agent": "AlivePrintShop-catalog-test", key_header: KEY}
+    if token:
+        h["Authorization"] = "Bearer " + token
+    data = None
+    if body is not None:
+        data = json.dumps(body).encode()
+        h["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=h, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            raw = r.read()
+            try:
+                return r.status, json.loads(raw or b"null")
+            except ValueError:
+                return r.status, None
+    except urllib.error.HTTPError as e:
+        return e.code, None
+    except Exception as e:  # DNS, TLS, timeout
+        return type(e).__name__, None
+
+
+def items_of(j):
+    """The list inside a typical paged answer."""
+    if isinstance(j, list):
+        return j
+    if isinstance(j, dict):
+        for k in ("data", "items", "results", "products", "value", "records"):
+            if isinstance(j.get(k), list):
+                return j[k]
+    return []
+
+
+def fields(rows):
+    seen = []
+    for r in rows[:50]:
+        if isinstance(r, dict):
+            for k in r:
+                if k not in seen:
+                    seen.append(k)
+    return seen
+
+
+def safe_fields(rows):
+    f = fields(rows)
+    return ", ".join(("💲" + k) if PRICEY.search(k) else k for k in f) or "(none)"
+
+
+say("## AS Colour connection test\n")
+say("Secrets present: subscription key ✅, email " + ("✅" if EMAIL else "—") +
+    ", password " + ("✅" if PASSWORD else "—") + "\n")
+
+# 1. Find the host + key header that answers the catalogue.
+base, khdr, colours = None, None, None
+say("### 1. Catalogue access (key only)\n")
+say("| Host | Key header | /catalog/colours |")
+say("|---|---|---|")
+for h in HOSTS:
+    for kh in ("Subscription-Key", "Ocp-Apim-Subscription-Key", "x-api-key"):
+        st, j = call(h + "/catalog/colours", key_header=kh)
+        n = len(items_of(j)) if j is not None else 0
+        say(f"| `{h}` | `{kh}` | {st}" + (f" · {n} colours" if st == 200 else "") + " |")
+        if st == 200 and base is None:
+            base, khdr, colours = h, kh, items_of(j)
+    if base:
+        break
+
+if not base:
+    say("\n**No catalogue answer.** The key may be for another region, not active yet, or the API "
+        "may live at a different address. Send the welcome email/PDF AS Colour gave you (without "
+        "the key) so the right address can be used.")
+    finish(1)
+
+# 2. Login for account pricing (optional).
+token = None
+say("\n### 2. Account login (email + password)\n")
+if EMAIL and PASSWORD:
+    for path in ("/api/authentication", "/authentication", "/auth/login"):
+        st, j = call(base + path, "POST", {"email": EMAIL, "password": PASSWORD}, key_header=khdr)
+        tok = None
+        if isinstance(j, dict):
+            d = j.get("data") if isinstance(j.get("data"), dict) else {}
+            tok = j.get("token") or j.get("accessToken") or j.get("access_token") or d.get("token")
+        say(f"- `POST {path}` → {st}" + (" · token received" if tok else ""))
+        if tok:
+            token = tok
+            break
+    if not token:
+        say("- Login did not return a token. Catalogue and stock can still be built; pricing needs this.")
+else:
+    say("- Skipped (no `ASCOLOUR_EMAIL` / `ASCOLOUR_PASSWORD`).")
+
+# 3. Products (paged).
+say("\n### 3. Products\n")
+products, page = [], 1
+while page <= 40:
+    st, j = call(base + "/catalog/products?" + urllib.parse.urlencode({"pageNumber": page, "pageSize": 250}),
+                 token=token, key_header=khdr)
+    rows = items_of(j)
+    if st != 200 or not rows:
+        if page == 1:
+            say(f"- `/catalog/products` → {st}")
+        break
+    products += rows
+    if len(rows) < 250:
+        break
+    page += 1
+say(f"- Styles: **{len(products)}**")
+say(f"- Product fields: {safe_fields(products)}")
+
+
+def code_of(p):
+    for k in ("styleCode", "style_code", "code", "styleNumber", "sku"):
+        if isinstance(p, dict) and p.get(k):
+            return str(p[k]).strip()
+    return ""
+
+
+codes = [c for c in (code_of(p) for p in products) if c]
+cats = {}
+for p in products:
+    c = (p.get("productType") or p.get("category") or p.get("type") or "?") if isinstance(p, dict) else "?"
+    cats[str(c)] = cats.get(str(c), 0) + 1
+if cats:
+    say("- By type: " + ", ".join(f"{k} {v}" for k, v in sorted(cats.items(), key=lambda x: -x[1])[:15]))
+
+# 4. One sample style in depth: variants, images, stock, price fields.
+sample = next((c for c in codes if c.startswith("5001")), codes[0] if codes else None)
+detail = {}
+if sample:
+    say(f"\n### 4. Sample style `{sample}`\n")
+    for label, path in (("variants", f"/catalog/products/{sample}/variants"),
+                        ("images", f"/catalog/products/{sample}/images"),
+                        ("stock", f"/inventory/items?" + urllib.parse.urlencode({"styleCode": sample})),
+                        ("price list", f"/catalog/pricelist?" + urllib.parse.urlencode({"styleCode": sample}))):
+        st, j = call(base + path, token=token, key_header=khdr)
+        rows = items_of(j)
+        detail[label] = {"status": st, "count": len(rows), "fields": fields(rows)}
+        say(f"- {label}: {st}" + (f" · {len(rows)} rows · fields: {safe_fields(rows)}" if st == 200 else ""))
+
+# 5. Duplicates with what's already on the site.
+dups = []
+try:
+    with open("products.json", encoding="utf-8") as f:
+        site = json.load(f)
+    rows = site if isinstance(site, list) else site.get("products", [])
+    have = {str(r.get("style", "")).upper() for r in rows if isinstance(r, dict)}
+    dups = sorted(c for c in codes if c.upper() in have or ("ASC-" + c).upper() in have)
+except Exception:
+    pass
+say(f"\n### 5. Already on the site\n\n- {len(dups)} of {len(codes)} AS Colour style codes match an existing style"
+    + (": " + ", ".join(dups[:30]) if dups else "."))
+
+os.makedirs(OUT, exist_ok=True)
+with open(os.path.join(OUT, "styles.json"), "w", encoding="utf-8") as f:
+    slim = []
+    for p in products:
+        if isinstance(p, dict):
+            slim.append({k: v for k, v in p.items() if not PRICEY.search(k)})
+    json.dump({"base": base, "key_header": khdr, "login": bool(token), "colours": len(colours or []),
+               "styles": slim, "sample": sample, "sample_detail": detail, "duplicates": dups}, f, indent=1)
+say("\nStyle list saved to the `ascolour-test` artifact (no prices; deleted after 3 days).")
+finish(0)
