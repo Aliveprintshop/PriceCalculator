@@ -6642,6 +6642,38 @@ window.addEventListener('message', function(ev){
   else { if(it.sizes) S.sizes = JSON.parse(JSON.stringify(it.sizes)); if(it.color) S.colors.forEach(function(c, j){ if(c.name === it.color) S.color = j; }); }
   ensureFrame(); render();
 });
+/* Quote mode: price a past design at today's website prices, so the quote
+   builder can compare it with the last invoice (5 Dec 2026). The builder
+   sends the method, the print spots (a few candidate keys each, first one
+   this product offers wins), ink counts and the size breakdown. */
+window.addEventListener('message', function(ev){
+  if(!QUOTE || ev.origin !== QUOTE_ORIGIN || !ev.data || ev.data.type !== 'alive-quote-price' || !S.p) return;
+  var r = ev.data.req || {}, out = {type:'alive-quote-priced', id:r.id, style:S.p.style};
+  try{
+    var ms = E.decoMethods(S.p), m = ms.indexOf(r.method) > -1 ? r.method : ms[0];
+    var avail = E.locations(S.p, m).map(function(l){ return l.key; }), locs = [];
+    (r.places || []).forEach(function(c){
+      var k = null; (c || []).forEach(function(x){ if(!k && avail.indexOf(x) > -1) k = x; });
+      if(k && locs.indexOf(k) < 0) locs.push(k);
+    });
+    if(!locs.length) locs = [avail[0] || 'front'];
+    var lm = {}; locs.forEach(function(k){ lm[k] = m; });
+    var sizes = r.sizes || {}, qty = 0;
+    Object.keys(sizes).forEach(function(z){ qty += (+sizes[z] || 0); });
+    var ink = function(n){ return Math.max(1, Math.min(E.MAX_INK, +n || 1)); };
+    var cfg = {qty:qty, locs:locs, locMethod:lm, frontColors:ink(r.frontColors), backColors:ink(r.backColors),
+               addons:{neck:false,hem:false,bag:false}, rush:'std', promoDiscount:0};
+    var pp = E.unitPrice(S.p, cfg);
+    out.method = m; out.locs = locs; out.qty = qty;
+    if(pp == null){ out.ok = false; out.min = E.minQty(S.p, cfg); }
+    else {
+      out.ok = true; out.unit = pp; out.perSize = {};
+      Object.keys(sizes).forEach(function(z){ var u = E.sizeUpchargePer(S.p, z, cfg); if(u > 0) out.perSize[z] = u; });
+      try{ out.shipPP = shipPPAt(qty) || 0; }catch(e){ out.shipPP = 0; }
+    }
+  }catch(e){ out.ok = false; out.error = String(e && e.message || e); }
+  try{ ev.source.postMessage(out, ev.origin); }catch(e){}
+});
 var CROPS = {}, CROPS_M = {};
 var cropsP = Promise.all([
   /* where the product sits inside SanMar's on-model/detail photo (hats are a small shape at the top of a tall frame) */
