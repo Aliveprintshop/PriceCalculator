@@ -1879,7 +1879,7 @@ function methodLabel(m){return m==='em'?'Embroidery':m==='ht'?'Full Color (heat 
 root.AliveEngine={
   prepare:prepare, productType:productType, decoMethods:decoMethods, locations:locations,
   isFoamTrucker:isFoamTrucker, isEmbroideryOnly:isEmbroideryOnly, orderMethod:orderMethod,
-  minQty:minQty, priceBreaks:priceBreaks, unitPrice:unitPrice, sizeUpchargePer:sizeUpchargePer,
+  minQty:minQty, priceBreaks:priceBreaks, unitPrice:unitPrice, sizeUpchargePer:sizeUpchargePer, blankUnit:blankUnit, decoUnit:decoUnit,
   upchargeTotal:upchargeTotal, lineTotal:lineTotal, isExtendedSize:isExtendedSize,
   hemRate:getHem, turnaroundDays:turnaroundDays, setSchedule:setSchedule, deptsOf:deptsOf, rushAllowed:rushAllowed, deptBusy:deptBusy, methodLabel:methodLabel,
   PROMO_CODES:PROMO_CODES, RUSH_MULT:RUSH_MULT, ADDON:{neck:ADDON_NECK,bag:ADDON_BAG},
@@ -6668,6 +6668,10 @@ window.addEventListener('message', function(ev){
     if(pp == null){ out.ok = false; out.min = E.minQty(S.p, cfg); }
     else {
       out.ok = true; out.unit = pp; out.perSize = {};
+      /* The parts, for the quote builder's price breakdown. */
+      try{ if(!S.p._drinkware){ out.blank = +E.blankUnit(S.p, qty, 0).toFixed(2); out.deco = +E.decoUnit(S.p, cfg, qty).toFixed(2); } }catch(e){}
+      out.locLabels = locs.map(function(k){ var l = E.locations(S.p, m).filter(function(x){ return x.key === k; })[0]; return l ? l.label : k; });
+      out.inks = {front: cfg.frontColors, back: cfg.backColors};
       Object.keys(sizes).forEach(function(z){ var u = E.sizeUpchargePer(S.p, z, cfg); if(u > 0) out.perSize[z] = u; });
       try{ out.shipPP = shipPPAt(qty) || 0; }catch(e){ out.shipPP = 0; }
     }
