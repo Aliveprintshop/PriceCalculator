@@ -3073,16 +3073,23 @@ function qp(name){
 }
 var FLOW = qp('flow') === 'stage' ? 'stage' : 'live';
 var EMBEDDED = window.self !== window.top;
+/* Quote mode (?quote=1, 5 Dec 2026): the page opens inside the ALIVE Admin
+   quote builder. "Add to quote" hands the finished line to the builder
+   instead of the shopping cart, nothing navigates the admin page away, the
+   design pop-up and the funnel tracking stay off, and no promo applies. */
+var QUOTE = qp('quote') === '1';
+var QUOTE_ORIGIN = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'http://127.0.0.1:8787' : 'https://alive-orders.austin-662.workers.dev';
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(m){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; }); }
 function money(n){ return n==null ? '—' : '$' + (+n).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
 function nav(url){
-  if(EMBEDDED){ try{ window.top.location.href = url; return; }catch(e){} }
+  if(EMBEDDED && !QUOTE){ try{ window.top.location.href = url; return; }catch(e){} }
   window.location.href = url;
 }
 function cartUrl(){ return EMBEDDED ? CONFIG.pages[FLOW].cart : CONFIG.standaloneCart + (FLOW==='stage'?'?flow=stage':''); }
 /* Funnel events: the WordPress page forwards these to GA4, Tag Manager and the Meta pixel. */
 function track(ev, params){
+  if(QUOTE) return;
   params = params || {};
   beacon(ev, params);
   if(!EMBEDDED) return;
@@ -3143,6 +3150,7 @@ function attribution(){
   return {source:null, medium:null, campaign:null};
 }
 function beacon(ev, params){
+  if(QUOTE) return;
   var vid = visitorId(); if(!vid) return;
   params = params || {};
   var attr = attribution();
@@ -3223,7 +3231,7 @@ function cartSnap(stage){
 function gaItem(qty, price){ return {item_id:String(S.p.style), item_name:cleanName(S.p), item_brand:S.p.brand || '', item_variant:(S.colors[S.color] || {}).name || '', price:+(price || 0).toFixed(2), quantity:qty || 1}; }
 var designTracked = false;
 function trackDesign(how){ if(designTracked) return; designTracked = true; track('alive_design_added', {item_id:String(S.p.style), method:S.method, how:how}); }
-function productsUrl(){ return CONFIG.pages[FLOW].products; }
+function productsUrl(){ return QUOTE ? 'index.html?quote=1' : CONFIG.pages[FLOW].products; }
 
 var root = document.getElementById('alive-flow');
 if(root) root.addEventListener('input', function(e){
@@ -4533,7 +4541,7 @@ function bumpTo(target){
 /* The footer button's words and state, so render() and refreshPrice() agree. */
 function mctaState(){
   if(S.saving) return {label:'Uploading your artwork&hellip;', off:true};
-  var done = S.editId ? 'Save changes &rarr;' : 'Add to cart &rarr;';
+  var done = S.editId ? 'Save changes &rarr;' : QUOTE ? 'Add to quote &rarr;' : 'Add to cart &rarr;';
   if(!artReady()) return {label:done, off:true};
   if(sizesReady()) return {label:done, off:false};
   /* Live, not grey: the button says what is missing and takes them to it. */
@@ -6494,6 +6502,14 @@ function addToCartNow(){
       })()
     }
   };
+  if(QUOTE){
+    /* Hand the line to the quote builder; it owns the quote from here. */
+    /* Free Shipping per piece at this quantity (the website builds it into the
+       price); the quote adds it only when the order ships. */
+    try{ item.shipPerPiece = shipPPAt(q) || 0; }catch(e){ item.shipPerPiece = 0; }
+    try{ window.parent.postMessage({type:'alive-quote-item', item:item, editId:S.quoteEditId || null}, QUOTE_ORIGIN); }catch(e){}
+    return;
+  }
   var saved = S.editId ? CART.replaceItem(S.editId, item) : CART.addItem(item);
   if(!saved){ S.err = 'We could not save your order in this browser. Please call ' + CONFIG.phone + '.'; render(); return; }
   try{ cartSnap('cart'); }catch(e){}
@@ -6584,7 +6600,7 @@ function boot(data){
   if(!S.colors.length) return fail('We could not load photos for this product.');
   var wc = qp('color');
   if(wc) S.colors.forEach(function(c, j){ if(c.name.toLowerCase() === wc.toLowerCase()) S.color = j; });
-  var promo = CART.getPromo();
+  var promo = QUOTE ? null : CART.getPromo();
   if(promo && promo.code && E.PROMO_CODES[promo.code]) S.promo = E.PROMO_CODES[promo.code];
   setMethod(E.decoMethods(p)[0]);
   if(E.isEmbroideryOnly(p)) setMethod('em');
@@ -6613,7 +6629,19 @@ function boot(data){
   if(qp('resume')) resumeDraft().then(function(ok){ if(ok){ ensureFrame(); render(); } });
   if(qp('intent') === 'upload') setTimeout(function(){ var u = root.querySelector('.stage-up, .slot[data-add]'); if(u){ scrollToEl(u); u.classList.add('pulse'); } }, 400);
   var u0 = unitNow(); track('view_item', {currency:'USD', value:+((u0 || 0)).toFixed(2), items:[gaItem(1, u0)]});
+  if(QUOTE){ try{ window.parent.postMessage({type:'alive-quote-ready', style:S.p.style}, QUOTE_ORIGIN); }catch(e){} }
 }
+/* Quote mode: the builder sends a line back to be changed. */
+window.addEventListener('message', function(ev){
+  if(!QUOTE || ev.origin !== QUOTE_ORIGIN || !ev.data || ev.data.type !== 'alive-quote-edit' || !S.p) return;
+  var it = ev.data.item || {};
+  if(String(it.style || '').toUpperCase() !== String(S.p.style).toUpperCase()) return;
+  S.quoteEditId = ev.data.editId || null;
+  S.editId = 'quote';
+  if(it.edit) applySnapshot(it.edit);
+  else { if(it.sizes) S.sizes = JSON.parse(JSON.stringify(it.sizes)); if(it.color) S.colors.forEach(function(c, j){ if(c.name === it.color) S.color = j; }); }
+  ensureFrame(); render();
+});
 var CROPS = {}, CROPS_M = {};
 var cropsP = Promise.all([
   /* where the product sits inside SanMar's on-model/detail photo (hats are a small shape at the top of a tall frame) */
@@ -6702,7 +6730,7 @@ function upcCss(){
   document.head.appendChild(s);
 }
 function upcMaybe(k){
-  if(UPC.done || S.editId || qp('resume') || qp('edit') || qp('nopop') || S.mode === 'later') return;
+  if(QUOTE || UPC.done || S.editId || qp('resume') || qp('edit') || qp('nopop') || S.mode === 'later') return;
   UPC.done = true; UPC.k = k;
   /* The ink-color question sets the price, so it goes first; we follow once it is answered. */
   var tries = 0;
