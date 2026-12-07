@@ -6462,6 +6462,8 @@ function addToCartNow(){
   var item = {
     style: S.p.style, productName: cleanName(S.p), brand: S.p.brand || '', color: c.name || '',
     productImage: colorFront(c),
+    /* The blank back too, so a quote line shows front and back even before any artwork is placed. */
+    productImageBack: colorBack(c) || '',
     decoMethod: E.orderMethod(S.p, cfg), decoLabel: (S.p._pcna && S.p._decoLabel) ? S.p._decoLabel : E.methodLabel(S.method),
     locMethod: lm, locations: S.locs.slice(),
     frontColors: (lm.front === 'sp' || (S.p._drinkware && lm.front)) ? inkFor('front') : null,
