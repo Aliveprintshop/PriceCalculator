@@ -25,7 +25,7 @@ OUT = os.environ.get("ASC_OUT", "ascolour-out")
 KEY = os.environ.get("ASCOLOUR_SUBSCRIPTION_KEY", "").strip()
 EMAIL = os.environ.get("ASCOLOUR_EMAIL", "").strip()
 PASSWORD = os.environ.get("ASCOLOUR_PASSWORD", "").strip()
-HOSTS = ["https://api.ascolour.com/v1", "https://api.ascolour.com"]
+HOSTS = ["https://api.ascolour.com/v1"]   # per "AS Colour US - API Overview" PDF
 PRICEY = re.compile(r"price|cost|rrp|msrp|wholesale|amount", re.I)
 lines = []
 
@@ -108,7 +108,7 @@ say("### 1. Catalogue access (key only)\n")
 say("| Host | Key header | /catalog/colours |")
 say("|---|---|---|")
 for h in HOSTS:
-    for kh in ("Subscription-Key", "Ocp-Apim-Subscription-Key", "x-api-key"):
+    for kh in ("Subscription-Key",):
         st, j = call(h + "/catalog/colours", key_header=kh)
         n = len(items_of(j)) if j is not None else 0
         say(f"| `{h}` | `{kh}` | {st}" + (f" · {n} colours" if st == 200 else "") + " |")
@@ -183,8 +183,8 @@ if sample:
     say(f"\n### 4. Sample style `{sample}`\n")
     for label, path in (("variants", f"/catalog/products/{sample}/variants"),
                         ("images", f"/catalog/products/{sample}/images"),
-                        ("stock", f"/inventory/items?" + urllib.parse.urlencode({"styleCode": sample})),
-                        ("price list", f"/catalog/pricelist?" + urllib.parse.urlencode({"styleCode": sample}))):
+                        ("stock", f"/inventory/items?" + urllib.parse.urlencode({"skuFilter": sample + "-"})),
+                        ("price list (page 1)", "/catalog/pricelist?pageNumber=1&pageSize=250")):
         st, j = call(base + path, token=token, key_header=khdr)
         rows = items_of(j)
         detail[label] = {"status": st, "count": len(rows), "fields": fields(rows)}
