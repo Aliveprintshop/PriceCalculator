@@ -19,7 +19,7 @@ built from facts rather than guesses.
 
 Standard library only.
 """
-import json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import collections, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 OUT = os.environ.get("ASC_OUT", "ascolour-out")
 KEY = os.environ.get("ASCOLOUR_SUBSCRIPTION_KEY", "").strip()
@@ -253,6 +253,24 @@ if token:
     say(f"- 5001 Black: {len(tee)} sizes priced; 2XL dearer than M: " +
         ("yes" if (m is not None and x2 is not None and float(x2) > float(m)) else "no") +
         f"; whole-dollar prices: {len(whole)} of {len(tee)}")
+    # Compare with the first login's price list (the committed ascolour-products.json,
+    # where 5001 was a flat retail-looking price): counts only, no values.
+    try:
+        old = {p["vendor_style"]: float(p["case_price"]) for p in
+               json.load(open("ascolour-products.json", encoding="utf-8"))["products"]}
+        lo = collections.defaultdict(list)
+        for r in pl:
+            sc = str(r.get("sku", "")).split("-")[0]
+            if r.get("price") is not None:
+                lo[sc].append(float(r["price"]))
+        lower = sum(1 for sc, v in old.items() if lo.get(sc) and min(lo[sc]) < v - 0.004)
+        same = sum(1 for sc, v in old.items() if lo.get(sc) and abs(min(lo[sc]) - v) <= 0.004)
+        higher = sum(1 for sc, v in old.items() if lo.get(sc) and min(lo[sc]) > v + 0.004)
+        sizes_vary = sum(1 for sc in old if lo.get(sc) and len({round(x, 2) for x in lo[sc]}) > 1)
+        say(f"- Versus the first login's price list (per style, cheapest SKU): lower {lower} · same {same} · higher {higher}")
+        say(f"- Styles whose SKUs have more than one price: {sizes_vary} of {len(old)}")
+    except Exception as e:
+        say(f"- Comparison with the first login skipped ({type(e).__name__})")
     say("- Looks like: " + ("**wholesale** (sizes priced differently)" if (m is not None and x2 is not None and float(x2) > float(m))
                            else "**retail** (one round price for every size)"))
 
