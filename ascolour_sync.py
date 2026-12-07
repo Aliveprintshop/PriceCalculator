@@ -124,8 +124,23 @@ def login():
 
 
 # ---------------------------------------------------------------- mapping
+NAME_TYPES = (("cap", "headwear"), ("beanie", "headwear"), ("bucket", "headwear"), ("hat", "headwear"),
+              ("tote", "bags"), ("bag", "bags"), ("backpack", "bags"),
+              ("hood", "hooded sweatshirts"), ("crew", "crew sweatshirts"), ("zip", "zip sweatshirts"),
+              ("windbreaker", "jackets"), ("jacket", "jackets"), ("vest", "jackets"),
+              ("short", "shorts"), ("pant", "track pants"), ("polo", "polos"), ("shirt", "shirts"),
+              ("tee", "t-shirts"), ("tank", "singlets / tanks"), ("singlet", "singlets / tanks"))
+
+
 def category_for(ptype, gender, name):
     t, g, n = (ptype or "").lower(), (gender or "").lower(), (name or "").lower()
+    if not t.strip() or t.strip() == "to be filled in":
+        # AS Colour leaves the type blank on a few real garments (1184 cap,
+        # 5163S crew, 5502 windbreaker...). Use the name; displays, vouchers,
+        # keychains and the like still match nothing and are left out.
+        t = next((typ for word, typ in NAME_TYPES if re.search(r"\b" + word, n)), "")
+        if not t or re.search(r"\b(pos|voucher|gondola|rail|rack|keychain|bundle)\b", n):
+            return None
     if "headwear" in t:
         return "Caps"
     if "bag" in t:
