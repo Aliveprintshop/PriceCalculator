@@ -1,0 +1,13 @@
+AS Colour is ON HOLD (Austin, 6 Dec 2026).
+
+While this file exists, the nightly catalog sync does NOT merge
+ascolour-products.json into products.json, so no AS Colour products show
+on the site. The weekly AS Colour sync still runs and keeps the files fresh.
+
+Why: AS Colour's /catalog/pricelist returned retail-looking prices for our
+login (5001 Staple Tee at a flat 20.00 for every size, no 2XL+ upcharge), so
+the site priced AS Colour 2-3x too high. Likely the ascolour.com login is not
+yet linked to a wholesale account (AS Colour's email: pricing needs one).
+
+To go live: once the price list shows wholesale prices, delete this file and
+run Actions -> "AS Colour sync" (it starts the catalog sync and publishes).

@@ -93,7 +93,9 @@ jobs:
       # not block the publish.
       - name: Merge AS Colour
         run: |
-          if [ -f merge-pcna.py ] && [ -f ascolour-products.json ]; then
+          if [ -f ascolour-hold.txt ]; then
+            echo "AS Colour on hold (ascolour-hold.txt) - not merged"
+          elif [ -f merge-pcna.py ] && [ -f ascolour-products.json ]; then
             python merge-pcna.py products.json ascolour-products.json || echo "::warning::AS Colour merge failed - site publishes without AS Colour"
           fi
 
