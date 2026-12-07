@@ -2403,12 +2403,46 @@ function openModal(k){
 function closeModal(){document.getElementById('modal-ov').classList.remove('open');}
 
 // -- DATES --
-function addBD(d,n){var c=new Date(d),a=0;while(a<n){c.setDate(c.getDate()+1);if(c.getDay()!==0&&c.getDay()!==6)a++;}return c;}
+/* Live turnaround (Dec 2026): the same days the product page and checkout use,
+   from the ALIVE Production Schedule (alive-orders /api/schedule), per
+   department, skipping closed days. Rush / Super Rush hide when the shop has
+   no room for them. Falls back to 10 / 7 / 5 if the schedule can't be read. */
+var TA_URL='https://alive-orders.austin-662.workers.dev/api/schedule';
+var TA={closed:{},depts:null,busy:false,note:''};
+function taDept(){ if(typeof isDrinkware==='function'&&isDrinkware())return 'promo'; return decoMethod==='em'?'em':decoMethod==='ht'?'ht':'sp'; }
+function taDays(){
+  var d=TA.depts&&TA.depts[taDept()];
+  if(!d||!d.days)return {std:10,rush:7,super:5,rush_on:true,super_on:true,busy:false};
+  return {std:+d.days.std||10,rush:+d.days.rush||7,super:+d.days.super||5,rush_on:d.rush_on!==false,super_on:d.super_on!==false,busy:!!d.busy};
+}
+function taLoad(){
+  try{var c=JSON.parse(localStorage.getItem('alive_ta')||'null');if(c)taApply(c);}catch(e){}
+  fetch(TA_URL,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
+    if(!j)return; taApply(j); try{localStorage.setItem('alive_ta',JSON.stringify(j));}catch(e){}
+    updateTADates(); if(typeof calc==='function')calc();
+  }).catch(function(){});
+}
+function taApply(j){
+  TA.closed={}; (j.closed_dates||[]).forEach(function(x){TA.closed[x]=1;});
+  TA.depts=j.depts||null; TA.busy=!!j.busy; TA.note=j.note||'';
+}
+function isoD(c){var m=c.getMonth()+1,d=c.getDate();return c.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(d<10?'0':'')+d;}
+function addBD(d,n){var c=new Date(d),a=0;while(a<n){c.setDate(c.getDate()+1);if(c.getDay()!==0&&c.getDay()!==6&&!TA.closed[isoD(c)])a++;}return c;}
 function fmtBD(d){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];return D[d.getDay()]+', '+M[d.getMonth()]+' '+d.getDate();}
 function updateTADates(){
   var t=new Date();t.setHours(0,0,0,0);
   var bump=addons.hem?5:0;
-  var stdBD=10+bump,rushBD=7+bump,superBD=5+bump;
+  var L=taDays();
+  var stdBD=L.std+bump,rushBD=L.rush+bump,superBD=L.super+bump;
+  /* Rush options the shop can't deliver right now are hidden; a customer who
+     had picked one goes back to standard. */
+  [['rush',L.rush_on],['super',L.super_on]].forEach(function(p){
+    ['ta-'+p[0],'mob-ta-'+p[0]].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display=p[1]?'':'none';});
+  });
+  if((rush==='rush'&&!L.rush_on)||(rush==='super'&&!L.super_on)){rush='std';selectTA('std');return;}
+  var stdT=document.querySelector('#ta-std .ta-title');if(stdT)stdT.textContent=L.std===10?'2-Week Standard':'Standard';
+  var busyEl=document.getElementById('ta-busy-note');
+  if(busyEl){busyEl.textContent=L.busy&&TA.note?TA.note:'';busyEl.style.display=L.busy&&TA.note?'':'none';}
   var s=fmtBD(addBD(t,stdBD)),r=fmtBD(addBD(t,rushBD)),sr=fmtBD(addBD(t,superBD));
   var specs=[['ta-std-date','mob-ta-std-date',s,stdBD],['ta-rush-date','mob-ta-rush-date',r,rushBD],['ta-super-date','mob-ta-super-date',sr,superBD]];
   specs.forEach(function(arr){
@@ -2425,6 +2459,7 @@ function updateTADates(){
   });
 }
 updateTADates();
+taLoad();
 
 // -- PRICING --
 function getMinQty(){
@@ -2730,6 +2765,7 @@ function calcPP(qty){
 }
 
 function calc(){
+  if(typeof taDays==='function'){var _k=taDept()+'|'+(addons.hem?1:0);if(_k!==calc._ta){calc._ta=_k;updateTADates();}}
   // sizeTotal = what the customer actually entered (drives MOQ + real order math).
   // qty = the display quantity (falls back to a 36-pc / drinkware-min estimate when empty).
   var sizeTotal=(typeof getSizeTotal==='function')?getSizeTotal():getQty();
@@ -3276,7 +3312,8 @@ function updateOrderSummary(){
   var szB=getSizeBreakdown();
   var addonList=[];if(addons.neck)addonList.push('Inside Neck Print');if(addons.hem)addonList.push('Custom Hem Tag');if(addons.bag)addonList.push('Fold &amp; Bag');
   var hemBump=addons.hem?' +5 business days':'';
-  var taBase=rush==='super'?'Super Rush (5 bd)':rush==='rush'?'Rush (7 bd)':'Standard (10 bd)';
+  var _L=taDays();
+  var taBase=rush==='super'?'Super Rush ('+_L.super+' bd)':rush==='rush'?'Rush ('+_L.rush+' bd)':'Standard ('+_L.std+' bd)';
   var rows=[
     ['Item',sel.s+' \u2014 '+sel.n.replace(/&amp;/g,'&')],
     ['Qty',qty.toLocaleString()+' pcs'],
