@@ -199,6 +199,40 @@ if sample:
         detail[label] = {"status": st, "count": len(rows), "fields": fields(rows)}
         say(f"- {label}: {st}" + (f" · {len(rows)} rows · fields: {safe_fields(rows)}" if st == 200 else ""))
 
+# 4b. Sample rows (catalogue data only, price-type fields removed) so the
+#     sync can map colours, sizes and photos from facts.
+def strip(rows, n):
+    return [{k: v for k, v in r.items() if not PRICEY.search(k)} for r in rows[:n] if isinstance(r, dict)]
+
+
+say("\n### 4b. Sample rows (no prices)\n")
+say("```")
+say("colours: " + json.dumps(strip(colours or [], 3)))
+byp = {}
+for p in products:
+    if isinstance(p, dict):
+        byp.setdefault(p.get("productType"), p)
+for t in ("T-Shirts", "Headwear", "Bags"):
+    p = byp.get(t)
+    if not p:
+        continue
+    sc = p.get("styleCode")
+    say(f"product {t}: " + json.dumps(strip([p], 1)))
+    st, j = call(base + f"/catalog/products/{sc}/variants", token=token, key_header=khdr)
+    rows = items_of(j)
+    say(f"variants {sc} ({len(rows)}): " + json.dumps(strip(rows, 4)))
+    st, j = call(base + f"/catalog/products/{sc}/images", token=token, key_header=khdr)
+    rows = items_of(j)
+    types = {}
+    for r in rows:
+        types[r.get("imageType")] = types.get(r.get("imageType"), 0) + 1
+    say(f"images {sc} ({len(rows)}) types {types}: " + json.dumps(strip(rows, 6)))
+st, j = call(base + "/inventory/items?" + urllib.parse.urlencode({"skuFilter": "5001-BLACK"}), token=token, key_header=khdr)
+say("stock 5001-BLACK: " + json.dumps(strip(items_of(j), 6)))
+st, j = call(base + "/catalog/pricelist?pageNumber=1&pageSize=3", token=token, key_header=khdr)
+say("pricelist row keys: " + json.dumps([sorted(r.keys()) for r in items_of(j)[:1]]) + " · paging keys: " + json.dumps(sorted(j.keys()) if isinstance(j, dict) else "list"))
+say("```")
+
 # 5. Duplicates with what's already on the site.
 dups = []
 try:
