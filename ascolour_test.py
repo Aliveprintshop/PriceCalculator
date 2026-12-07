@@ -233,6 +233,29 @@ st, j = call(base + "/catalog/pricelist?pageNumber=1&pageSize=3", token=token, k
 say("pricelist row keys: " + json.dumps([sorted(r.keys()) for r in items_of(j)[:1]]) + " · paging keys: " + json.dumps(sorted(j.keys()) if isinstance(j, dict) else "list"))
 say("```")
 
+# 4c. Is the price list wholesale? Signals only, never values: retail prices
+#     are one round number for every size; wholesale costs vary by size.
+if token:
+    pl = []
+    for pg in range(1, 200):
+        st, j = call(base + "/catalog/pricelist?" + urllib.parse.urlencode({"pageNumber": pg, "pageSize": 250}),
+                     token=token, key_header=khdr)
+        got = items_of(j)
+        pl += got
+        if len(got) < 250:
+            break
+    tee = {r["sku"]: r.get("price") for r in pl if str(r.get("sku", "")).startswith("5001-BLACK-")}
+    m = next((v for k, v in tee.items() if k.endswith("-M")), None)
+    x2 = next((v for k, v in tee.items() if k.endswith("-2XL") or k.endswith("-XXL")), None)
+    whole = [float(v) for v in tee.values() if v is not None and float(v) == int(float(v))]
+    say("\n### 4c. Price list check (no values)\n")
+    say(f"- Priced SKUs: {len(pl)} · currencies: {sorted({str(r.get('currency')) for r in pl})}")
+    say(f"- 5001 Black: {len(tee)} sizes priced; 2XL dearer than M: " +
+        ("yes" if (m is not None and x2 is not None and float(x2) > float(m)) else "no") +
+        f"; whole-dollar prices: {len(whole)} of {len(tee)}")
+    say("- Looks like: " + ("**wholesale** (sizes priced differently)" if (m is not None and x2 is not None and float(x2) > float(m))
+                           else "**retail** (one round price for every size)"))
+
 # 5. Duplicates with what's already on the site.
 dups = []
 try:
