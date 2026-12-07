@@ -193,6 +193,62 @@ def ss_stock(products):
     return out
 
 
+# ------------------------------------------------------------------ AS Colour
+def ascolour_stock(products):
+    """AS Colour /v1/inventory/items (all SKUs, per warehouse: CA, NC), joined
+    through ascolour-skus.json (written by ascolour_sync.py: sku -> style key,
+    colour, size). 120 calls a minute per key, so about 2 calls a second."""
+    key = os.environ.get("ASCOLOUR_SUBSCRIPTION_KEY", "").strip()
+    if not key:
+        log("::warning::ASCOLOUR_SUBSCRIPTION_KEY missing - no AS Colour stock")
+        return {}
+    if not any(p.get("source") == "ascolour" for p in products):
+        return {}
+    try:
+        skus = json.load(open("ascolour-skus.json", encoding="utf-8")).get("skus", {})
+    except Exception as e:
+        log(f"::warning::ascolour-skus.json unreadable ({e}) - no AS Colour stock")
+        return {}
+    have = {str(p["style"]) for p in products if p.get("source") == "ascolour"}
+    out = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int)))
+    last, page, n = [0.0], 1, 0
+    while page <= 400:
+        wait = 0.55 - (time.time() - last[0])
+        if wait > 0:
+            time.sleep(wait)
+        last[0] = time.time()
+        url = "https://api.ascolour.com/v1/inventory/items?" + urllib.parse.urlencode({"pageNumber": page, "pageSize": 250})
+        req = urllib.request.Request(url, headers={"Accept": "application/json", "Subscription-Key": key,
+                                                   "User-Agent": "AlivePrintShop-stock"})
+        got = None
+        for i in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    j = json.loads(r.read().decode("utf-8") or "null")
+                got = j.get("data") if isinstance(j, dict) else j
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 500, 502, 503, 504) and i < 3:
+                    time.sleep(20 * (i + 1)); continue
+                raise
+            except (urllib.error.URLError, TimeoutError):
+                if i < 3:
+                    time.sleep(10 * (i + 1)); continue
+                raise
+        got = got or []
+        for r in got:
+            m = skus.get(r.get("sku"))
+            if not m or m[0] not in have:
+                continue
+            out[m[0]][m[1]][m[2]] += max(0, int(r.get("quantity") or 0))
+            n += 1
+        if len(got) < 250:
+            break
+        page += 1
+    log(f"  AS Colour: {len(out)} styles, {n} stock rows, {page} pages")
+    return out
+
+
 # ------------------------------------------------------------------ PromoStandards (Lane Seven, PCNA)
 def _esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -341,7 +397,8 @@ def main():
     products = doc.get("products", doc) if isinstance(doc, dict) else doc
     OUT.mkdir(parents=True, exist_ok=True)
     meta = {"t": NOW, "styles": {}}
-    for vend, fn in (("sanmar", sanmar_stock), ("ss", ss_stock), ("lane7", lane7_stock), ("pcna", pcna_stock)):
+    for vend, fn in (("sanmar", sanmar_stock), ("ss", ss_stock), ("lane7", lane7_stock), ("pcna", pcna_stock),
+                     ("ascolour", ascolour_stock)):
         try:
             data = fn(products)
         except Exception as e:

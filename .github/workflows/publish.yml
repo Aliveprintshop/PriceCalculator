@@ -93,9 +93,10 @@ jobs:
           LANE7_PASSWORD: ${{ secrets.LANE7_PASSWORD }}
           PCNA_ID: ${{ secrets.PCNA_ID }}
           PCNA_PASSWORD: ${{ secrets.PCNA_PASSWORD }}
+          ASCOLOUR_SUBSCRIPTION_KEY: ${{ secrets.ASCOLOUR_SUBSCRIPTION_KEY }}
         run: |
           if [ -f stock_build.py ]; then
-            timeout 900 python stock_build.py products.json _site/stock || echo "::warning::stock_build.py failed - site publishes without stock"
+            timeout 1200 python stock_build.py products.json _site/stock || echo "::warning::stock_build.py failed - site publishes without stock"
           fi
 
       - name: Upload Pages artifact

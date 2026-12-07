@@ -1,0 +1,67 @@
+name: AS Colour sync
+
+# Weekly (+ manual): builds ascolour-products.json (apparel, hats, bags) and
+# ascolour-skus.json (SKU map for hourly stock) from the AS Colour API in the
+# same shape as SanMar products, commits them, then starts the nightly SanMar
+# sync, which merges AS Colour into products.json and publishes the site.
+# The summary shows counts, never prices.
+on:
+  schedule:
+    - cron: '53 14 * * 2'   # Tuesdays 14:53 UTC (6:53am PST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ascolour-sync
+  cancel-in-progress: false
+
+jobs:
+  ascolour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install photo tools (crop boxes)
+        run: pip install --quiet pillow numpy
+
+      - name: Build ascolour-products.json
+        env:
+          ASCOLOUR_SUBSCRIPTION_KEY: ${{ secrets.ASCOLOUR_SUBSCRIPTION_KEY }}
+          ASCOLOUR_EMAIL: ${{ secrets.ASCOLOUR_EMAIL }}
+          ASCOLOUR_PASSWORD: ${{ secrets.ASCOLOUR_PASSWORD }}
+        run: python ascolour_sync.py
+
+      - name: Commit AS Colour files if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -B main
+            git reset origin/main
+            git add ascolour-products.json ascolour-skus.json
+            if git diff --staged --quiet; then
+              echo "No changes to the AS Colour files"
+              git checkout -- .
+              break
+            fi
+            git commit -m "chore: AS Colour sync $(date -u +%Y-%m-%d)"
+            if git push origin main; then git checkout -- .; break; fi
+            echo "Push rejected, retrying ($attempt/3)"; sleep 5
+          done
+
+      # Pushes made with the workflow token don't start other workflows, so
+      # start the nightly sync directly: it merges AS Colour into products.json
+      # and publishes the site.
+      - name: Publish (run the catalog sync)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sync.yml --ref main
