@@ -50,7 +50,16 @@ if not KEY:
     finish(1)
 
 
+_last = [0.0]
+
+
 def call(url, method="GET", body=None, token=None, key_header="Subscription-Key"):
+    # AS Colour allows 120 calls a minute per key: keep to about 1.5 a second.
+    import time
+    wait = 0.6 - (time.time() - _last[0])
+    if wait > 0:
+        time.sleep(wait)
+    _last[0] = time.time()
     h = {"Accept": "application/json", "User-Agent": "AlivePrintShop-catalog-test", key_header: KEY}
     if token:
         h["Authorization"] = "Bearer " + token
