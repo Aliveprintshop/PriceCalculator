@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T02:47:20Z",
+ "generated_at": "2026-12-07T02:57:12Z",
  "source": "AS Colour API v1",
  "brands": [
   "AS Colour"
  ],
- "product_count": 354,
+ "product_count": 358,
  "products": [
   {
    "style": "1001",
@@ -17812,6 +17812,171 @@
    ],
    "source": "ascolour",
    "vendor_style": "1183",
+   "spec_sheet": null,
+   "decoration_spec_sheet": null
+  },
+  {
+   "style": "1184",
+   "name": "AS Colour Stock 7-Panel Cap. 1184",
+   "brand": "AS Colour",
+   "category": "Caps",
+   "subcategory": "",
+   "description": "Introducing the Stock 7-Panel Cap: An evolution of our original Stock Cap with a 7-panel structure. High-profile snapback cap with a flat peak, crafted from mid-weight 100% cotton. Features include a plastic snapback closure, tonal under-peak lining, stitching eyelets for ventilation, and a self-fabric dome at the top. Mid weight, 100% cotton.",
+   "case_price": 20.0,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 0.44,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "OSFA"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Black",
+     "code": "BLACK",
+     "hex": "#000000",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18486/1184_STOCK_7-PANEL_CAP_BLACK__61488.1730151004.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18487/1184_STOCK_7-PANEL_CAP_BLACK_BACK__89910.1730151004.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18488/1184_STOCK_7-PANEL_CAP_BLACK_SIDE__93213.1730151004.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18506/1184_STOCK_7-PANEL_CAP_MAIN__04038.1730151005.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18484/1184_STOCK_7-PANEL_CAP_FRONT__82225.1729806271.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22748/1184_STOCK_7-PANEL_CAP_TURN__34919.1750740081.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       190,
+       238,
+       806,
+       842,
+       1000
+      ],
+      "b": [
+       151,
+       227,
+       822,
+       812,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Bone",
+     "code": "BONE",
+     "hex": "#D1CDCA",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18489/1184_STOCK_7-PANEL_CAP_BONE__95348.1730151004.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18490/1184_STOCK_7-PANEL_CAP_BONE_BACK__58697.1730151004.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18491/1184_STOCK_7-PANEL_CAP_BONE_SIDE__91525.1730151004.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18506/1184_STOCK_7-PANEL_CAP_MAIN__04038.1730151005.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18484/1184_STOCK_7-PANEL_CAP_FRONT__82225.1729806271.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22748/1184_STOCK_7-PANEL_CAP_TURN__34919.1750740081.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       192,
+       236,
+       806,
+       837,
+       1000
+      ],
+      "b": [
+       151,
+       226,
+       820,
+       812,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Midnight Blue",
+     "code": "MIDNIGHT BLUE",
+     "hex": "#35374C",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18493/1184_STOCK_7-PANEL_CAP_MIDNIGHT_BLUE__76433.1730151004.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18495/1184_STOCK_7-PANEL_CAP_MIDNIGHT_BLUE_BACK__80617.1730151004.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18506/1184_STOCK_7-PANEL_CAP_MAIN__04038.1730151005.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18484/1184_STOCK_7-PANEL_CAP_FRONT__82225.1729806271.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22748/1184_STOCK_7-PANEL_CAP_TURN__34919.1750740081.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       190,
+       234,
+       806,
+       847,
+       1000
+      ],
+      "b": [
+       153,
+       224,
+       822,
+       812,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Walnut",
+     "code": "WALNUT",
+     "hex": "#6B5A4A",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22963/1184_STOCK_7-PANEL_CAP_WALNUT__73387.1751504928.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22964/1184_STOCK_7-PANEL_CAP_WALNUT_BACK__30860.1751504928.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22965/1184_STOCK_7-PANEL_CAP_WALNUT_SIDE__32602.1751504928.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18506/1184_STOCK_7-PANEL_CAP_MAIN__04038.1730151005.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/18484/1184_STOCK_7-PANEL_CAP_FRONT__82225.1729806271.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1082/images/22748/1184_STOCK_7-PANEL_CAP_TURN__34919.1750740081.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       192,
+       234,
+       806,
+       837,
+       1000
+      ],
+      "b": [
+       151,
+       226,
+       822,
+       812,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "1184",
    "spec_sheet": null,
    "decoration_spec_sheet": null
   },
@@ -60812,6 +60977,70 @@
    "decoration_spec_sheet": null
   },
   {
+   "style": "5163S",
+   "name": "AS Colour Relax Pocket Crew. 5163S",
+   "brand": "AS Colour",
+   "category": "Sweatshirts/Fleece",
+   "subcategory": "",
+   "description": "Pullover crew, drop shoulder, crew neck, sleeve cuff ribbing, breast patch pocket Tear-out AS Colour label Saving approx. 8 500ml plastic bottles from landfill. Mid weight, 9.4 oz, 80% Cotton 20% recycled polyester CVC fleece.",
+   "case_price": 50.0,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 2.2,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Bone",
+     "code": "BONE",
+     "hex": "#D1CDCA",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1048/images/19882/5163_RELAX_POCKET_CREW_BONE__41282.1713306219.1280.1280__34544.1756864254.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1048/images/19883/5163_RELAX_POCKET_CREW_BONE_BACK__04979.1713306219.1280.1280__54817.1756864254.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1048/images/23752/5163_RELAX_POCKET_CREW_MAIN__52811.1756864255.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1048/images/23751/5163_RELAX_POCKET_CREW_FRONT__72386.1756864255.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       56,
+       92,
+       945,
+       914,
+       1000
+      ],
+      "b": [
+       56,
+       92,
+       945,
+       914,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5163S",
+   "spec_sheet": null,
+   "decoration_spec_sheet": null
+  },
+  {
    "style": "5164",
    "name": "AS Colour Relax Half Zip Hood. 5164",
    "brand": "AS Colour",
@@ -63842,6 +64071,110 @@
    "decoration_spec_sheet": null
   },
   {
+   "style": "5502",
+   "name": "AS Colour Tech Windbreaker. 5502",
+   "brand": "AS Colour",
+   "category": "Outerwear",
+   "subcategory": "",
+   "description": "Landing May",
+   "case_price": 99.0,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 2.43,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Black",
+     "code": "BLACK",
+     "hex": "#000000",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19664/5502_TECH_WINDBREAKER_BLACK__65731.1740536328.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19666/5502_TECH_WINDBREAKER_BLACK_BACK__79318.1740536328.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19676/5502_TECH_WINDBREAKER_MAIN__06160.1740536329.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19661/5502_TECH_WINDBREAKER_FRONT__11751.1740516748.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19665/5502_TECH_WINDBREAKER_BACK__13470.1740536328.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19663/5502_TECH_WINDBREAKER_SIDE__55449.1740536328.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19662/5502_TECH_WINDBREAKER_TURN__81895.1740536328.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       131,
+       38,
+       871,
+       956,
+       1000
+      ],
+      "b": [
+       131,
+       40,
+       868,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Shadow",
+     "code": "SHADOW",
+     "hex": "#626367",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19668/5502_TECH_WINDBREAKER_SHADOW__23232.1740536328.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19670/5502_TECH_WINDBREAKER_SHADOW_BACK__10641.1740536328.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19676/5502_TECH_WINDBREAKER_MAIN__06160.1740536329.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19661/5502_TECH_WINDBREAKER_FRONT__11751.1740516748.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19665/5502_TECH_WINDBREAKER_BACK__13470.1740536328.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19663/5502_TECH_WINDBREAKER_SIDE__55449.1740536328.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1131/images/19662/5502_TECH_WINDBREAKER_TURN__81895.1740536328.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       132,
+       42,
+       869,
+       948,
+       1000
+      ],
+      "b": [
+       132,
+       42,
+       868,
+       943,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5502",
+   "spec_sheet": null,
+   "decoration_spec_sheet": null
+  },
+  {
    "style": "5506",
    "name": "AS Colour Bomber Jacket. 5506",
    "brand": "AS Colour",
@@ -64679,6 +65012,139 @@
    "source": "ascolour",
    "vendor_style": "5526",
    "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5526_US.pdf",
+   "decoration_spec_sheet": null
+  },
+  {
+   "style": "5533",
+   "name": "AS Colour Canvas Cord Collar Jacket. 5533",
+   "brand": "AS Colour",
+   "category": "Outerwear",
+   "subcategory": "",
+   "description": "Heavy Weight - Duck Canvas",
+   "case_price": 85.0,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 5.73,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Army",
+     "code": "ARMY",
+     "hex": "#4E4A36",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18770/5533_CANVAS_CORD_COLLAR_JACKET_ARMY__56317.1790296793.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18781/5533_CANVAS_CORD_COLLAR_JACKET_MAIN__93350.1736462835.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18766/5533_CANVAS_CORD_COLLAR_JACKET_FRONT__12575.1736302279.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18769/5533_CANVAS_CORD_COLLAR_JACKET_BACK__89440.1736462833.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18768/5533_CANVAS_CORD_COLLAR_JACKET_SIDE__85454.1736462833.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18767/5533_CANVAS_CORD_COLLAR_JACKET_TURN__35584.1736462834.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       8,
+       84,
+       992,
+       930,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Ink Blue",
+     "code": "INK BLUE",
+     "hex": "#2D2A33",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18771/5533_CANVAS_CORD_COLLAR_JACKET_INK_BLUE__22455.1790296793.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/25946/5533_CANVAS_CORD_COLLAR_JACKET_INK_BLUE_BACK__14789.1790296795.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18781/5533_CANVAS_CORD_COLLAR_JACKET_MAIN__93350.1736462835.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18766/5533_CANVAS_CORD_COLLAR_JACKET_FRONT__12575.1736302279.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18769/5533_CANVAS_CORD_COLLAR_JACKET_BACK__89440.1736462833.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18768/5533_CANVAS_CORD_COLLAR_JACKET_SIDE__85454.1736462833.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18767/5533_CANVAS_CORD_COLLAR_JACKET_TURN__35584.1736462834.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       7,
+       86,
+       990,
+       929,
+       1000
+      ],
+      "b": [
+       7,
+       85,
+       990,
+       938,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Shadow",
+     "code": "SHADOW",
+     "hex": "#626367",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/25940/5533_CANVAS_CORD_COLLAR_JACKET_SHADOW__17869.1790296793.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/25941/5533_CANVAS_CORD_COLLAR_JACKET_SHADOW_BACK__07372.1790296793.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18781/5533_CANVAS_CORD_COLLAR_JACKET_MAIN__93350.1736462835.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18766/5533_CANVAS_CORD_COLLAR_JACKET_FRONT__12575.1736302279.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18769/5533_CANVAS_CORD_COLLAR_JACKET_BACK__89440.1736462833.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18768/5533_CANVAS_CORD_COLLAR_JACKET_SIDE__85454.1736462833.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1101/images/18767/5533_CANVAS_CORD_COLLAR_JACKET_TURN__35584.1736462834.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       8,
+       85,
+       992,
+       930,
+       1000
+      ],
+      "b": [
+       8,
+       87,
+       992,
+       932,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5533",
+   "spec_sheet": null,
    "decoration_spec_sheet": null
   },
   {
