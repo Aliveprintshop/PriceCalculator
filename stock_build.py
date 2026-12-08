@@ -155,7 +155,7 @@ def sanmar_stock(products):
                 except (IndexError, ValueError):
                     pass
     log(f"  SanMar: {rows} stock rows, {hit} matched, {len(out)} styles; {len(miss)} unmatched colours of our styles")
-    for (st, col, ik), n in sorted(miss.items(), key=lambda x: -x[1])[:60]:
+    for (st, col, ik), n in sorted(miss.items(), key=lambda x: (x[0][0] not in ("NL6210", "PC54", "5000", "18500"), -x[1]))[:60]:
         have = [c for (s2, c), _ in by_name.items() if s2 == st.upper()][:12]
         log(f"    unmatched {st} | {col} | ikey {ik} | {n} rows | ours: {', '.join(have)}")
     return out
