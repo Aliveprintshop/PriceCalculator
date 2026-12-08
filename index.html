@@ -372,6 +372,14 @@ body.extsearch .toolbar{display:none !important;}
 
     <div class="filter-section">
       <h2 class="filter-title">
+        Sizes
+        <button type="button" class="clear-link" id="clear-sizes" onclick="clearSizes()" style="display:none;">Clear</button>
+      </h2>
+      <ul class="filter-list" id="size-list"></ul>
+    </div>
+
+    <div class="filter-section">
+      <h2 class="filter-title">
         Shop By Industry
         <button type="button" class="clear-link" id="clear-industry" onclick="clearIndustry()" style="display:none;">Clear</button>
       </h2>
@@ -413,7 +421,7 @@ body.extsearch .toolbar{display:none !important;}
          trust-banner host div here to restore. -->
 
     <div class="toolbar">
-      <input type="search" enterkeyhint="search" class="toolbar-search" id="page-search" placeholder="Search products, brands, fabrics or features (e.g. Nike polo, moisture wicking, black hoodie)" autocomplete="off" spellcheck="false" oninput="onPageSearch()">
+      <input type="search" enterkeyhint="search" class="toolbar-search" id="page-search" placeholder="Search products, brands, sizes or features (e.g. Nike polo, 2XL Tall, 6XL, 2T, black hoodie)" autocomplete="off" spellcheck="false" oninput="onPageSearch()">
       <button type="button" class="filters-toggle" id="filters-toggle" onclick="openSidebarFromChip()">
           <span id="filters-toggle-label">Filters</span>
           <span class="filt-badge zero" id="filt-badge">0</span>
@@ -895,7 +903,7 @@ function quickPickCategory(label){
   _cats.clear();
   if(!wasActive)_cats.add(label);
   _industry=null;_dealsMode=false;
-  _page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();notifyParentRoute();
+  _page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();notifyParentRoute();
   // Scroll up so the product grid is visible after a category tap.
   window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -907,7 +915,7 @@ function openSidebarFromChip(){
 // Update the "Filters · N" badge with count of active filters.
 function updateFilterBadge(){
   var badge=document.getElementById('filt-badge');if(!badge)return;
-  var n=(_cats?_cats.size:0)+(_brands?_brands.size:0)+(_colors?_colors.size:0)+(_industry?1:0)+(_gbb?1:0);
+  var n=(_cats?_cats.size:0)+(_brands?_brands.size:0)+(_colors?_colors.size:0)+(_sizeF?_sizeF.size:0)+(_industry?1:0)+(_gbb?1:0);
   badge.textContent=n;
   if(n===0)badge.classList.add('zero'); else badge.classList.remove('zero');
 }
@@ -2042,6 +2050,68 @@ var _dealsMode=false;
 var DEALS_SLUG='deals';   // /products#deals -> shows the deals view. Change to rename the hidden URL.
 var _search='';
 var _colors=new Set();   // active garment-color buckets
+var _sizeF=new Set();    // active size groups (Sizes filter)
+
+/* ---- SIZES (Austin, 8 Dec 2026): find products that come in the sizes a
+   group needs. Search understands sizes too: "2XLT", "2XL Tall", "xxl tall",
+   "2T", "toddler", "4XL", "6x", "big and tall", "12m". Sizes are matched
+   exactly against each product's available sizes, not as loose text. */
+function normSize(z){
+  z=String(z||'').toUpperCase().replace(/\s+/g,'');
+  var m=/^(X{2,6})(L|S|LT|LR)$/.exec(z);if(m)z=m[1].length+'X'+m[2];
+  if(z==='06M')z='6M';
+  return z;
+}
+function sizesOf(it){
+  if(it._szCache)return it._szCache;
+  var p=it._full||{},set={};
+  (Array.isArray(p.available_sizes)?p.available_sizes:[]).forEach(function(z){set[normSize(z)]=1;});
+  it._szCache=set;return set;
+}
+var isTall=function(z){return /^(XS|S|M|L|XL|[2-6]XL)T$/.test(z);};
+var bigFrom=function(n){return function(z){var m=/^([4-9])XL$/.exec(z);return !!m&&+m[1]>=n;};};
+var isToddler=function(z){return /^([2-6]T|5\/6T)$/.test(z);};
+var isInfant=function(z){return /^(NB|[0-9]{1,2}M|0306|0612|1218)$/.test(z);};
+var SIZE_GROUPS=[
+  {key:'tall',label:'Tall (LT to 4XLT)',test:isTall},
+  {key:'4xl',label:'4XL and up',test:bigFrom(4)},
+  {key:'5xl',label:'5XL and up',test:bigFrom(5)},
+  {key:'6xl',label:'6XL',test:bigFrom(6)},
+  {key:'toddler',label:'Toddler (2T to 6T)',test:isToddler},
+  {key:'infant',label:'Infant (newborn to 24 months)',test:isInfant}
+];
+function hasSize(it,test){var s=sizesOf(it);for(var k in s){if(test(k))return true;}return false;}
+function sizeGroupOk(it){
+  if(!_sizeF.size)return true;
+  for(var i=0;i<SIZE_GROUPS.length;i++){var g=SIZE_GROUPS[i];if(_sizeF.has(g.key)&&!hasSize(it,g.test))return false;}
+  return true;
+}
+/* Pull size words out of a search. Returns the rest of the text, plus one
+   test per size asked for (a product must have every one). */
+var _szqCache={q:null,v:null};
+function parseSizeQuery(q0){
+  var q=' '+String(q0||'').toLowerCase().replace(/[^a-z0-9/&]+/g,' ')+' ';
+  if(_szqCache.q===q)return _szqCache.v;
+  var key=q;
+  var reqs=[],labels=[];
+  var exact=function(z){z=normSize(z);labels.push(z);reqs.push(function(k){return k===z;});return ' ';};
+  q=q.replace(/ big (?:and|&) tall /g,function(){labels.push('Big & Tall');reqs.push(function(k){return isTall(k)||bigFrom(4)(k);});return ' ';});
+  q=q.replace(/ ([2-6]) ?x ?l? ?(?:t|tall|talls) /g,function(_,n){return exact(n+'XLT');});
+  q=q.replace(/ (x{1,4}) ?l ?(?:t|tall|talls) /g,function(_,x){return exact((x.length>1?x.length:'')+'XLT');});
+  q=q.replace(/ (?:large|l) ?(?:tall|talls) | lt /g,function(){return exact('LT');});
+  q=q.replace(/ (?:medium|m) ?(?:tall|talls) | mt /g,function(){return exact('MT');});
+  q=q.replace(/ talls? /g,function(){labels.push('Tall');reqs.push(isTall);return ' ';});
+  q=q.replace(/ ([2-6]) ?xl /g,function(_,n){return exact(n+'XL');});
+  q=q.replace(/ (x{2,5})l /g,function(_,x){return exact(x.length+'XL');});
+  q=q.replace(/ ([2-6])x /g,function(_,n){return exact(n+'XL');});
+  q=q.replace(/ ([2-6]) ?t /g,function(_,n){return exact(n+'T');});
+  q=q.replace(/ toddlers? /g,function(){labels.push('Toddler');reqs.push(isToddler);return ' ';});
+  q=q.replace(/ (\d{1,2}) ?(?:m|mo|months?) /g,function(_,n){return exact(n+'M');});
+  q=q.replace(/ (?:infants?|babies|baby|newborns?) /g,function(){labels.push('Infant');reqs.push(isInfant);return ' ';});
+  var v={rest:q.replace(/\s+/g,' ').trim(),reqs:reqs,labels:labels};
+  _szqCache={q:key,v:v};
+  return v;
+}
 var _sort='featured';   // sort mode: featured|price-asc|price-desc|name-asc
 var _brandsExpanded=false;
 var _page=1;
@@ -2152,7 +2222,7 @@ var SEARCH_SYNONYMS={
 // never sit next to each other in the product name.
 var _tokCache={q:null,toks:[]};
 function _searchTokens(){
-  var q=(_search||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  var q=parseSizeQuery(_search).rest.replace(/[^a-z0-9]+/g,' ').trim();
   if(_tokCache.q===q)return _tokCache.toks;
   // Single characters ("1" and "4" from "1/4 zip") match almost everything and
   // only add noise — drop them, unless the whole query is one character.
@@ -2168,6 +2238,8 @@ function _searchTokens(){
   return toks;
 }
 function _matchSearch(it){
+  var sq=parseSizeQuery(_search);
+  for(var r=0;r<sq.reqs.length;r++){if(!hasSize(it,sq.reqs[r]))return false;}
   var toks=_searchTokens();
   if(!toks.length)return true;
   var h=_hay(it);
@@ -2393,6 +2465,21 @@ function renderColorList(){
   }).join('');
   var clr=document.getElementById('clear-colors');if(clr)clr.style.display=_colors.size>0?'inline':'none';
 }
+function renderSizeList(){
+  var host=document.getElementById('size-list');if(!host)return;
+  host.innerHTML=SIZE_GROUPS.map(function(g){
+    var active=_sizeF.has(g.key);
+    var count=ITEMS.reduce(function(n,it){return n+(it._full&&hasSize(it,g.test)?1:0);},0);
+    return '<li><label class="filter-row'+(active?' checked':'')+'">'+
+           '<input type="checkbox" class="cbox" '+(active?'checked':'')+' onchange="toggleSize(\''+g.key+'\')">'+
+           '<span class="filter-name">'+g.label+'</span>'+
+           '<span class="filter-count">('+count+')</span>'+
+           '</label></li>';
+  }).join('');
+  var clr=document.getElementById('clear-sizes');if(clr)clr.style.display=_sizeF.size>0?'inline':'none';
+}
+function toggleSize(key){_industry=null;_gbb=null;_dealsMode=false;if(_sizeF.has(key))_sizeF.delete(key);else _sizeF.add(key);_page=1;_shown=0;renderSizeList();renderGrid();renderChipRow();updateFilterBadge();}
+function clearSizes(){_sizeF.clear();_page=1;_shown=0;renderSizeList();renderGrid();renderChipRow();updateFilterBadge();}
 function renderIndustryList(){
   var host=document.getElementById('industry-list');if(!host)return;
   host.innerHTML=INDUSTRY_LISTS.map(function(ind){
@@ -2428,6 +2515,7 @@ function filtered(){
       if(_brands.size>0&&!_brands.has(p.brand))return false;
     }
     if(_colors.size>0){var _cb=getColorBuckets(it);var _okc=false;_colors.forEach(function(k){if(_cb.has(k))_okc=true;});if(!_okc)return false;}
+    if(_sizeF.size>0&&!sizeGroupOk(it))return false;
     if(!_search)return true;
     return _matchSearch(it);
   });
@@ -2638,7 +2726,8 @@ function renderGrid(){
     if(_cats.size>0)bits.push(Array.from(_cats).join(', '));
     if(_brands.size>0)bits.push(Array.from(_brands).join(', '));
     if(_colors.size>0)bits.push(_colorLabels());
-    if(_search)bits.push('matching "'+_search+'"');
+    if(_sizeF.size>0)bits.push('sizes: '+SIZE_GROUPS.filter(function(g){return _sizeF.has(g.key);}).map(function(g){return g.label;}).join(', '));
+    if(_search){var _sq=parseSizeQuery(_search);bits.push(_sq.labels.length?'in size '+_sq.labels.join(' + ')+(_sq.rest?' matching "'+_sq.rest+'"':''):'matching "'+_search+'"');}
     var qual=bits.length?' &middot; '+bits.join(' &middot; '):'';
     countEl.innerHTML='<strong>'+rows.length.toLocaleString()+'</strong> '+(rows.length===1?'product':'products')+qual;
   }
@@ -2738,19 +2827,19 @@ function renderGrid(){
 // =====================================================================
 // Interactions (filter changes always reset to page 1)
 // =====================================================================
-function toggleCategory(label){_industry=null;_gbb=null;_dealsMode=false;if(_cats.has(label))_cats.delete(label);else _cats.add(label);_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
-function clearCategories(){_cats.clear();_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
-function toggleBrand(name){_industry=null;_gbb=null;_dealsMode=false;if(_brands.has(name))_brands.delete(name);else _brands.add(name);_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
-function clearBrands(){_brands.clear();_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
+function toggleCategory(label){_industry=null;_gbb=null;_dealsMode=false;if(_cats.has(label))_cats.delete(label);else _cats.add(label);_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
+function clearCategories(){_cats.clear();_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
+function toggleBrand(name){_industry=null;_gbb=null;_dealsMode=false;if(_brands.has(name))_brands.delete(name);else _brands.add(name);_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
+function clearBrands(){_brands.clear();_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();updateFilterBadge();updateBrandBanner();notifyParentRoute();}
 // Shop By Industry: single-select. Selecting one clears category/brand filters and shows only its curated list.
 function toggleIndustry(label){
   _dealsMode=false;
   if(_industry===label){_industry=null;}
   else{_industry=label;_gbb=null;_cats.clear();_brands.clear();}
   _page=1;_shown=0;
-  renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();
+  renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();
 }
-function clearIndustry(){_industry=null;_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();}
+function clearIndustry(){_industry=null;_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();}
 
 // ── Good / Better / Best: sidebar list, grid view, single-select toggle ──
 function _gbbStyleIndex(){var m={};for(var i=0;i<ITEMS.length;i++)m[(ITEMS[i].s||'').toUpperCase()]=ITEMS[i];return m;}
@@ -2872,22 +2961,22 @@ function dealsSectionHtml(){
 function toggleGbb(label){
   _dealsMode=false;
   if(_gbb===label){_gbb=null;}
-  else{_gbb=label;_cats.clear();_brands.clear();_colors.clear();_industry=null;_search='';var sb=document.getElementById('page-search');if(sb)sb.value='';}
+  else{_gbb=label;_cats.clear();_brands.clear();_colors.clear();_sizeF.clear();_industry=null;_search='';var sb=document.getElementById('page-search');if(sb)sb.value='';}
   _page=1;_shown=0;
-  renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();
+  renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();
   var grid=document.getElementById('page-grid');if(grid&&_gbb)grid.scrollIntoView({behavior:'smooth',block:'start'});
 }
-function clearGbb(){_gbb=null;_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();}
+function clearGbb(){_gbb=null;_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();}
 // Spotlight click: exit industry view and show ALL of the promoted brand.
 function spotlightBrand(brand){
   _industry=null;_gbb=null;_dealsMode=false;_cats.clear();_brands.clear();if(brand)_brands.add(brand);_search='';
   var sb=document.getElementById('page-search');if(sb)sb.value='';
   _page=1;_shown=0;
-  renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();
+  renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();notifyParentRoute();
   var grid=document.getElementById('page-grid');if(grid)grid.scrollIntoView({behavior:'smooth',block:'start'});
 }
-function toggleColor(key){_industry=null;_gbb=null;_dealsMode=false;if(_colors.has(key))_colors.delete(key);else _colors.add(key);_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();notifyParentRoute();}
-function clearColors(){_colors.clear();_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();}
+function toggleColor(key){_industry=null;_gbb=null;_dealsMode=false;if(_colors.has(key))_colors.delete(key);else _colors.add(key);_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();notifyParentRoute();}
+function clearColors(){_colors.clear();_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();}
 function changeSort(v){_sort=v||'featured';_page=1;_shown=0;renderGrid();}
 /* Reveal the next batch in place. No scroll jump: the cards they were looking
    at stay exactly where they were and the new ones appear underneath. */
@@ -2904,10 +2993,10 @@ function searchFromSlug(slug){
   return m?m[1].replace(/-+/g,' ').trim():null;
 }
 function applySearchFromSlug(q){
-  _search=q;_industry=null;_gbb=null;_dealsMode=false;_cats.clear();_brands.clear();_colors.clear();
+  _search=q;_industry=null;_gbb=null;_dealsMode=false;_cats.clear();_brands.clear();_colors.clear();_sizeF.clear();
   var sb=document.getElementById('page-search');if(sb)sb.value=q;
 }
-function onPageSearch(){var s=document.getElementById('page-search');_search=s?s.value:'';if(_search){_industry=null;_gbb=null;_dealsMode=false;}_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();}
+function onPageSearch(){var s=document.getElementById('page-search');_search=s?s.value:'';if(_search){_industry=null;_gbb=null;_dealsMode=false;}_page=1;_shown=0;renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();}
 (function(){ try{ if(window.innerWidth<=820){ var ps=document.getElementById('page-search'); if(ps) ps.placeholder='Search products or brands'; } }catch(e){} })();
 function toggleSidebar(){var sb=document.getElementById('sidebar');if(sb)sb.classList.toggle('open');}
 
@@ -3036,7 +3125,7 @@ async function loadProducts(){
     }catch(e){}
     renderTrustBanner();
     updateBrandBanner();
-    renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();
+    renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();
   }catch(err){
     console.error('[Alive] loadProducts failed:',err);
     // Catalog fetch failed — still surface manual products (drinkware) so they
@@ -3051,7 +3140,7 @@ async function loadProducts(){
       if(mflat.length){
         ITEMS=mflat;
         renderTrustBanner();updateBrandBanner();
-        renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();
+        renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();
         return;
       }
     }catch(e2){}
@@ -3068,7 +3157,7 @@ window.addEventListener('message',function(e){
   var d=e&&e.data;
   if(!d||d.type!=='alive-route-set')return;
   var slug=(d.slug||'').toLowerCase().trim();
-  _industry=null;_gbb=null;_dealsMode=false;_cats.clear();_brands.clear();_colors.clear();
+  _industry=null;_gbb=null;_dealsMode=false;_cats.clear();_brands.clear();_colors.clear();_sizeF.clear();
   var _sq=searchFromSlug(slug);
   if(_sq){applySearchFromSlug(_sq);}
   else{var _ps=document.getElementById('page-search');if(_search&&_ps){_search='';_ps.value='';}}
@@ -3086,7 +3175,7 @@ window.addEventListener('message',function(e){
   }
   _page=1;_shown=0;
   projLoad();projSyncBar();
-  renderCategoryList();renderBrandList();renderColorList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();
+  renderCategoryList();renderBrandList();renderColorList();renderSizeList();renderIndustryList();renderGbbList();renderGrid();renderChipRow();updateFilterBadge();updateBrandBanner();
 },false);
 
 // Iframe auto-resize: broadcast content height so the parent can size the iframe.
