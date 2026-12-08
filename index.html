@@ -303,6 +303,7 @@ html:not(.proj-embedded) .proj-bar{top:auto;bottom:0;}
 .deals-grid-inner{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;}
 .allprod-head{font-family:'Montserrat',sans-serif;font-size:20px;font-weight:800;color:var(--text);margin:26px 0 4px;padding-top:22px;border-top:1px solid var(--border);}
 @media(max-width:820px){.deals-section{margin:0;}.deals-section-head{padding:14px 14px 0;margin:0;font-size:17px;}.deals-grid-inner{grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);margin-top:10px;}.allprod-head{padding:18px 14px 0;margin:0;font-size:17px;}}
+.card-from{font-size:11px;font-weight:600;color:#6b7280;margin-top:1px;}
 .card-price .card-at{font-size:11px;font-weight:600;color:#6b7280;white-space:nowrap;}
 
 /* ---- Phones: compact top so products show on the first screen (27 Sep 2026) ----
@@ -1780,10 +1781,32 @@ function startAt(raw,blank){
     var cfg={qty:24,locs:[loc],locMethod:lm,frontColors:1,backColors:1,addons:{neck:false,hem:false,bag:false},rush:'std',promoDiscount:0};
     cfg.qty=E.minQty(p,cfg);
     var u=E.unitPrice(p,cfg);
-    return (u==null||isNaN(u))?null:{u:+(+u).toFixed(2),q:cfg.qty};
+    if(u==null||isNaN(u))return null;
+    var out={u:+(+u).toFixed(2),q:cfg.qty};
+    /* Cards lead with the 48-piece price and say the minimum underneath
+       (Austin, 8 Dec 2026). */
+    var c48=JSON.parse(JSON.stringify(cfg));c48.qty=Math.max(SHOW_QTY,cfg.qty);
+    var u48=E.unitPrice(p,c48);
+    if(u48!=null&&!isNaN(u48)){out.u48=+(+u48).toFixed(2);out.q48=c48.qty;}
+    return out;
   }catch(e){return null;}
 }
 function cardQty(it){var p=it._full;if(p&&(p._drinkware||p._pcna))return cardAtQty(p);return it.mq||24;}
+/* The quantity the card prices at: 48, or the minimum when that is higher. */
+var SHOW_QTY=48;
+function cardShowQty(it){return Math.max(SHOW_QTY,cardQty(it));}
+function dwPriceAt(p,q){
+  var b=dwBreakList(p).filter(function(n){return n<=q;});if(!b.length)return null;
+  var row=p._dwMatrix[b[b.length-1]],lo=null;
+  for(var c in row){var v=+row[c];if(!isNaN(v)&&(lo===null||v<lo))lo=v;}
+  return lo;
+}
+function cardShowPrice(it){
+  var p=it._full,q=cardShowQty(it);
+  if(p&&(p._drinkware||p._pcna)){var d=dwPriceAt(p,q);if(d!=null)return d;}
+  else if(it.u48!=null&&it.q48===q)return it.u48;
+  return null;
+}
 /* Free FedEx Ground is built into the price per piece (27 Nov 2026): the card
    adds one product's share of its boxes at the shop's (or the customer's saved)
    ZIP, the same way the product page does, so the two numbers agree. */
@@ -1804,11 +1827,21 @@ function cardShipPP(it,q){
 }
 function cardPriceHtml(it){
   var q=cardQty(it), base=(it.fp!=null?it.fp:it.p);
+  var sq=cardShowQty(it), sp=(sq>q)?cardShowPrice(it):null;
+  if(sp!=null){
+    var from='<div class="card-from">Order from '+q+' pcs</div>';
+    if(SHIP_PB==null) return '<div class="card-price"><strong>&hellip;</strong>/pc <span class="card-at">&middot; '+sq+' pcs</span></div>'+from;
+    return '<div class="card-price"><strong>$'+(+sp+cardShipPP(it,sq)).toFixed(2)+'</strong>/pc <span class="card-at">&middot; '+sq+' pcs</span></div>'+from;
+  }
   if(SHIP_PB==null) return '<div class="card-price">Starts at <strong>&hellip;</strong>/pc <span class="card-at">&middot; '+q+' pcs</span></div>';
   return '<div class="card-price">Starts at <strong>$'+(+base+cardShipPP(it,q)).toFixed(2)+'</strong>/pc <span class="card-at">&middot; '+q+' pcs</span></div>';
 }
+/* The minimum line under the price says it, so the meta line doesn't repeat it. */
+function cardMoqText(it){return (cardShowQty(it)>cardQty(it)&&cardShowPrice(it)!=null)?'':'Minimum '+(it.mq||24)+' pcs &middot; ';}
 function dwCardMeta(p){
   var b=dwBreakList(p),min=b.length?b[0]:24;
+  if(min<SHOW_QTY&&dwPriceAt(p,SHOW_QTY)!=null)return '<span class="card-meta-rush">All-Inclusive</span>'+
+         '<span class="card-meta-moq">'+((p&&p._pcna)?'Item, logo &amp; shipping included':'Bottle + logo included')+'</span>';
   var what=(p&&p._pcna)?'item, logo &amp; shipping included':'bottle + logo included';
   return '<span class="card-meta-rush">All-Inclusive</span>'+
          '<span class="card-meta-moq">Minimum '+min+' pcs &middot; '+what+'</span>';
@@ -2776,7 +2809,7 @@ function renderGrid(){
     var metaHtml=isDw
       ? dwCardMeta(p)
       : '<span class="card-meta-rush">Rush Available</span>'+
-        '<span class="card-meta-moq">'+('Minimum '+(it.mq||24)+' pcs')+' &middot; 10-day standard turnaround</span>';
+        '<span class="card-meta-moq">'+cardMoqText(it)+'10-day standard turnaround</span>';
     return '<a class="card" href="'+cardHref(safeStyle)+'"'+(QUOTE_MODE?'':' target="_top"')+'>'+
            dealBadge+projStarHtml(it.s)+
            cardImgHtml(p,src,displayName)+
@@ -2878,7 +2911,7 @@ function gbbCardHtml(it){
   var isDw=!!(p&&p._drinkware);
   var metaHtml=isDw
     ? dwCardMeta(p)
-    : '<span class="card-meta-rush">Rush Available</span><span class="card-meta-moq">'+('Minimum '+(it.mq||24)+' pcs')+' &middot; 10-day standard turnaround</span>';
+    : '<span class="card-meta-rush">Rush Available</span><span class="card-meta-moq">'+cardMoqText(it)+'10-day standard turnaround</span>';
   return '<a class="card" href="'+cardHref(safeStyle)+'"'+(QUOTE_MODE?'':' target="_top"')+'>'+
          dealBadge+projStarHtml(it.s)+
          cardImgHtml(p,src,displayName)+
@@ -3077,7 +3110,7 @@ async function loadProducts(){
       if(Array.isArray(p.colors)&&p.colors.length&&p.colors[0].name)firstColor=p.colors[0].name;
       var _st=startAt(p,unitPrice);
       var fromPrice=_st?_st.u:computeFromPrice(p,unitPrice);
-      flat.push({s:String(p.style),n:p.name||'',b:p.brand||'',c:firstColor,p:unitPrice,fp:fromPrice,mq:_st?_st.q:null,_full:p});
+      flat.push({s:String(p.style),n:p.name||'',b:p.brand||'',c:firstColor,p:unitPrice,fp:fromPrice,mq:_st?_st.q:null,u48:_st?_st.u48:null,q48:_st?_st.q48:null,_full:p});
     }
     // Append manual (non-SanMar) products, e.g. drinkware.
     MANUAL_PRODUCTS.forEach(function(p){
