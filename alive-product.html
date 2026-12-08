@@ -3078,7 +3078,11 @@ var EMBEDDED = window.self !== window.top;
    instead of the shopping cart, nothing navigates the admin page away, the
    design pop-up and the funnel tracking stay off, and no promo applies. */
 var QUOTE = qp('quote') === '1';
-var QUOTE_ORIGIN = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'http://127.0.0.1:8787' : 'https://alive-orders.austin-662.workers.dev';
+/* ALIVE runs on aliveprintshop.app and the old workers.dev address (7 Dec 2026):
+   answer whichever one opened this page. */
+var QUOTE_ORIGINS = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? ['http://127.0.0.1:8787'] : ['https://aliveprintshop.app', 'https://alive-orders.austin-662.workers.dev'];
+var QUOTE_ORIGIN = (function(){ try{ var a = location.ancestorOrigins; if(a && a.length && QUOTE_ORIGINS.indexOf(a[0]) > -1) return a[0]; }catch(e){} return QUOTE_ORIGINS[0]; })();
+function quoteOk(o){ if(QUOTE_ORIGINS.indexOf(o) < 0) return false; QUOTE_ORIGIN = o; return true; }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(m){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; }); }
 function money(n){ return n==null ? '—' : '$' + (+n).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
@@ -6631,11 +6635,11 @@ function boot(data){
   if(qp('resume')) resumeDraft().then(function(ok){ if(ok){ ensureFrame(); render(); } });
   if(qp('intent') === 'upload') setTimeout(function(){ var u = root.querySelector('.stage-up, .slot[data-add]'); if(u){ scrollToEl(u); u.classList.add('pulse'); } }, 400);
   var u0 = unitNow(); track('view_item', {currency:'USD', value:+((u0 || 0)).toFixed(2), items:[gaItem(1, u0)]});
-  if(QUOTE){ try{ window.parent.postMessage({type:'alive-quote-ready', style:S.p.style}, QUOTE_ORIGIN); }catch(e){} }
+  if(QUOTE){ QUOTE_ORIGINS.forEach(function(o){ try{ window.parent.postMessage({type:'alive-quote-ready', style:S.p.style}, o); }catch(e){} }); }
 }
 /* Quote mode: the builder sends a line back to be changed. */
 window.addEventListener('message', function(ev){
-  if(!QUOTE || ev.origin !== QUOTE_ORIGIN || !ev.data || ev.data.type !== 'alive-quote-edit' || !S.p) return;
+  if(!QUOTE || !ev.data || ev.data.type !== 'alive-quote-edit' || !quoteOk(ev.origin) || !S.p) return;
   var it = ev.data.item || {};
   if(String(it.style || '').toUpperCase() !== String(S.p.style).toUpperCase()) return;
   S.quoteEditId = ev.data.editId || null;
@@ -6649,7 +6653,7 @@ window.addEventListener('message', function(ev){
    sends the method, the print spots (a few candidate keys each, first one
    this product offers wins), ink counts and the size breakdown. */
 window.addEventListener('message', function(ev){
-  if(!QUOTE || ev.origin !== QUOTE_ORIGIN || !ev.data || ev.data.type !== 'alive-quote-price' || !S.p) return;
+  if(!QUOTE || !ev.data || ev.data.type !== 'alive-quote-price' || !quoteOk(ev.origin) || !S.p) return;
   var r = ev.data.req || {}, out = {type:'alive-quote-priced', id:r.id, style:S.p.style};
   try{
     var ms = E.decoMethods(S.p), m = ms.indexOf(r.method) > -1 ? r.method : ms[0];
