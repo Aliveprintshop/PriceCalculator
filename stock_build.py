@@ -66,6 +66,26 @@ def norm_size(s):
             "XX-LARGE": "2XL", "XXX-LARGE": "3XL", "XXXX-LARGE": "4XL", "XXXXX-LARGE": "5XL"}.get(s, s)
 
 
+# SanMar's stock file abbreviates colour names ("Dk Hthr Grey", "Ath Maroon")
+# and splits one colour over several inventory keys (one per size range), so
+# products.json's single key misses most sizes. Expand the usual abbreviations,
+# and learn "this file's colour name = that catalog colour" from rows that do
+# match by key (8 Dec 2026).
+ABBR = {"ath": "athletic", "athl": "athletic", "dk": "dark", "drk": "dark", "lt": "light", "lgt": "light", "hthr": "heather",
+        "htr": "heather", "hth": "heather", "hthrd": "heathered", "grey": "gray", "gry": "gray", "mltry": "military",
+        "antqu": "antique", "ant": "antique", "chry": "cherry", "choc": "chocolate", "brn": "brown", "ny": "navy", "nvy": "navy",
+        "tr": "true", "cl": "classic", "ryl": "royal", "rl": "royal", "mroon": "maroon", "mrn": "maroon", "org": "orange",
+        "orng": "orange", "orn": "orange", "grn": "green", "blk": "black", "wht": "white", "chrcl": "charcoal", "char": "charcoal",
+        "slv": "silver", "pur": "purple", "prpl": "purple", "brght": "bright", "brt": "bright", "burg": "burgundy", "mediter": "mediterranean",
+        "frst": "forest", "kly": "kelly", "crdnl": "cardinal", "sfty": "safety", "ylw": "yellow", "yel": "yellow", "pk": "pink",
+        "turq": "turquoise", "aqu": "aqua", "irn": "iron", "stl": "steel", "nat": "natural", "vint": "vintage", "wshd": "washed"}
+
+
+def cnorm(s):
+    toks = re.findall(r"[a-z0-9]+", str(s or "").lower())
+    return "".join(ABBR.get(t, t) for t in toks)
+
+
 def safe_key(style):
     return re.sub(r"[^A-Z0-9_-]", "_", str(style).upper())
 
@@ -102,7 +122,7 @@ def sanmar_stock(products):
     log(f"  SanMar: downloaded {got} ({local.stat().st_size // 1024} KB)")
 
     # products.json side: inventory key -> (style, colour name); style+colour name fallback
-    by_ikey, by_name, styles = {}, {}, set()
+    by_ikey, by_name, by_exp, styles = {}, {}, {}, set()
     for p in products:
         if p.get("source") not in (None, "", "sanmar"):
             continue
@@ -112,50 +132,59 @@ def sanmar_stock(products):
             if c.get("ikey"):
                 by_ikey[str(c["ikey"]).strip()] = (st, c["name"])
             by_name[(st.upper(), norm(c.get("name")))] = (st, c["name"])
+            by_exp[(st.upper(), cnorm(c.get("name")))] = (st, c["name"])
 
     out = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int)))
     miss = collections.Counter()
-    rows = hit = 0
-    with open(local, encoding="latin-1", newline="") as f:
-        rd = csv.reader(f, delimiter="|", quotechar='"')
-        first = next(rd, None)
-        idx = {"ikey": 0, "style": 2, "color": 3, "size": 4, "wh": 5, "qty": 6}
-        if first and any("CATALOG" in (x or "").upper() for x in first):
-            h = [re.sub(r"[\s#]+", "", (x or "").upper()) for x in first]
-            def find(*names):
-                for n in names:
-                    if n in h:
-                        return h.index(n)
-                return None
-            idx = {"ikey": find("INVENTORY_KEY", "INVENTORYKEY"), "style": find("CATALOG_NO", "CATALOGNO"),
-                   "color": find("CATALOG_COLOR", "CATALOGCOLOR"), "size": find("SIZE"),
-                   "qty": find("QUANTITY", "QTY"), "wh": find("WHSE_NO", "WHSENO", "WHSE")}
-            first = None
-        for row in (_chain(first, rd) if first else rd):
-            rows += 1
-            try:
-                ik = row[idx["ikey"]].strip() if idx["ikey"] is not None else ""
-                st = row[idx["style"]].strip()
-                q = int(float(row[idx["qty"]] or 0))
-                sz = norm_size(row[idx["size"]])
-                col = row[idx["color"]].strip()
-            except (IndexError, ValueError, TypeError):
-                continue
-            m = by_ikey.get(ik) or by_name.get((st.upper(), norm(col)))
-            if not m:
-                if st.upper() in styles:
-                    miss[(st, col, ik)] += 1
-                continue
-            hit += 1
-            out[m[0]][m[1]][sz] += max(0, q)
-            if idx.get("wh") is not None:
-                try:
-                    w = str(int(float(row[idx["wh"]] or 0)))
-                    addw("sanmar", m[0], m[1], sz, w, q, SANMAR_WH.get(w))
-                except (IndexError, ValueError):
-                    pass
+    alias = {}
+    for learn in (True, False):
+      rows = hit = 0
+      with open(local, encoding="latin-1", newline="") as f:
+          rd = csv.reader(f, delimiter="|", quotechar='"')
+          first = next(rd, None)
+          idx = {"ikey": 0, "style": 2, "color": 3, "size": 4, "wh": 5, "qty": 6}
+          if first and any("CATALOG" in (x or "").upper() for x in first):
+              h = [re.sub(r"[\s#]+", "", (x or "").upper()) for x in first]
+              def find(*names):
+                  for n in names:
+                      if n in h:
+                          return h.index(n)
+                  return None
+              idx = {"ikey": find("INVENTORY_KEY", "INVENTORYKEY"), "style": find("CATALOG_NO", "CATALOGNO"),
+                     "color": find("CATALOG_COLOR", "CATALOGCOLOR"), "size": find("SIZE"),
+                     "qty": find("QUANTITY", "QTY"), "wh": find("WHSE_NO", "WHSENO", "WHSE")}
+              first = None
+          for row in (_chain(first, rd) if first else rd):
+              rows += 1
+              try:
+                  ik = row[idx["ikey"]].strip() if idx["ikey"] is not None else ""
+                  st = row[idx["style"]].strip()
+                  q = int(float(row[idx["qty"]] or 0))
+                  sz = norm_size(row[idx["size"]])
+                  col = row[idx["color"]].strip()
+              except (IndexError, ValueError, TypeError):
+                  continue
+              if learn:
+                  m = by_ikey.get(ik)
+                  if m:
+                      alias.setdefault((st.upper(), norm(col)), m)
+                  continue
+              m = (by_ikey.get(ik) or alias.get((st.upper(), norm(col))) or by_name.get((st.upper(), norm(col)))
+                   or by_exp.get((st.upper(), cnorm(col))))
+              if not m:
+                  if st.upper() in styles:
+                      miss[(st, col, ik)] += 1
+                  continue
+              hit += 1
+              out[m[0]][m[1]][sz] += max(0, q)
+              if idx.get("wh") is not None:
+                  try:
+                      w = str(int(float(row[idx["wh"]] or 0)))
+                      addw("sanmar", m[0], m[1], sz, w, q, SANMAR_WH.get(w))
+                  except (IndexError, ValueError):
+                      pass
     log(f"  SanMar: {rows} stock rows, {hit} matched, {len(out)} styles; {len(miss)} unmatched colours of our styles")
-    for (st, col, ik), n in sorted(miss.items(), key=lambda x: (x[0][0] not in ("NL6210", "PC54", "5000", "18500"), -x[1]))[:60]:
+    for (st, col, ik), n in sorted(miss.items(), key=lambda x: (x[0][0] not in ("NL6210", "PC54", "5000", "18500"), -x[1]))[:25]:
         have = [c for (s2, c), _ in by_name.items() if s2 == st.upper()][:12]
         log(f"    unmatched {st} | {col} | ikey {ik} | {n} rows | ours: {', '.join(have)}")
     return out
