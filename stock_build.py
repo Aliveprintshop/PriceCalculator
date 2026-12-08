@@ -43,6 +43,7 @@ SS_WH = {"NV": ("Reno, NV", 39.53, -119.81), "IL": ("Lockport, IL", 41.59, -88.0
          "OH": ("West Chester, OH", 39.33, -84.41), "FL": ("Orlando, FL", 28.54, -81.38), "CA": ("California", 34.05, -118.24),
          "NJ": ("New Jersey", 40.06, -74.41), "WA": ("Washington", 47.38, -122.23)}
 ASC_WH = {"CA": ("California", 33.87, -118.22), "NC": ("North Carolina", 35.23, -80.84)}
+LANE7_WH = {"CADC": ("Baldwin Park, CA", 34.09, -117.96), "NCDC": ("Gastonia, NC", 35.26, -81.19)}
 
 
 def addw(vend, st, col, sz, wh, q, info):
@@ -367,40 +368,62 @@ def _pool(fn, items, workers=4):
 
 
 def lane7_stock(products):
-    """Lane Seven Inventory 1.2.1: per style, quantity by colour code + size."""
+    """Lane Seven Inventory 2.0.0 (inventory2.php): per part, quantity by
+    warehouse (California, North Carolina).
+
+    Changed 8 Dec 2026: the old 1.2.1 service (inventory.php) returned numbers
+    that don't match Lane Seven's warehouses (e.g. LS11001 Latte S: 302 there,
+    0 in both warehouses), so the quote page showed stock that wasn't there."""
     uid, pw = os.environ.get("LANE7_ID", "").strip(), os.environ.get("LANE7_PASSWORD", "").strip()
     if not uid or not pw:
         log("::warning::Lane Seven secrets missing - no Lane Seven stock")
         return {}
-    url = "https://promostandards.lanesevenapparel.com/inventory.php"
-    ns = "http://www.promostandards.org/WSDL/InventoryService/1.0.0/"
+    url = "https://promostandards.lanesevenapparel.com/inventory2.php"
     mine = [p for p in products if p.get("source") == "lane7"]
+
+    def num(e, name):
+        for c in e.iter():
+            if _L(c.tag) == name:
+                for v in c.iter():
+                    if _L(v.tag) == "value":
+                        try:
+                            return int(float((v.text or "0").strip()))
+                        except ValueError:
+                            return 0
+        return 0
 
     def one(p):
         st = str(p["style"])
-        x = (f'<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="{ns}">'
-             f'<soapenv:Header/><soapenv:Body><ns:Request><ns:wsVersion>1.2.1</ns:wsVersion>'
-             f'<ns:id>{_esc(uid)}</ns:id><ns:password>{_esc(pw)}</ns:password>'
-             f'<ns:productID>{_esc(p.get("vendor_style") or st)}</ns:productID><ns:productIDtype>Supplier</ns:productIDtype>'
-             f'</ns:Request></soapenv:Body></soapenv:Envelope>')
+        x = ('<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" '
+             'xmlns:ns="http://www.promostandards.org/WSDL/Inventory/2.0.0/" '
+             'xmlns:shar="http://www.promostandards.org/WSDL/Inventory/2.0.0/SharedObjects/">'
+             '<soapenv:Header/><soapenv:Body><ns:GetInventoryLevelsRequest>'
+             f'<shar:wsVersion>2.0.0</shar:wsVersion><shar:id>{_esc(uid)}</shar:id><shar:password>{_esc(pw)}</shar:password>'
+             f'<shar:productId>{_esc(p.get("vendor_style") or st)}</shar:productId>'
+             '</ns:GetInventoryLevelsRequest></soapenv:Body></soapenv:Envelope>')
         root = _xml(_soap(url, x))
         if root is None:
             return st, None
         code2name = {str(c.get("code") or "").upper(): c["name"] for c in p.get("colors") or []}
         out = collections.defaultdict(dict)
-        for v in root.iter():
-            if _L(v.tag) != "ProductVariationInventory":
+        for pi in root.iter():
+            if _L(pi.tag) != "PartInventory":
                 continue
-            col = code2name.get(_txt(v, "attributeColor").upper())
+            col = code2name.get(_txt(pi, "partColor").upper())
             if not col:
                 continue
-            sz = norm_size(_txt(v, "attributeSize"))
+            sz = norm_size(_txt(pi, "labelSize"))
             sz = {"XXL": "2XL", "XXXL": "3XL"}.get(sz, sz)
-            try:
-                q = int(float(_txt(v, "quantityAvailable") or 0))
-            except ValueError:
-                continue
-            out[col][sz] = out[col].get(sz, 0) + max(0, q)
+            locs = [c for c in pi.iter() if _L(c.tag) == "InventoryLocation"]
+            tot = 0
+            for loc in locs:
+                lid = _txt(loc, "inventoryLocationId").upper() or "L7"
+                q = max(0, num(loc, "inventoryLocationQuantity"))
+                tot += q
+                addw("lane7", st, col, sz, lid, q, LANE7_WH.get(lid))
+            if not locs:
+                tot = max(0, num(pi, "quantityAvailable"))
+            out[col][sz] = out[col].get(sz, 0) + tot
         return st, out or None
 
     res = {st: d for st, d in _pool(one, mine) if d}
