@@ -365,6 +365,8 @@
 #alive-flow .mbar .v{font-family:var(--disp);font-size:22px;font-weight:800;letter-spacing:-.02em;
   color:var(--blue-dark);line-height:1.15;}
 #alive-flow .mbar .s{font-size:11.5px;color:var(--text3);}
+#alive-flow .mbar .s .fewer{display:block;margin-top:2px;font-weight:600;color:#15803d;}
+#alive-flow .mbar .s .fewer .sep{display:none;}
 #alive-flow .mbar .cta{margin:0 0 0 auto;flex:0 1 360px;width:auto;padding:15px 16px;font-size:13.5px;}
 @media(max-width:560px){#alive-flow .mbar .cta{flex:1 1 auto;font-size:12.5px;padding:14px 10px;}
   #alive-flow .mbar .v{font-size:19px;}}
@@ -858,6 +860,8 @@
 #alive-flow .mbar .v{font-family:var(--disp);font-size:22px;font-weight:800;letter-spacing:-.02em;
   color:var(--blue-dark);line-height:1.15;}
 #alive-flow .mbar .s{font-size:11.5px;color:var(--text3);}
+#alive-flow .mbar .s .fewer{display:block;margin-top:2px;font-weight:600;color:#15803d;}
+#alive-flow .mbar .s .fewer .sep{display:none;}
 #alive-flow .mbar .cta{margin:0 0 0 auto;flex:0 1 360px;width:auto;padding:15px 16px;font-size:13.5px;}
 @media(max-width:560px){#alive-flow .mbar .cta{flex:1 1 auto;font-size:12.5px;padding:14px 10px;}
   #alive-flow .mbar .v{font-size:19px;}}
@@ -3457,6 +3461,16 @@ function inkFor(key){
   return Math.max(1, Math.min(E.MAX_INK, n));
 }
 function minQ(){ return E.minQty(S.p, pricingCfg(S.est)); }
+/* The page opens priced at 48 pieces (or the minimum, if higher) and says
+   underneath that the order can start at the minimum (Austin, 8 Dec 2026). */
+var OPEN_QTY = 48;
+function openEst(p){ return Math.max(OPEN_QTY, E.minQty(p, pricingCfg(24))); }
+function fewerLine(){
+  var m = minQ(); if(!S.p || priceQty() <= m) return '';
+  var c = pricingCfg(m), u = withShip(E.unitPrice(S.p, c), m);
+  if(u == null || isNaN(u)) return '';
+  return '<span class="fewer"><span class="sep"> · </span>Need fewer? Order from ' + m + ' pcs: ' + money(u) + '/pc</span>';
+}
 /* ---- FedEx ground shipping inside the price per piece (27 Nov 2026) ---- */
 var SHIPQ = {};
 function lsGet(k){ try{ return localStorage.getItem(k) || ''; }catch(e){ return ''; } }
@@ -3765,7 +3779,12 @@ function barSub(){
   var q = realQty(), t = orderTotal();
   /* before any sizes are in, the bar sets the expectation rather than guessing */
   var fs = (S.p && !S.p._pcna) ? ' · <span class="fship"><svg width="15" height="11" viewBox="0 0 24 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"><path d="M1 2h13v10H1zM14 6h5l4 4v2h-9z"/><circle cx="6" cy="14" r="2" fill="#fff"/><circle cx="18" cy="14" r="2" fill="#fff"/></svg>Free Shipping</span>' : '';
-  if(!q) return minQ() + ' piece minimum · ' + basisLabel() + fs;
+  if(!q){
+    if(priceQty() > minQ()) return 'at ' + priceQty() + ' pcs · ' + basisLabel() + fs + fewerLine();
+    return minQ() + ' piece minimum · ' + basisLabel() + fs;
+  }
+  /* One-size items (hats, bags) start with the 48 filled in: keep the note until it's changed. */
+  if(isOneSize() && S.estAuto && q === S.est && q > minQ()) return money(t) + ' total · ' + q + ' pcs' + fs + fewerLine();
   if(q < minQ()) return q + ' pcs · add ' + minGap() + ' to reach ' + minQ();
   return money(t) + ' total · ' + q + ' pcs' + fs;
 }
@@ -4594,7 +4613,7 @@ function setMethod(m){
   S.locs = S.locs.filter(function(k){ return LOC[k]; });
   if(!S.locs.length) S.locs = [defaultLoc(m)];
   /* Still on the opening estimate: follow the new method's minimum. */
-  if(S.estAuto && S.p) S.est = E.minQty(S.p, pricingCfg(24));
+  if(S.estAuto && S.p) S.est = openEst(S.p);
   Object.keys(S.art).forEach(function(k){ if(!LOC[k]) delete S.art[k]; });
 }
 function methodTabs(){
@@ -6612,7 +6631,7 @@ function boot(data){
   if(E.isEmbroideryOnly(p)) setMethod('em');
   /* Hand-off from the /start landing page: ?method=sp|ht|em&qty=48&intent=upload */
   var wm = qp('method'); if(wm && E.decoMethods(p).indexOf(wm) > -1) setMethod(wm);
-  S.est = Math.max(CONFIG.defaultEstimate, E.minQty(p, pricingCfg(24)));
+  S.est = Math.max(CONFIG.defaultEstimate, openEst(p));
   S.estAuto = !CONFIG.defaultEstimate;
   var wq = parseInt(qp('qty'), 10);
   if(wq > 0 && wq < 100000){ S.est = Math.max(wq, E.minQty(p, pricingCfg(wq))); S.estAuto = false; }
