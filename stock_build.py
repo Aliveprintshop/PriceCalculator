@@ -30,6 +30,28 @@ DIP_PATHS = ["sanmar_dip.txt", "SanMarPDD/sanmar_dip.txt", "Sanmar_dip.txt", "Sa
              "SanMarDIP/sanmar_dip.txt"]
 
 
+# Stock by warehouse (Austin, 8 Dec 2026): the quote builder shows the
+# warehouse closest to the shop. Each stock file gets "w" (colour -> size ->
+# warehouse -> qty) and "wh" (warehouse -> [name, lat, lon]); "c" is unchanged.
+WH = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int))))
+WHINFO = {}
+SANMAR_WH = {"1": ("Seattle, WA", 47.61, -122.33), "2": ("Cincinnati, OH", 39.10, -84.51), "3": ("Dallas, TX", 32.78, -96.80),
+             "4": ("Reno, NV", 39.53, -119.81), "5": ("Robbinsville, NJ", 40.21, -74.62), "6": ("Jacksonville, FL", 30.33, -81.66),
+             "7": ("Minneapolis, MN", 44.98, -93.27), "12": ("Phoenix, AZ", 33.45, -112.07), "31": ("Richmond, VA", 37.54, -77.44)}
+SS_WH = {"NV": ("Reno, NV", 39.53, -119.81), "IL": ("Lockport, IL", 41.59, -88.06), "KS": ("Olathe, KS", 38.88, -94.82),
+         "TX": ("Fort Worth, TX", 32.75, -97.33), "GA": ("McDonough, GA", 33.45, -84.15), "PA": ("Hazleton, PA", 40.96, -75.97),
+         "OH": ("West Chester, OH", 39.33, -84.41), "FL": ("Orlando, FL", 28.54, -81.38), "CA": ("California", 34.05, -118.24),
+         "NJ": ("New Jersey", 40.06, -74.41), "WA": ("Washington", 47.38, -122.23)}
+ASC_WH = {"CA": ("California", 33.87, -118.22), "NC": ("North Carolina", 35.23, -80.84)}
+
+
+def addw(vend, st, col, sz, wh, q, info):
+    key = f"{vend}:{wh}"
+    WH[(vend, str(st))][col][sz][key] += max(0, q)
+    if key not in WHINFO:
+        WHINFO[key] = [info[0], info[1], info[2]] if info else [str(wh), None, None]
+
+
 def log(m):
     print(m, flush=True)
 
@@ -96,7 +118,7 @@ def sanmar_stock(products):
     with open(local, encoding="latin-1", newline="") as f:
         rd = csv.reader(f, delimiter="|", quotechar='"')
         first = next(rd, None)
-        idx = {"ikey": 0, "style": 2, "color": 3, "size": 4, "qty": 6}
+        idx = {"ikey": 0, "style": 2, "color": 3, "size": 4, "wh": 5, "qty": 6}
         if first and any("CATALOG" in (x or "").upper() for x in first):
             h = [re.sub(r"[\s#]+", "", (x or "").upper()) for x in first]
             def find(*names):
@@ -106,7 +128,7 @@ def sanmar_stock(products):
                 return None
             idx = {"ikey": find("INVENTORY_KEY", "INVENTORYKEY"), "style": find("CATALOG_NO", "CATALOGNO"),
                    "color": find("CATALOG_COLOR", "CATALOGCOLOR"), "size": find("SIZE"),
-                   "qty": find("QUANTITY", "QTY")}
+                   "qty": find("QUANTITY", "QTY"), "wh": find("WHSE_NO", "WHSENO", "WHSE")}
             first = None
         for row in (_chain(first, rd) if first else rd):
             rows += 1
@@ -123,6 +145,12 @@ def sanmar_stock(products):
                 continue
             hit += 1
             out[m[0]][m[1]][sz] += max(0, q)
+            if idx.get("wh") is not None:
+                try:
+                    w = str(int(float(row[idx["wh"]] or 0)))
+                    addw("sanmar", m[0], m[1], sz, w, q, SANMAR_WH.get(w))
+                except (IndexError, ValueError):
+                    pass
     log(f"  SanMar: {rows} stock rows, {hit} matched, {len(out)} styles")
     return out
 
@@ -188,6 +216,10 @@ def ss_stock(products):
             sz = re.sub(r"\s+", " ", str(k.get("sizeName") or "").strip()).upper()
             sz = "OSFA" if sz in one else {"XXL": "2XL", "XXXL": "3XL", "2X": "2XL", "3X": "3XL"}.get(sz, sz)
             out[st][k.get("colorName") or "Standard"][sz] += max(0, int(q or 0))
+            for w in k.get("warehouses") or []:
+                ab = str(w.get("warehouseAbbr") or "").upper().strip()
+                if ab:
+                    addw("ss", st, k.get("colorName") or "Standard", sz, ab, int(w.get("qty") or 0), SS_WH.get(ab))
             n += 1
     log(f"  S&S: {len(styles)} styles, {n} SKUs")
     return out
@@ -241,6 +273,9 @@ def ascolour_stock(products):
             if not m or m[0] not in have:
                 continue
             out[m[0]][m[1]][m[2]] += max(0, int(r.get("quantity") or 0))
+            wh = str(r.get("warehouse") or r.get("warehouseCode") or "").upper().strip()
+            if wh:
+                addw("ascolour", m[0], m[1], m[2], wh, int(r.get("quantity") or 0), ASC_WH.get(wh))
             n += 1
         if len(got) < 250:
             break
@@ -406,7 +441,12 @@ def main():
             data = {}
         for st, cols in data.items():
             with open(OUT / (safe_key(st) + ".json"), "w") as f:
-                json.dump({"t": NOW, "v": vend, "c": {c: dict(s) for c, s in cols.items()}}, f, separators=(",", ":"))
+                doc = {"t": NOW, "v": vend, "c": {c: dict(s) for c, s in cols.items()}}
+                w = WH.get((vend, str(st)))
+                if w:
+                    doc["w"] = {c: {z: dict(ws) for z, ws in sz.items()} for c, sz in w.items()}
+                    doc["wh"] = {k: WHINFO[k] for k in {k for sz in w.values() for ws in sz.values() for k in ws}}
+                json.dump(doc, f, separators=(",", ":"))
         meta["styles"][vend] = len(data)
     json.dump(meta, open(OUT / "_meta.json", "w"))
     log(f"stock: {meta}")
