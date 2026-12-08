@@ -114,6 +114,7 @@ def sanmar_stock(products):
             by_name[(st.upper(), norm(c.get("name")))] = (st, c["name"])
 
     out = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(int)))
+    miss = collections.Counter()
     rows = hit = 0
     with open(local, encoding="latin-1", newline="") as f:
         rd = csv.reader(f, delimiter="|", quotechar='"')
@@ -142,6 +143,8 @@ def sanmar_stock(products):
                 continue
             m = by_ikey.get(ik) or by_name.get((st.upper(), norm(col)))
             if not m:
+                if st.upper() in styles:
+                    miss[(st, col, ik)] += 1
                 continue
             hit += 1
             out[m[0]][m[1]][sz] += max(0, q)
@@ -151,7 +154,10 @@ def sanmar_stock(products):
                     addw("sanmar", m[0], m[1], sz, w, q, SANMAR_WH.get(w))
                 except (IndexError, ValueError):
                     pass
-    log(f"  SanMar: {rows} stock rows, {hit} matched, {len(out)} styles")
+    log(f"  SanMar: {rows} stock rows, {hit} matched, {len(out)} styles; {len(miss)} unmatched colours of our styles")
+    for (st, col, ik), n in sorted(miss.items(), key=lambda x: -x[1])[:60]:
+        have = [c for (s2, c), _ in by_name.items() if s2 == st.upper()][:12]
+        log(f"    unmatched {st} | {col} | ikey {ik} | {n} rows | ours: {', '.join(have)}")
     return out
 
 
