@@ -1,635 +1,11 @@
 {
- "generated_at": "2026-12-07T03:53:51Z",
+ "generated_at": "2026-12-09T01:08:14Z",
  "source": "AS Colour API v1",
  "brands": [
   "AS Colour"
  ],
  "product_count": 358,
  "products": [
-  {
-   "style": "1001",
-   "name": "AS Colour Carrie Tote. 1001",
-   "brand": "AS Colour",
-   "category": "Bags",
-   "subcategory": "Bags",
-   "description": "Reinforced shoulder straps, one large main compartment One size 16.54in x 16.54in, Gusset width 3.74in, Strap length 28.35in. Heavy weight, 9.4 oz, 100% cotton canvas.",
-   "case_price": 6.7,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.88,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "OSFA"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Army",
-     "code": "ARMY",
-     "hex": "#4E4A36",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/22491/1001_CARRIE_TOTE_ARMY__99183.1751582052.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       61,
-       757,
-       949,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Black",
-     "code": "BLACK",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/4234/1001_CARRIE_TOTE_BLACK__14851.1751582052.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       69,
-       758,
-       947,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Bone",
-     "code": "BONE",
-     "hex": "#D1CDCA",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/11764/1001_CARRIE_TOTE_BONE__99775.1712716356.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       78,
-       760,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Burgundy",
-     "code": "BURGUNDY",
-     "hex": "#512024",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25432/1001_CARRIE_TOTE_BURGUNDY__69068.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       243,
-       70,
-       757,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Camel",
-     "code": "CAMEL",
-     "hex": "#A67A3F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3827/1001_CARRIE_TOTE_CAMEL__20768.1749680797.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       70,
-       758,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Charity Pink",
-     "code": "CHARITY PINK",
-     "hex": "#D56793",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25435/1001_CARRIE_TOTE_CHARITY_PINK__77787.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       240,
-       72,
-       760,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Coal",
-     "code": "COAL",
-     "hex": "#323031",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/23038/1001_CARRIE_TOTE_COAL__74875.1751582053.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       70,
-       758,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Cream",
-     "code": "CREAM",
-     "hex": "#FAF4E8",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/16740/1001_CARRIE_TOTE_CREAM__41450.1751582052.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       78,
-       760,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Dark Chocolate",
-     "code": "DARK CHOCOLATE",
-     "hex": "#3C2D26",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25431/1001_CARRIE_TOTE_DARK_CHOCOLATE__65674.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       240,
-       69,
-       757,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Forest Green",
-     "code": "FOREST GREEN",
-     "hex": "#355138",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25434/1001_CARRIE_TOTE_FOREST_GREEN__62399.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       69,
-       758,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Kelly Green",
-     "code": "KELLY GREEN",
-     "hex": "#027D4F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25438/1001_CARRIE_TOTE_KELLY_GREEN__46686.1782858499.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       69,
-       758,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Khaki",
-     "code": "KHAKI",
-     "hex": "#AD8F69",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/22114/1001_CARRIE_TOTE_KHAKI__24998.1751582052.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       243,
-       77,
-       758,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Liberty",
-     "code": "LIBERTY",
-     "hex": "#253668",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25436/1001_CARRIE_TOTE_LIBERTY__43450.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       240,
-       70,
-       765,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Mushroom",
-     "code": "MUSHROOM",
-     "hex": "#B2A795",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25430/1001_CARRIE_TOTE_MUSHROOM__65802.1782858497.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       240,
-       69,
-       758,
-       952,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Mustard",
-     "code": "MUSTARD",
-     "hex": "#E7AD52",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25433/1001_CARRIE_TOTE_MUSTARD__80770.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       69,
-       758,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Navy",
-     "code": "NAVY",
-     "hex": "#1E202C",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3829/1001_CARRIE_TOTE_NAVY__05262.1749680797.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       75,
-       758,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Orange",
-     "code": "ORANGE",
-     "hex": "#E56929",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25439/1001_CARRIE_TOTE_ORANGE__58021.1782858499.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       69,
-       760,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Petrol Blue",
-     "code": "PETROL BLUE",
-     "hex": "#404A53",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3830/1001_CARRIE_TOTE_PETROL_BLUE__01725.1749680797.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       77,
-       758,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Pine Green",
-     "code": "PINE GREEN",
-     "hex": "#1D342A",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25428/1001_CARRIE_TOTE_PINE_GREEN__15854.1782858495.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       70,
-       760,
-       951,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Pink",
-     "code": "PINK",
-     "hex": "#F0D2D4",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3826/1001_CARRIE_TOTE_PINK__25654.1749680797.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       242,
-       70,
-       757,
-       948,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Red",
-     "code": "RED",
-     "hex": "#BB1016",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25437/1001_CARRIE_TOTE_RED__04281.1782858498.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       240,
-       69,
-       760,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Sunset",
-     "code": "SUNSET",
-     "hex": "#F7C46C",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25429/1001_CARRIE_TOTE_SUNSET__82083.1782858497.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       240,
-       69,
-       758,
-       950,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Walnut",
-     "code": "WALNUT",
-     "hex": "#6B5A4A",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/11766/1001_CARRIE_TOTE_WALNUT__08100.1747692312.1280.1280.jpg?c=1",
-      "back_flat": null,
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       243,
-       93,
-       758,
-       948,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "1001",
-   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_1001_US.pdf",
-   "decoration_spec_sheet": null
-  },
   {
    "style": "1001C",
    "name": "AS Colour Carrie Camo Tote. 1001C",
@@ -4420,7 +3796,7 @@
    "brand": "AS Colour",
    "category": "Caps",
    "subcategory": "Headwear",
-   "description": "Introducing the AS Colour Cuff Safety Beanie, expertly crafted from mid-weight 100% acrylic with a tight knit for durability. Featuring a relaxed style with a cuffed hem and longer body, it offers comfort and high visibility. One size fits all, complete with a tear-out AS Colour label for personal customization. Mid weight, 100% acrylic.",
+   "description": "Introducing the AS Colour Cuff Safety Beanie, expertly crafted from mid-weight 100% acrylic with a tight knit for durability. Featuring a relaxed style with a cuffed hem and longer body, it offers comfort and enhanced visibility for daytime use. One size fits all, complete with a tear-out AS Colour label for personal customization. Mid weight, 100% acrylic.",
    "case_price": 5.7,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -6641,7 +6017,7 @@
    "brand": "AS Colour",
    "category": "Caps",
    "subcategory": "Headwear",
-   "description": "Stay safe and visible with the AS Colour Surf Safety Cap. Constructed from lightweight, quick-dry 100% recycled nylon, this mid-profile, unstructured snapback features a single front panel, plastic snapback closure, and tonal under-peak lining. Designed as a high-visibility safety garment, perfect for outdoor activities. Light weight, 100% recycled nylon.",
+   "description": "Stay safe and visible with the AS Colour Surf Safety Cap. Constructed from lightweight, quick-dry 100% recycled nylon, this mid-profile, unstructured snapback features a single front panel, plastic snapback closure, and tonal under-peak lining. An enhanced visibility garment for daytime use, perfect for outdoor activities. Light weight, 100% recycled nylon.",
    "case_price": 5.7,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -23983,6 +23359,65 @@
    "source": "ascolour",
    "vendor_style": "4001G",
    "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_4001G_US.pdf",
+   "decoration_spec_sheet": null
+  },
+  {
+   "style": "4001M",
+   "name": "AS Colour Maple Marle Tee. 4001M",
+   "brand": "AS Colour",
+   "category": "Women's",
+   "subcategory": "T-Shirts",
+   "description": "TO BE FILLED IN",
+   "case_price": 5.05,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 0.88,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "L"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Asphalt Heather",
+     "code": "ASPHALT HEATHER",
+     "hex": "#50504B",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1388/images/26269/4001M_MAPLE_MARLE_TEE_ASPHALT_MARLE__96796.1796615944.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1388/images/26271/4001M_MAPLE_MARLE_TEE_ASPHALT_MARLE_BACK__87440.1796587800.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1388/images/26273/4001M_MAPLE_MARLE_TEE_MAIN__18467.1796615945.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1388/images/26275/4001M_MAPLE_MARLE_TEE_FRONT__93299.1796615946.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       106,
+       87,
+       891,
+       919,
+       1000
+      ],
+      "b": [
+       106,
+       86,
+       893,
+       919,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "4001M",
+   "spec_sheet": null,
    "decoration_spec_sheet": null
   },
   {
@@ -50250,6 +49685,41 @@
      }
     },
     {
+     "name": "Navy",
+     "code": "NAVY",
+     "hex": "#1E202C",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/499/images/26264/5070_CLASSIC_PLUS_TEE_NAVY__13926.1796587669.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/499/images/26265/5070_CLASSIC_PLUS_TEE_NAVY_BACK__11522.1796587670.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/499/images/19702/5070_CLASSIC_PLUS_TEE_MAIN__99041.1740691830.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/499/images/19698/5070_CLASSIC_PLUS_TEE_FRONT__19845.1740691829.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/499/images/19700/5070_CLASSIC_PLUS_TEE_BACK__60915.1740691830.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/499/images/19699/5070_CLASSIC_PLUS_TEE_SIDE__47226.1740691829.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       84,
+       51,
+       916,
+       958,
+       1000
+      ],
+      "b": [
+       83,
+       52,
+       916,
+       960,
+       1000
+      ]
+     }
+    },
+    {
      "name": "White",
      "code": "WHITE",
      "hex": "#FFFFFF",
@@ -56254,7 +55724,7 @@
    "brand": "AS Colour",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Hooded Sweatshirts",
-   "description": "Stay safe and cozy in the AS Colour Stencil Safety Hood. This heavy-duty hoodie boasts a regular fit and is crafted from cotton rich anti-pill fleece. Designed with a lined hood, ribbed cuffs, and a kangaroo pocket, it's pre-shrunk for durability. Tested for high visibility with NZWTA Class F + Hi-Vis certification AS/NZS 1906.4, it ensures both comfort and safety. Mid-heavy weight, 10.3 oz, 65% recycled polyester 35% cotton anti-pill CVC fleece.",
+   "description": "Stay safe and cozy in the AS Colour Stencil Safety Hood. This heavy-duty hoodie boasts a regular fit and is crafted from cotton rich anti-pill fleece. Designed with a lined hood, ribbed cuffs, and a kangaroo pocket, it's pre-shrunk for durability. An enhanced visibility garment for daytime use, it ensures both comfort and safety. Mid-heavy weight, 10.3 oz, 65% recycled polyester 35% cotton anti-pill CVC fleece.",
    "case_price": 22.5,
    "case_sale_price": null,
    "sale_start_date": null,
