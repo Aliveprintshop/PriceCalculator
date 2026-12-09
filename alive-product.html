@@ -6602,6 +6602,10 @@ function fail(msg){
     '<a href="' + esc(productsUrl()) + '" data-allprod="1">&larr; Browse all products</a></div>';
   var ap = root.querySelector('[data-allprod]'); if(ap) ap.onclick = function(e){ e.preventDefault(); nav(productsUrl()); };
   broadcast();
+  /* Quote mode (Alive OS quotes, customer reorder): say straight away that
+     this item has no website price, instead of leaving the caller waiting
+     for its timeout. 9 Dec 2026. */
+  if(typeof QUOTE !== 'undefined' && QUOTE){ QUOTE_ORIGINS.forEach(function(o){ try{ window.parent.postMessage({type:'alive-quote-priced', ok:false, notFound:true, style:String(qp('style') || ''), error:'This item is not on the website, so there is no website price.'}, o); }catch(e){} }); }
 }
 function boot(data){
   var want = String(qp('style') || '').trim().toUpperCase();
