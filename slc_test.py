@@ -31,7 +31,7 @@ OUT = os.environ.get("SLC_OUT", "slc-out")
 SAMPLES = [s.strip() for s in os.environ.get("SLC_SAMPLES", "").split(",") if s.strip()]
 
 # From SLC's "Promostandards Guide" (2025-10-02). All Live, port 444.
-BASE = os.environ.get("SLC_BASE") or "https://www.slcactivewear.com/promostandard/services"   # connect.slcactivewear.com:444 has had an expired certificate since 1 Nov 2026
+BASE = os.environ.get("SLC_BASE") or "https://connect.slcactivewear.com:444/promostandard/services"   # certificate expired 1 Nov 2026; SLC must renew it (www. serves a web page, not the API)
 URL = {
     "product":   BASE + "/ProductDataService/",
     "pricing":   BASE + "/PricingAndConfigurationService/",
