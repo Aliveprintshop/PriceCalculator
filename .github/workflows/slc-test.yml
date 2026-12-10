@@ -1,0 +1,41 @@
+name: SLC Activewear connection test
+
+# Manual only. Does NOT deploy the site and does NOT touch sync.yml / products.json.
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: "SLC style IDs to test (comma-separated; blank = first 3)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test SLC PromoStandards login + sample data
+        env:
+          SLC_ID: ${{ secrets.SLC_ID }}
+          SLC_PASSWORD: ${{ secrets.SLC_PASSWORD }}
+          SLC_SAMPLES: ${{ github.event.inputs.samples }}
+          SLC_OUT: slc-out
+        run: python slc_test.py
+
+      - name: Save raw XML, no pricing (deleted after 1 day)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: slc-raw
+          path: slc-out/
+          retention-days: 1
+          if-no-files-found: ignore
