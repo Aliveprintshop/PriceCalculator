@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Certificate and address check (no login)
+        run: python slc_probe.py
+
       - name: Test SLC PromoStandards login + sample data
         env:
           SLC_ID: ${{ secrets.SLC_ID }}
