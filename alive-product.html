@@ -6742,14 +6742,14 @@ loadCatalog()
    After the FIRST logo of a visit lands on the design, offer two ways forward:
      - Continue my order: closes, leaves them on the design (they can still move
        or resize it, then Continue to sizes as before).
-     - Help me finish: name, email, phone, notes → GHL (same webhook as the cart
-       and the shared-project quote form, source "Help me finish (design page)",
-       tag help-me-finish) and the staff dashboard (capSend: puts the email on
+     - Help me finish: name, email, phone, notes → Alive OS Leads (/api/leads,
+       since 11 Dec 2026; was the GHL webhook), source "Help me finish (design page)" and the staff dashboard (capSend: puts the email on
        the artwork and saves the design as a draft, so it shows in Follow up).
    Decided with Spencer 16 Nov 2026. Lives on document.body, not in root, so a
    render() never wipes it. Waits for the ink-color question if that is open. */
 var UPC = {
-  ghl: 'https://services.leadconnectorhq.com/hooks/Ih3lwgAgJJ2eScDYpw30/webhook-trigger/56b87ba2-f86c-40c1-998a-3f336bce9f53',
+  /* Alive OS Leads (11 Dec 2026): the lead, its artwork and the rep alert live there; Alive OS copies the contact into GHL. */
+  leads: 'https://alive-orders.austin-662.workers.dev/api/leads',
   done: false, box: null, k: null, busy: false, form: {name:'', email:'', phone:'', notes:''}
 };
 var UPC_METHOD = {sp:'Screen printing', em:'Embroidery', ht:'Heat transfer'};
@@ -6910,7 +6910,7 @@ function upcSubmit(){
     };
     var fd = new FormData();
     Object.keys(payload).forEach(function(key){ fd.append(key, payload[key] == null ? '' : String(payload[key])); });
-    return fetch(UPC.ghl, {method:'POST', body:fd}).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); });
+    return fetch(UPC.leads, {method:'POST', body:fd}).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); });
   }).then(function(){
     UPC.busy = false;
     /* Staff dashboard: email on the artwork + saved design (Follow up list). Best effort. */
