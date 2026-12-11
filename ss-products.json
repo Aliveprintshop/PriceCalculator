@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:41:09Z",
+ "generated_at": "2026-12-11T07:16:35Z",
  "source": "S&S Activewear API v2",
  "brands": [
   "Imperial",
@@ -120,38 +120,6 @@
        172,
        983,
        828,
-       800
-      ]
-     }
-    },
-    {
-     "name": "White/ Navy/ Grey",
-     "code": "14",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100606_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100606_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100606_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       178,
-       983,
-       826,
-       800
-      ],
-      "b": [
-       19,
-       170,
-       983,
-       832,
        800
       ]
      }
@@ -12177,38 +12145,6 @@
      }
     },
     {
-     "name": "White Shamrock",
-     "code": "17",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/97227_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/97227_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/97227_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       162,
-       981,
-       840,
-       800
-      ],
-      "b": [
-       19,
-       194,
-       981,
-       806,
-       800
-      ]
-     }
-    },
-    {
      "name": "Winter Blue",
      "code": "62",
      "hex": "#3474A6",
@@ -13541,7 +13477,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103015_f_fl.jpg",
@@ -13847,7 +13783,7 @@
     {
      "name": "Grey Heather",
      "code": "09",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/93983_f_fl.jpg",
@@ -14154,7 +14090,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/68754_f_fl.jpg",
@@ -14359,7 +14295,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/30562_f_fl.jpg",
@@ -14427,7 +14363,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/29201_f_fl.jpg",
@@ -14495,7 +14431,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31162_f_fl.jpg",
@@ -14665,7 +14601,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/134937_f_fl.jpg",
@@ -14733,7 +14669,7 @@
     {
      "name": "Smoke",
      "code": "59",
-     "hex": "#D7D7D7",
+     "hex": "#D7D2CB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/134939_f_fl.jpg",
@@ -14935,7 +14871,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135051_f_fl.jpg",
@@ -15035,7 +14971,7 @@
     {
      "name": "Smoke",
      "code": "59",
-     "hex": "#D7D7D7",
+     "hex": "#D7D2CB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135053_f_fl.jpg",
@@ -15237,7 +15173,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135055_f_fl.jpg",
@@ -15337,7 +15273,7 @@
     {
      "name": "Smoke",
      "code": "59",
-     "hex": "#D7D7D7",
+     "hex": "#D7D2CB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/114621_f_fl.jpg",
@@ -15695,7 +15631,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135056_f_fl.jpg",
@@ -15763,7 +15699,7 @@
     {
      "name": "Smoke",
      "code": "59",
-     "hex": "#D7D7D7",
+     "hex": "#D7D2CB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/114639_f_fl.jpg",
@@ -15866,7 +15802,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135057_f_fl.jpg",
@@ -15934,7 +15870,7 @@
     {
      "name": "Smoke",
      "code": "59",
-     "hex": "#D7D7D7",
+     "hex": "#D7D2CB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/114642_f_fl.jpg",
@@ -16176,7 +16112,7 @@
     {
      "name": "Army Heather",
      "code": "52",
-     "hex": "#454A31",
+     "hex": "#535435",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140769_f_fl.jpg",
@@ -16340,7 +16276,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "04",
-     "hex": "#7E8083",
+     "hex": "#54585A",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140772_f_fl.jpg",
@@ -16372,7 +16308,7 @@
     {
      "name": "Ivory Heather",
      "code": "24",
-     "hex": "#EDEADF",
+     "hex": "#C5B9AC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140774_f_fl.jpg",
@@ -16404,7 +16340,7 @@
     {
      "name": "Navy Heather",
      "code": "68",
-     "hex": "#032E52",
+     "hex": "#1F2A44",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140773_f_fl.jpg",
@@ -17209,7 +17145,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64900_f_fl.jpg",
@@ -17412,7 +17348,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/69357_f_fl.jpg",
@@ -17480,7 +17416,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/79649_f_fl.jpg",
@@ -17892,7 +17828,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/52957_f_fl.jpg",
@@ -18229,7 +18165,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/52962_f_fl.jpg",
@@ -18398,7 +18334,7 @@
     {
      "name": "Navy Heather",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50457_f_fl.jpg",
@@ -18536,7 +18472,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65065_f_fl.jpg",
@@ -18776,7 +18712,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/45079_f_fl.jpg",
@@ -19083,7 +19019,7 @@
     {
      "name": "Classic Navy",
      "code": "30",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86209_f_fl.jpg",
@@ -19151,7 +19087,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86208_f_fl.jpg",
@@ -19219,7 +19155,7 @@
     {
      "name": "Light Pink",
      "code": "31",
-     "hex": "#EEBFDB",
+     "hex": "#EABEDB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103001_f_fl.jpg",
@@ -19287,7 +19223,7 @@
     {
      "name": "Mint",
      "code": "17",
-     "hex": "#8ADADE",
+     "hex": "#88DBDF",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/102999_f_fl.jpg",
@@ -19321,7 +19257,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94093_f_fl.jpg",
@@ -19355,7 +19291,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/102996_f_fl.jpg",
@@ -19628,7 +19564,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86212_f_fl.jpg",
@@ -19662,7 +19598,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94095_f_fl.jpg",
@@ -19696,7 +19632,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103004_f_fl.jpg",
@@ -19813,10 +19749,11 @@
    "sale_start_date": null,
    "sale_end_date": null,
    "msrp": null,
-   "piece_weight_lbs": 0.77,
+   "piece_weight_lbs": 0.79,
    "product_status": "Regular",
    "discontinued": false,
    "available_sizes": [
+    "XXS",
     "XS",
     "S",
     "M",
@@ -19895,7 +19832,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/142979_f_fl.jpg",
@@ -20126,7 +20063,7 @@
     {
      "name": "Cherry",
      "code": "09",
-     "hex": "#D8132E",
+     "hex": "#EF3340",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140785_f_fl.jpg",
@@ -20158,7 +20095,7 @@
     {
      "name": "Classic Navy",
      "code": "75",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139315_f_fl.jpg",
@@ -20226,7 +20163,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/110238_f_fl.jpg",
@@ -20328,7 +20265,7 @@
     {
      "name": "Lime",
      "code": "08",
-     "hex": "#008A5A",
+     "hex": "#00965E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140784_f_fl.jpg",
@@ -20360,7 +20297,7 @@
     {
      "name": "Melon",
      "code": "06",
-     "hex": "#F28659",
+     "hex": "#FF8D6D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140780_f_fl.jpg",
@@ -20597,7 +20534,7 @@
     {
      "name": "Watermelon",
      "code": "03",
-     "hex": "#D84951",
+     "hex": "#E03E52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140776_f_fl.jpg",
@@ -21059,7 +20996,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/110232_f_fl.jpg",
@@ -21093,7 +21030,7 @@
     {
      "name": "Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/110233_f_fl.jpg",
@@ -21161,7 +21098,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/113794_f_fl.jpg",
@@ -21195,7 +21132,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/113795_f_fl.jpg",
@@ -21696,7 +21633,7 @@
     {
      "name": "Grey Heather",
      "code": "09",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139316_f_fl.jpg",
@@ -21728,7 +21665,7 @@
     {
      "name": "Navy",
      "code": "75",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139317_f_fl.jpg",
@@ -21795,7 +21732,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/141134_f_fl.jpg",
@@ -21827,7 +21764,7 @@
     {
      "name": "Royal",
      "code": "79",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/141136_f_fl.jpg",
@@ -22501,7 +22438,7 @@
     {
      "name": "Dark Green",
      "code": "54",
-     "hex": "#064F30",
+     "hex": "#154734",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/29198_f_fl.jpg",
@@ -22671,7 +22608,7 @@
     {
      "name": "Dusty Pink",
      "code": "31",
-     "hex": "#FBD6E1",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/105702_f_fl.jpg",
@@ -22808,7 +22745,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/19812_f_fl.jpg",
@@ -22876,7 +22813,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "36",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31167_f_fl.jpg",
@@ -22979,7 +22916,7 @@
     {
      "name": "Light Pink",
      "code": "30",
-     "hex": "#EEBFDB",
+     "hex": "#EABEDB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/67644_f_fl.jpg",
@@ -23047,7 +22984,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/29197_f_fl.jpg",
@@ -23081,7 +23018,7 @@
     {
      "name": "Mint",
      "code": "19",
-     "hex": "#8ADADE",
+     "hex": "#88DBDF",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/67559_f_fl.jpg",
@@ -23115,7 +23052,7 @@
     {
      "name": "Navy",
      "code": "06",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/104927_f_fl.jpg",
@@ -23149,7 +23086,7 @@
     {
      "name": "Peach",
      "code": "08",
-     "hex": "#FEC282",
+     "hex": "#FECB8B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76731_f_fl.jpg",
@@ -23250,7 +23187,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/19815_f_fl.jpg",
@@ -23284,7 +23221,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/19816_f_fl.jpg",
@@ -23861,7 +23798,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/19417_f_fl.jpg",
@@ -23895,7 +23832,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "36",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31168_f_fl.jpg",
@@ -23929,7 +23866,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/52974_f_fl.jpg",
@@ -23959,7 +23896,7 @@
     {
      "name": "Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/19418_f_fl.jpg",
@@ -23993,7 +23930,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/19419_f_fl.jpg",
@@ -24023,7 +23960,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31169_f_fl.jpg",
@@ -24593,7 +24530,7 @@
     {
      "name": "Classic Navy",
      "code": "78",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139314_f_fl.jpg",
@@ -24627,7 +24564,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/110243_f_fl.jpg",
@@ -24822,7 +24759,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140804_f_fl.jpg",
@@ -25161,7 +25098,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86976_f_fl.jpg",
@@ -25195,7 +25132,7 @@
     {
      "name": "Dusty Pink",
      "code": "30",
-     "hex": "#FBD6E1",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86979_f_fl.jpg",
@@ -25263,7 +25200,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86977_f_fl.jpg",
@@ -25297,7 +25234,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86978_f_fl.jpg",
@@ -25365,7 +25302,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99412_f_fl.jpg",
@@ -25399,7 +25336,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99413_f_fl.jpg",
@@ -25638,7 +25575,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86983_f_fl.jpg",
@@ -25672,7 +25609,7 @@
     {
      "name": "Dusty Pink",
      "code": "30",
-     "hex": "#FBD6E1",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86984_f_fl.jpg",
@@ -25740,7 +25677,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86985_f_fl.jpg",
@@ -25774,7 +25711,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/86986_f_fl.jpg",
@@ -25842,7 +25779,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99416_f_fl.jpg",
@@ -25876,7 +25813,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99417_f_fl.jpg",
@@ -26048,7 +25985,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140064_f_fl.jpg",
@@ -26240,7 +26177,7 @@
     {
      "name": "Midnight Navy",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50439_f_fl.jpg",
@@ -26272,7 +26209,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50440_f_fl.jpg",
@@ -26920,7 +26857,7 @@
     {
      "name": "Midnight Navy",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50460_f_fl.jpg",
@@ -26954,7 +26891,7 @@
     {
      "name": "Moss",
      "code": "15",
-     "hex": "#526263",
+     "hex": "#004E42",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/83645_f_fl.jpg",
@@ -26988,7 +26925,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50461_f_fl.jpg",
@@ -27091,7 +27028,7 @@
     {
      "name": "Pacific",
      "code": "68",
-     "hex": "#97C1E5",
+     "hex": "#8BB8E8",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50462_f_fl.jpg",
@@ -27210,7 +27147,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/113426_f_fl.jpg",
@@ -27367,7 +27304,7 @@
     {
      "name": "Midnight",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60559_f_fl.jpg",
@@ -27397,7 +27334,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60560_f_fl.jpg",
@@ -27457,7 +27394,7 @@
     {
      "name": "Pacific",
      "code": "68",
-     "hex": "#97C1E5",
+     "hex": "#8BB8E8",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60562_f_fl.jpg",
@@ -27614,7 +27551,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103439_f_fl.jpg",
@@ -27745,7 +27682,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103442_f_fl.jpg",
@@ -28043,7 +27980,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97531_f_fl.jpg",
@@ -28111,7 +28048,7 @@
     {
      "name": "Pigment Light Blue",
      "code": "25",
-     "hex": "#97B6E0",
+     "hex": "#7BA6DE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97533_f_fl.jpg",
@@ -28145,7 +28082,7 @@
     {
      "name": "Pigment Maroon",
      "code": "85",
-     "hex": "#A45F77",
+     "hex": "#874B52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97534_f_fl.jpg",
@@ -28179,7 +28116,7 @@
     {
      "name": "Pigment Mint",
      "code": "19",
-     "hex": "#91C7CB",
+     "hex": "#6BBBAE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97535_f_fl.jpg",
@@ -28213,7 +28150,7 @@
     {
      "name": "Pigment Pink",
      "code": "30",
-     "hex": "#FEA9BE",
+     "hex": "#F67599",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97536_f_fl.jpg",
@@ -28315,7 +28252,7 @@
     {
      "name": "Pigment Yellow",
      "code": "28",
-     "hex": "#F9DE92",
+     "hex": "#F8E08E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/97539_f_fl.jpg",
@@ -28470,7 +28407,7 @@
     {
      "name": "Midnight Navy",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50474_f_fl.jpg",
@@ -28504,7 +28441,7 @@
     {
      "name": "Moss",
      "code": "17",
-     "hex": "#526263",
+     "hex": "#004E42",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/83649_f_fl.jpg",
@@ -28538,7 +28475,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50475_f_fl.jpg",
@@ -28641,7 +28578,7 @@
     {
      "name": "Pacific",
      "code": "68",
-     "hex": "#97C1E5",
+     "hex": "#8BB8E8",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50477_f_fl.jpg",
@@ -28762,7 +28699,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/113431_f_fl.jpg",
@@ -28891,7 +28828,7 @@
     {
      "name": "Midnight",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60552_f_fl.jpg",
@@ -28921,7 +28858,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60556_f_fl.jpg",
@@ -28981,7 +28918,7 @@
     {
      "name": "Pacific",
      "code": "68",
-     "hex": "#97C1E5",
+     "hex": "#8BB8E8",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60554_f_fl.jpg",
@@ -29139,7 +29076,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103433_f_fl.jpg",
@@ -29271,7 +29208,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103436_f_fl.jpg",
@@ -29388,7 +29325,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139592_f_fl.jpg",
@@ -29533,7 +29470,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139596_f_fl.jpg",
@@ -29556,7 +29493,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139597_f_fl.jpg",
@@ -29648,7 +29585,7 @@
     {
      "name": "Pigment Light Blue",
      "code": "25",
-     "hex": "#97B6E0",
+     "hex": "#7BA6DE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139601_f_fl.jpg",
@@ -29671,7 +29608,7 @@
     {
      "name": "Pigment Sage",
      "code": "15",
-     "hex": "#BFCACC",
+     "hex": "#B1C0BC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139602_f_fl.jpg",
@@ -29906,7 +29843,7 @@
     {
      "name": "Classic Navy",
      "code": "75",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139542_f_fl.jpg",
@@ -30092,7 +30029,7 @@
     {
      "name": "Grey Heather",
      "code": "59",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139548_f_fl.jpg",
@@ -30122,7 +30059,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/134164_f_fl.jpg",
@@ -30354,7 +30291,7 @@
     {
      "name": "Pigment Dusty Pink",
      "code": "30",
-     "hex": "#DEC5BC",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139551_f_fl.jpg",
@@ -30420,7 +30357,7 @@
     {
      "name": "Pigment Light Blue",
      "code": "25",
-     "hex": "#97B6E0",
+     "hex": "#7BA6DE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139552_f_fl.jpg",
@@ -30452,7 +30389,7 @@
     {
      "name": "Pigment Maroon",
      "code": "53",
-     "hex": "#A45F77",
+     "hex": "#874B52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139553_f_fl.jpg",
@@ -30484,7 +30421,7 @@
     {
      "name": "Pigment Mint",
      "code": "38",
-     "hex": "#91C7CB",
+     "hex": "#6BBBAE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139554_f_fl.jpg",
@@ -30516,7 +30453,7 @@
     {
      "name": "Pigment Pink",
      "code": "31",
-     "hex": "#FEA9BE",
+     "hex": "#F67599",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139555_f_fl.jpg",
@@ -30612,7 +30549,7 @@
     {
      "name": "Pigment Sage",
      "code": "36",
-     "hex": "#BFCACC",
+     "hex": "#B1C0BC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139558_f_fl.jpg",
@@ -32771,7 +32708,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64986_f_fl.jpg",
@@ -32839,7 +32776,7 @@
     {
      "name": "Midnight Navy",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/41610_f_fl.jpg",
@@ -32873,7 +32810,7 @@
     {
      "name": "Moss",
      "code": "54",
-     "hex": "#526263",
+     "hex": "#004E42",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60549_f_fl.jpg",
@@ -32907,7 +32844,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/41611_f_fl.jpg",
@@ -33146,7 +33083,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64983_f_fl.jpg",
@@ -33214,7 +33151,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64982_f_fl.jpg",
@@ -33248,7 +33185,7 @@
     {
      "name": "Midnight Navy",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/41616_f_fl.jpg",
@@ -33282,7 +33219,7 @@
     {
      "name": "Moss",
      "code": "54",
-     "hex": "#526263",
+     "hex": "#004E42",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/60546_f_fl.jpg",
@@ -33316,7 +33253,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/41617_f_fl.jpg",
@@ -33418,7 +33355,7 @@
     {
      "name": "Pacific",
      "code": "68",
-     "hex": "#97C1E5",
+     "hex": "#8BB8E8",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/41618_f_fl.jpg",
@@ -33691,7 +33628,7 @@
     {
      "name": "Classic Navy",
      "code": "64",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64980_f_fl.jpg",
@@ -33725,7 +33662,7 @@
     {
      "name": "Midnight Navy",
      "code": "86",
-     "hex": "#234163",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/45094_f_fl.jpg",
@@ -33759,7 +33696,7 @@
     {
      "name": "Nickel",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/45095_f_fl.jpg",
@@ -33885,7 +33822,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70102_f_fl.jpg",
@@ -34087,7 +34024,7 @@
     {
      "name": "Pigment Dusty Pink",
      "code": "06",
-     "hex": "#DEC5BC",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99439_f_fl.jpg",
@@ -34155,7 +34092,7 @@
     {
      "name": "Pigment Light Blue",
      "code": "25",
-     "hex": "#97B6E0",
+     "hex": "#7BA6DE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70104_f_fl.jpg",
@@ -34189,7 +34126,7 @@
     {
      "name": "Pigment Maroon",
      "code": "85",
-     "hex": "#A45F77",
+     "hex": "#874B52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70105_f_fl.jpg",
@@ -34223,7 +34160,7 @@
     {
      "name": "Pigment Mint",
      "code": "19",
-     "hex": "#91C7CB",
+     "hex": "#6BBBAE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70106_f_fl.jpg",
@@ -34257,7 +34194,7 @@
     {
      "name": "Pigment Pink",
      "code": "30",
-     "hex": "#FEA9BE",
+     "hex": "#F67599",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70107_f_fl.jpg",
@@ -34325,7 +34262,7 @@
     {
      "name": "Pigment Sage",
      "code": "07",
-     "hex": "#BFCACC",
+     "hex": "#B1C0BC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99440_f_fl.jpg",
@@ -34427,7 +34364,7 @@
     {
      "name": "Pigment Yellow",
      "code": "28",
-     "hex": "#F9DE92",
+     "hex": "#F8E08E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70110_f_fl.jpg",
@@ -34838,7 +34775,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65067_f_fl.jpg",
@@ -35040,7 +34977,7 @@
     {
      "name": "Pigment Dusty Pink",
      "code": "06",
-     "hex": "#DEC5BC",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99432_f_fl.jpg",
@@ -35108,7 +35045,7 @@
     {
      "name": "Pigment Light Blue",
      "code": "25",
-     "hex": "#97B6E0",
+     "hex": "#7BA6DE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65070_f_fl.jpg",
@@ -35142,7 +35079,7 @@
     {
      "name": "Pigment Maroon",
      "code": "85",
-     "hex": "#A45F77",
+     "hex": "#874B52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65069_f_fl.jpg",
@@ -35176,7 +35113,7 @@
     {
      "name": "Pigment Mint",
      "code": "19",
-     "hex": "#91C7CB",
+     "hex": "#6BBBAE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65071_f_fl.jpg",
@@ -35210,7 +35147,7 @@
     {
      "name": "Pigment Pink",
      "code": "30",
-     "hex": "#FEA9BE",
+     "hex": "#F67599",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65072_f_fl.jpg",
@@ -35278,7 +35215,7 @@
     {
      "name": "Pigment Sage",
      "code": "07",
-     "hex": "#BFCACC",
+     "hex": "#B1C0BC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/99433_f_fl.jpg",
@@ -35380,7 +35317,7 @@
     {
      "name": "Pigment Yellow",
      "code": "28",
-     "hex": "#F9DE92",
+     "hex": "#F8E08E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/65075_f_fl.jpg",
@@ -36129,7 +36066,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94131_f_fl.jpg",
@@ -36197,7 +36134,7 @@
     {
      "name": "Pigment Maroon",
      "code": "85",
-     "hex": "#A45F77",
+     "hex": "#874B52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94134_f_fl.jpg",
@@ -36672,7 +36609,7 @@
     {
      "name": "Pigment Alpine Green",
      "code": "23",
-     "hex": "#5A7B7E",
+     "hex": "#43695B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94152_f_fl.jpg",
@@ -36740,7 +36677,7 @@
     {
      "name": "Pigment Light Blue",
      "code": "25",
-     "hex": "#97B6E0",
+     "hex": "#7BA6DE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94154_f_fl.jpg",
@@ -36772,7 +36709,7 @@
     {
      "name": "Pigment Maroon",
      "code": "85",
-     "hex": "#A45F77",
+     "hex": "#874B52",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94155_f_fl.jpg",
@@ -37140,7 +37077,7 @@
     {
      "name": "Navy Heather",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50482_f_fl.jpg",
@@ -37406,7 +37343,7 @@
     {
      "name": "Navy Heather",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/29209_f_fl.jpg",
@@ -37743,7 +37680,7 @@
     {
      "name": "Indigo",
      "code": "65",
-     "hex": "#3A4A6A",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/89726_f_fl.jpg",
@@ -38186,7 +38123,7 @@
     {
      "name": "Indigo",
      "code": "65",
-     "hex": "#3A4A6A",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/89776_f_fl.jpg",
@@ -38627,7 +38564,7 @@
     {
      "name": "Indigo",
      "code": "65",
-     "hex": "#3A4A6A",
+     "hex": "#1B365D",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/89746_f_fl.jpg",
@@ -38966,7 +38903,7 @@
     {
      "name": "Classic Navy Heather",
      "code": "65",
-     "hex": "#02284B",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/38434_f_fl.jpg",
@@ -38999,7 +38936,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "35",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/38433_f_fl.jpg",
@@ -39431,7 +39368,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/37919_f_fl.jpg",
@@ -39465,7 +39402,7 @@
     {
      "name": "Classic Navy Heather",
      "code": "63",
-     "hex": "#02284B",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/37920_f_fl.jpg",
@@ -39601,7 +39538,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/37921_f_fl.jpg",
@@ -39635,7 +39572,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "36",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/37922_f_fl.jpg",
@@ -39735,7 +39672,7 @@
     {
      "name": "Light Pink",
      "code": "30",
-     "hex": "#EEBFDB",
+     "hex": "#EABEDB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/79635_f_fl.jpg",
@@ -39769,7 +39706,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/70043_f_fl.jpg",
@@ -39803,7 +39740,7 @@
     {
      "name": "Mint",
      "code": "17",
-     "hex": "#8ADADE",
+     "hex": "#88DBDF",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/79636_f_fl.jpg",
@@ -39837,7 +39774,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/52951_f_fl.jpg",
@@ -39871,7 +39808,7 @@
     {
      "name": "Royal",
      "code": "76",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/104384_f_fl.jpg",
@@ -40166,7 +40103,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140816_f_fl.jpg",
@@ -40198,7 +40135,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140817_f_fl.jpg",
@@ -40509,7 +40446,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44317_f_fl.jpg",
@@ -40635,7 +40572,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44316_f_fl.jpg",
@@ -40669,7 +40606,7 @@
     {
      "name": "Light Pink",
      "code": "30",
-     "hex": "#EEBFDB",
+     "hex": "#EABEDB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76804_f_fl.jpg",
@@ -40692,7 +40629,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76805_f_fl.jpg",
@@ -40715,7 +40652,7 @@
     {
      "name": "Mint",
      "code": "19",
-     "hex": "#8ADADE",
+     "hex": "#88DBDF",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76806_f_fl.jpg",
@@ -40749,7 +40686,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44318_f_fl.jpg",
@@ -40994,7 +40931,7 @@
     {
      "name": "Classic Navy",
      "code": "69",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/141152_f_fl.jpg",
@@ -41028,7 +40965,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44322_f_fl.jpg",
@@ -41062,7 +40999,7 @@
     {
      "name": "Light Pink",
      "code": "30",
-     "hex": "#EEBFDB",
+     "hex": "#EABEDB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76808_f_fl.jpg",
@@ -41085,7 +41022,7 @@
     {
      "name": "Mint",
      "code": "19",
-     "hex": "#8ADADE",
+     "hex": "#88DBDF",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76810_f_fl.jpg",
@@ -41108,7 +41045,7 @@
     {
      "name": "Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44323_f_fl.jpg",
@@ -41142,7 +41079,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44325_f_fl.jpg",
@@ -41618,7 +41555,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31215_f_fl.jpg",
@@ -41652,7 +41589,7 @@
     {
      "name": "Classic Navy Heather",
      "code": "63",
-     "hex": "#02284B",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/33098_f_fl.jpg",
@@ -41778,7 +41715,7 @@
     {
      "name": "Dusty Pink",
      "code": "44",
-     "hex": "#FBD6E1",
+     "hex": "#E1BBB4",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/110116_f_fl.jpg",
@@ -41949,7 +41886,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31214_f_fl.jpg",
@@ -41982,7 +41919,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "36",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/38423_f_fl.jpg",
@@ -42082,7 +42019,7 @@
     {
      "name": "Kelly Green Heather",
      "code": "61",
-     "hex": "#12895F",
+     "hex": "#007749",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/33099_f_fl.jpg",
@@ -42150,7 +42087,7 @@
     {
      "name": "Light Pink",
      "code": "30",
-     "hex": "#EEBFDB",
+     "hex": "#EABEDB",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64742_f_fl.jpg",
@@ -42218,7 +42155,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50431_f_fl.jpg",
@@ -42252,7 +42189,7 @@
     {
      "name": "Mint",
      "code": "19",
-     "hex": "#8ADADE",
+     "hex": "#88DBDF",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64740_f_fl.jpg",
@@ -42320,7 +42257,7 @@
     {
      "name": "Orange",
      "code": "06",
-     "hex": "#EC750C",
+     "hex": "#FA4616",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/94534_f_fl.jpg",
@@ -42354,7 +42291,7 @@
     {
      "name": "Peach",
      "code": "32",
-     "hex": "#FEC282",
+     "hex": "#FECB8B",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/76817_f_fl.jpg",
@@ -42420,7 +42357,7 @@
     {
      "name": "Purple",
      "code": "72",
-     "hex": "#4B1371",
+     "hex": "#24135F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/50430_f_fl.jpg",
@@ -42454,7 +42391,7 @@
     {
      "name": "Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#BA0C2F",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/44312_f_fl.jpg",
@@ -42488,7 +42425,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/38421_f_fl.jpg",
@@ -43056,7 +42993,7 @@
     {
      "name": "Classic Navy",
      "code": "06",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/131330_f_fl.jpg",
@@ -43090,7 +43027,7 @@
     {
      "name": "Classic Navy Heather",
      "code": "63",
-     "hex": "#02284B",
+     "hex": "#041C2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/33104_f_fl.jpg",
@@ -43148,7 +43085,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31218_f_fl.jpg",
@@ -43182,7 +43119,7 @@
     {
      "name": "Gunmetal Heather",
      "code": "36",
-     "hex": "#7E8083",
+     "hex": "#707372",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31219_f_fl.jpg",
@@ -43216,7 +43153,7 @@
     {
      "name": "Maroon",
      "code": "53",
-     "hex": "#642133",
+     "hex": "#5D2A2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/67269_f_fl.jpg",
@@ -43250,7 +43187,7 @@
     {
      "name": "Royal",
      "code": "75",
-     "hex": "#0A5499",
+     "hex": "#003087",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31222_f_fl.jpg",
@@ -43717,7 +43654,7 @@
     {
      "name": "Classic Navy",
      "code": "65",
-     "hex": "#032E54",
+     "hex": "#081F2C",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/115808_f_fl.jpg",
@@ -43751,7 +43688,7 @@
     {
      "name": "Grey Heather",
      "code": "35",
-     "hex": "#B0B7BC",
+     "hex": "#A2AAAD",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/115809_f_fl.jpg",
