@@ -3417,7 +3417,7 @@ var S = {
      the whole photo area is pinned to so swapping photos never resizes it */
   stripX:0, stageH:0,
   /* sizes-step accordions, all shut to start: entering sizes is the job there */
-  accPrice:false, accGuar:false, accHelp:false, accDetails:false
+  accPrice:true, accGuar:false, accHelp:false, accDetails:false
 };
 var LOC = {};  /* key -> location record for the current method */
 
@@ -4753,7 +4753,8 @@ function priceBreaks(open){
   if(open) return '<div class="pcard pbcard"><div class="pbhead"><span class="lbl">Price per piece</span><span class="aux">' + esc(now) + '</span></div>' +
     '<div class="pbsub">' + esc(basisLabel()) + tip('pricing') + '</div><div class="pbrow">' +
     rows.map(function(r){ return '<span class="pb' + (cur && cur.q === r.q ? ' on' : '') + '"><i>' + r.q + '+</i><b>' + money(r.u) + '</b></span>'; }).join('') + '</div>' + nudge + '</div>';
-  return '<details class="acc pbacc"' + (S.accPrice ? ' open' : '') + ' data-acc="accPrice">' +
+  /* Open unless the customer closed it (Austin, 12 Dec 2026: price breaks on the sizes page too). */
+  return '<details class="acc pbacc"' + (S.accPrice !== false ? ' open' : '') + ' data-acc="accPrice">' +
     '<summary><span class="lbl">Price per piece</span><span class="aux">' + esc(now) + '</span></summary>' +
     '<div class="accbody"><div class="pbsub">' + esc(basisLabel()) + tip('pricing') + '</div><div class="pbrow">' +
     rows.map(function(r){ return '<span class="pb' + (cur && cur.q === r.q ? ' on' : '') + '"><i>' + r.q + '+</i><b>' + money(r.u) + '</b></span>'; }).join('') + '</div>' + nudge + '</div></details>';
