@@ -653,10 +653,9 @@ function locations(p, method){
     switch(pt){
       case 'hat':return [{key:'front',label:'Front',cls:'front'},{key:'back',label:'Back',cls:'side'},{key:'left-side',label:'Left Side',cls:'side'},{key:'right-side',label:'Right Side',cls:'side'}];
       case 'beanie':return [{key:'front',label:'Front',cls:'front'},{key:'back',label:'Back',cls:'side'}];
-      case 'polo': case 'jacket':
-        return [{key:'left-chest',label:'Left Chest',cls:'front'},{key:'right-chest',label:'Right Chest',cls:'front'},{key:'left-sleeve',label:'Left Sleeve',cls:'side'},{key:'right-sleeve',label:'Right Sleeve',cls:'side'}];
+      case 'polo': case 'jacket': case 'sweatshirt':
+        return [{key:'left-chest',label:'Left Chest',cls:'front'},{key:'right-chest',label:'Right Chest',cls:'front'},{key:'front-center',label:'Front Center (8" wide)',cls:'front'},{key:'left-sleeve',label:'Left Sleeve',cls:'side'},{key:'right-sleeve',label:'Right Sleeve',cls:'side'}];
       case 'bag':return [{key:'front-center',label:'Front Center',cls:'front'}];
-      case 'sweatshirt':return [{key:'front-center',label:'Front Center (8" max)',cls:'front'},{key:'left-sleeve',label:'Left Sleeve',cls:'side'},{key:'right-sleeve',label:'Right Sleeve',cls:'side'}];
       default:return [];
     }
   }
