@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Build otto-products.json from OTTO CAP's public catalog (ottocap.com).
 
-Austin's picks (2026-11-24). Pricing: Otto's public price is the blank cost basis (x 1.5 happens on the site,
-same as SanMar). Adult one-size colors only. Decoration methods are fixed per style (deco_methods).
+Austin's picks (2026-11-24). Pricing (changed 2026-12-12, Austin): the blank cost is APS's Otto account
+(wholesale) price, 1+ column, read from ottocap.com signed in; x 1.5 happens on the site, same as SanMar.
+The live Otto API isn't approved yet, so these are kept in WHOLESALE below; update them when Otto changes
+prices. A style missing from WHOLESALE falls back to the public price with a warning. Adult one-size colors only. Decoration methods are fixed per style (deco_methods).
 Run weekly by .github/workflows/otto-sync.yml; merged into products.json by sync.yml (merge-pcna.py).
 """
 import io, json, os, re, sys, time, urllib.request
 from html import unescape
+
+# APS account price per style, 1+ column on ottocap.com (signed in), 12 Dec 2026.
+WHOLESALE = {'31-069': 5.05, '116': 11.75, '113': 12.25, '120': 12.50, '18-202': 5.35, '39-165': 3.65}
 
 STYLES = [
     # style, slug on ottocap.com, decoration methods, subcategory
@@ -74,6 +79,10 @@ def build(style, slug, methods, sub):
         price = round(float(price), 2)
     except Exception:
         print(f'::warning::{style}: no public price, skipped'); return None
+    if style in WHOLESALE:
+        price = WHOLESALE[style]
+    else:
+        print(f'::warning::{style}: no wholesale price on file, using the public price')
     cols, seen, skipped = [], set(), 0
     for v in d.get('varients') or []:
         a = v.get('attr') or {}
