@@ -1,11 +1,635 @@
 {
- "generated_at": "2026-12-09T01:08:14Z",
+ "generated_at": "2026-12-12T21:13:57Z",
  "source": "AS Colour API v1",
  "brands": [
   "AS Colour"
  ],
- "product_count": 358,
+ "product_count": 354,
  "products": [
+  {
+   "style": "1001",
+   "name": "AS Colour Carrie Tote. 1001",
+   "brand": "AS Colour",
+   "category": "Bags",
+   "subcategory": "Bags",
+   "description": "Reinforced shoulder straps, one large main compartment One size 16.54in x 16.54in, Gusset width 3.74in, Strap length 28.35in. Heavy weight, 9.4 oz, 100% cotton canvas.",
+   "case_price": 6.7,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 0.88,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "OSFA"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Army",
+     "code": "ARMY",
+     "hex": "#4E4A36",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/22491/1001_CARRIE_TOTE_ARMY__99183.1751582052.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       61,
+       757,
+       949,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Black",
+     "code": "BLACK",
+     "hex": "#000000",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/4234/1001_CARRIE_TOTE_BLACK__14851.1751582052.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       69,
+       758,
+       947,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Bone",
+     "code": "BONE",
+     "hex": "#D1CDCA",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/11764/1001_CARRIE_TOTE_BONE__99775.1712716356.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       78,
+       760,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Burgundy",
+     "code": "BURGUNDY",
+     "hex": "#512024",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25432/1001_CARRIE_TOTE_BURGUNDY__69068.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       243,
+       70,
+       757,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Camel",
+     "code": "CAMEL",
+     "hex": "#A67A3F",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3827/1001_CARRIE_TOTE_CAMEL__20768.1749680797.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       70,
+       758,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Charity Pink",
+     "code": "CHARITY PINK",
+     "hex": "#D56793",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25435/1001_CARRIE_TOTE_CHARITY_PINK__77787.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       240,
+       72,
+       760,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Coal",
+     "code": "COAL",
+     "hex": "#323031",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/23038/1001_CARRIE_TOTE_COAL__74875.1751582053.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       70,
+       758,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Cream",
+     "code": "CREAM",
+     "hex": "#FAF4E8",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/16740/1001_CARRIE_TOTE_CREAM__41450.1751582052.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       78,
+       760,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Dark Chocolate",
+     "code": "DARK CHOCOLATE",
+     "hex": "#3C2D26",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25431/1001_CARRIE_TOTE_DARK_CHOCOLATE__65674.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       240,
+       69,
+       757,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Forest Green",
+     "code": "FOREST GREEN",
+     "hex": "#355138",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25434/1001_CARRIE_TOTE_FOREST_GREEN__62399.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       69,
+       758,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Kelly Green",
+     "code": "KELLY GREEN",
+     "hex": "#027D4F",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25438/1001_CARRIE_TOTE_KELLY_GREEN__46686.1782858499.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       69,
+       758,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Khaki",
+     "code": "KHAKI",
+     "hex": "#AD8F69",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/22114/1001_CARRIE_TOTE_KHAKI__24998.1751582052.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       243,
+       77,
+       758,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Liberty",
+     "code": "LIBERTY",
+     "hex": "#253668",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25436/1001_CARRIE_TOTE_LIBERTY__43450.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       240,
+       70,
+       765,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Mushroom",
+     "code": "MUSHROOM",
+     "hex": "#B2A795",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25430/1001_CARRIE_TOTE_MUSHROOM__65802.1782858497.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       240,
+       69,
+       758,
+       952,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Mustard",
+     "code": "MUSTARD",
+     "hex": "#E7AD52",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25433/1001_CARRIE_TOTE_MUSTARD__80770.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       69,
+       758,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Navy",
+     "code": "NAVY",
+     "hex": "#1E202C",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3829/1001_CARRIE_TOTE_NAVY__05262.1749680797.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       75,
+       758,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Orange",
+     "code": "ORANGE",
+     "hex": "#E56929",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25439/1001_CARRIE_TOTE_ORANGE__58021.1782858499.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       69,
+       760,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Petrol Blue",
+     "code": "PETROL BLUE",
+     "hex": "#404A53",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3830/1001_CARRIE_TOTE_PETROL_BLUE__01725.1749680797.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       77,
+       758,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Pine Green",
+     "code": "PINE GREEN",
+     "hex": "#1D342A",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25428/1001_CARRIE_TOTE_PINE_GREEN__15854.1782858495.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       70,
+       760,
+       951,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Pink",
+     "code": "PINK",
+     "hex": "#F0D2D4",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/3826/1001_CARRIE_TOTE_PINK__25654.1749680797.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       242,
+       70,
+       757,
+       948,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Red",
+     "code": "RED",
+     "hex": "#BB1016",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25437/1001_CARRIE_TOTE_RED__04281.1782858498.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       240,
+       69,
+       760,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Sunset",
+     "code": "SUNSET",
+     "hex": "#F7C46C",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/25429/1001_CARRIE_TOTE_SUNSET__82083.1782858497.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       240,
+       69,
+       758,
+       950,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Walnut",
+     "code": "WALNUT",
+     "hex": "#6B5A4A",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/11766/1001_CARRIE_TOTE_WALNUT__08100.1747692312.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14196/1001_CARRIE_TOTE_MAIN__74647.1712716356.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/115/images/14195/1001_CARRIE_TOTE_FRONT__75117.1712716356.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       243,
+       93,
+       758,
+       948,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "1001",
+   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_1001_US.pdf",
+   "decoration_spec_sheet": null
+  },
   {
    "style": "1001C",
    "name": "AS Colour Carrie Camo Tote. 1001C",
@@ -10885,13 +11509,13 @@
      "hex": "#10535B",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16010/1152_CLASS_CORD_CAP_ATLANTIC__16229.1785461815.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16019/1152_CLASS_CORD_CAP_ATLANTIC_BACK__09590.1785461815.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26328/1152_CLASS_CORD_CAP_ATLANTIC__21668.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16019/1152_CLASS_CORD_CAP_ATLANTIC_BACK__09590.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16013/1152_CLASS_CORD_CAP_ATLANTIC_SIDE__68632.1785461815.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16013/1152_CLASS_CORD_CAP_ATLANTIC_SIDE__68632.1796871367.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8818/1152_CLASS_CORD_CAP_MAIN__63499.1670271615.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8817/1152_CLASS_CORD_CAP_FRONT__90578.1670271616.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8816/1152_CLASS_CORD_CAP_TURN__16297.1670271625.1280.1280.jpg?c=1"
@@ -10900,9 +11524,9 @@
      "crop": {
       "f": [
        241,
-       243,
-       784,
-       700,
+       237,
+       786,
+       701,
        1000
       ],
       "b": [
@@ -10920,13 +11544,13 @@
      "hex": "#000000",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16009/1152_CLASS_CORD_CAP_BLACK__84886.1785461815.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16015/1152_CLASS_CORD_CAP_BLACK_BACK__62408.1785461815.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26327/1152_CLASS_CORD_CAP_BLACK__02424.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16015/1152_CLASS_CORD_CAP_BLACK_BACK__62408.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16016/1152_CLASS_CORD_CAP_BLACK_SIDE__38792.1785461815.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16016/1152_CLASS_CORD_CAP_BLACK_SIDE__38792.1796871367.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8818/1152_CLASS_CORD_CAP_MAIN__63499.1670271615.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8817/1152_CLASS_CORD_CAP_FRONT__90578.1670271616.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8816/1152_CLASS_CORD_CAP_TURN__16297.1670271625.1280.1280.jpg?c=1"
@@ -10935,8 +11559,8 @@
      "crop": {
       "f": [
        238,
-       245,
-       781,
+       238,
+       786,
        707,
        1000
       ],
@@ -10955,8 +11579,8 @@
      "hex": "#BD9386",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/25696/1152_CLASS_CORD_CAP_HAZY_PINK__33364.1785461817.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/25697/1152_CLASS_CORD_CAP_HAZY_PINK_BACK__02490.1785461817.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26330/1152_CLASS_CORD_CAP_HAZY_PINK__00190.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/25697/1152_CLASS_CORD_CAP_HAZY_PINK_BACK__02490.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
@@ -10969,9 +11593,9 @@
      "crop": {
       "f": [
        239,
-       246,
-       779,
-       716,
+       240,
+       786,
+       717,
        1000
       ],
       "b": [
@@ -10989,13 +11613,13 @@
      "hex": "#AD8F69",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22152/1152_CLASS_CORD_CAP_KHAKI__38517.1785461815.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22151/1152_CLASS_CORD_CAP_KHAKI_BACK__32582.1785461815.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26324/1152_CLASS_CORD_CAP_KHAKI__81945.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22151/1152_CLASS_CORD_CAP_KHAKI_BACK__32582.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22150/1152_CLASS_CORD_CAP_KHAKI_SIDE__42275.1785461815.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22150/1152_CLASS_CORD_CAP_KHAKI_SIDE__42275.1796871367.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8818/1152_CLASS_CORD_CAP_MAIN__63499.1670271615.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8817/1152_CLASS_CORD_CAP_FRONT__90578.1670271616.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8816/1152_CLASS_CORD_CAP_TURN__16297.1670271625.1280.1280.jpg?c=1"
@@ -11004,9 +11628,9 @@
      "crop": {
       "f": [
        239,
-       246,
-       779,
-       721,
+       243,
+       784,
+       723,
        1000
       ],
       "b": [
@@ -11024,13 +11648,13 @@
      "hex": "#404A53",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16017/1152_CLASS_CORD_CAP_PETROL_BLUE__28097.1785461815.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16018/1152_CLASS_CORD_CAP_PETROL_BLUE_BACK__16179.1785461815.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26332/1152_CLASS_CORD_CAP_PETROL_BLUE__92837.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16018/1152_CLASS_CORD_CAP_PETROL_BLUE_BACK__16179.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16008/1152_CLASS_CORD_CAP_PETROL_BLUE_SIDE__33251.1785461815.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/16008/1152_CLASS_CORD_CAP_PETROL_BLUE_SIDE__33251.1796871367.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8818/1152_CLASS_CORD_CAP_MAIN__63499.1670271615.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8817/1152_CLASS_CORD_CAP_FRONT__90578.1670271616.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8816/1152_CLASS_CORD_CAP_TURN__16297.1670271625.1280.1280.jpg?c=1"
@@ -11039,7 +11663,7 @@
      "crop": {
       "f": [
        241,
-       240,
+       238,
        784,
        712,
        1000
@@ -11059,7 +11683,7 @@
      "hex": "#989FB1",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/18198/1152_CLASS_CORD_CAP_POWDER__34163.1747697419.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26331/1152_CLASS_CORD_CAP_POWDER__58923.1796871369.1280.1280.jpg?c=1",
       "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/18199/1152_CLASS_CORD_CAP_POWDER_BACK__65195.1747697419.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
@@ -11074,9 +11698,9 @@
      "crop": {
       "f": [
        239,
-       246,
-       778,
-       721,
+       236,
+       783,
+       722,
        1000
       ],
       "b": [
@@ -11094,13 +11718,13 @@
      "hex": "#768D7D",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17156/1152_CLASS_CORD_CAP_SAGE__13418.1747697419.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17157/1152_CLASS_CORD_CAP_SAGE_BACK__83190.1747697419.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26326/1152_CLASS_CORD_CAP_SAGE__78819.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17157/1152_CLASS_CORD_CAP_SAGE_BACK__83190.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17158/1152_CLASS_CORD_CAP_SAGE_SIDE__55028.1747697419.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17158/1152_CLASS_CORD_CAP_SAGE_SIDE__55028.1796871367.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8818/1152_CLASS_CORD_CAP_MAIN__63499.1670271615.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8817/1152_CLASS_CORD_CAP_FRONT__90578.1670271616.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8816/1152_CLASS_CORD_CAP_TURN__16297.1670271625.1280.1280.jpg?c=1"
@@ -11108,10 +11732,10 @@
      },
      "crop": {
       "f": [
-       240,
-       247,
-       776,
-       747,
+       239,
+       239,
+       786,
+       744,
        1000
       ],
       "b": [
@@ -11129,7 +11753,7 @@
      "hex": "#74929A",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17341/1152_CLASS_CORD_CAP_SLATE_BLUE__49723.1747697419.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26325/1152_CLASS_CORD_CAP_SLATE_BLUE__25577.1796871369.1280.1280.jpg?c=1",
       "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/17342/1152_CLASS_CORD_CAP_SLATE_BLUE_BACK__96663.1747697419.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
@@ -11143,10 +11767,10 @@
      },
      "crop": {
       "f": [
-       236,
-       247,
-       778,
-       700,
+       238,
+       237,
+       784,
+       701,
        1000
       ],
       "b": [
@@ -11164,13 +11788,13 @@
      "hex": "#6B5A4A",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22923/1152_CLASS_CORD_CAP_WALNUT__56069.1785461815.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22924/1152_CLASS_CORD_CAP_WALNUT_BACK__93909.1785461815.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/26329/1152_CLASS_CORD_CAP_WALNUT__44922.1796871369.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22924/1152_CLASS_CORD_CAP_WALNUT_BACK__93909.1796871367.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22922/1152_CLASS_CORD_CAP_WALNUT_SIDE__53322.1785461815.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/22922/1152_CLASS_CORD_CAP_WALNUT_SIDE__53322.1796871367.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8818/1152_CLASS_CORD_CAP_MAIN__63499.1670271615.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8817/1152_CLASS_CORD_CAP_FRONT__90578.1670271616.1280.1280.jpg?c=1",
        "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/653/images/8816/1152_CLASS_CORD_CAP_TURN__16297.1670271625.1280.1280.jpg?c=1"
@@ -11178,10 +11802,10 @@
      },
      "crop": {
       "f": [
+       239,
        238,
-       246,
        779,
-       702,
+       704,
        1000
       ],
       "b": [
@@ -22103,16 +22727,16 @@
      "hex": "#10535B",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7632/4001_MAPLE_TEE_ATLANTIC__20373.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/14487/4001_MAPLE_TEE_ATLANTIC_BACK__79743.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7632/4001_MAPLE_TEE_ATLANTIC__20373.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/14487/4001_MAPLE_TEE_ATLANTIC_BACK__79743.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22138,16 +22762,16 @@
      "hex": "#EBA3B1",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/10910/4001_MAPLE_TEE_BUBBLEGUM__39136.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/10909/4001_MAPLE_TEE_BUBBLEGUM_BACK__64184.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/10910/4001_MAPLE_TEE_BUBBLEGUM__39136.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/10909/4001_MAPLE_TEE_BUBBLEGUM_BACK__64184.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22173,16 +22797,16 @@
      "hex": "#000000",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7598/4001_MAPLE_TEE_BLACK__46530.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7642/4001_MAPLE_TEE_BLACK_BACK__38862.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7598/4001_MAPLE_TEE_BLACK__46530.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7642/4001_MAPLE_TEE_BLACK_BACK__38862.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22208,16 +22832,16 @@
      "hex": "#D1CDCA",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16991/4001_MAPLE_TEE_BONE__95157.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16994/4001_MAPLE_TEE_BONE_BACK__47619.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16991/4001_MAPLE_TEE_BONE__95157.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16994/4001_MAPLE_TEE_BONE_BACK__47619.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22243,16 +22867,16 @@
      "hex": "#F4F0D7",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16985/4001_MAPLE_TEE_BUTTER__41603.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16998/4001_MAPLE_TEE_BUTTER_BACK__64157.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16985/4001_MAPLE_TEE_BUTTER__41603.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16998/4001_MAPLE_TEE_BUTTER_BACK__64157.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22278,16 +22902,16 @@
      "hex": "#A0BFE2",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16996/4001_MAPLE_TEE_CAROLINA_BLUE__22357.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17006/4001_MAPLE_TEE_CAROLINA_BLUE_BACK__10423.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16996/4001_MAPLE_TEE_CAROLINA_BLUE__22357.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17006/4001_MAPLE_TEE_CAROLINA_BLUE_BACK__10423.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22313,16 +22937,16 @@
      "hex": "#D56793",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12753/4001_MAPLE_TEE_CHARITY_PINK__72797.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12754/4001_MAPLE_TEE_CHARITY_PINK_BACK__02063.1751512491.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12753/4001_MAPLE_TEE_CHARITY_PINK__72797.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12754/4001_MAPLE_TEE_CHARITY_PINK_BACK__02063.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22348,16 +22972,16 @@
      "hex": "#323031",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/23079/4001_MAPLE_TEE_COAL__17911.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/23078/4001_MAPLE_TEE_COAL_BACK__73300.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/23079/4001_MAPLE_TEE_COAL__17911.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/23078/4001_MAPLE_TEE_COAL_BACK__73300.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22383,16 +23007,16 @@
      "hex": "#E4E0D4",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16988/4001_MAPLE_TEE_ECRU__14576.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17004/4001_MAPLE_TEE_ECRU_BACK__30532.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16988/4001_MAPLE_TEE_ECRU__14576.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17004/4001_MAPLE_TEE_ECRU_BACK__30532.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22418,16 +23042,16 @@
      "hex": "#938E71",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16989/4001_MAPLE_TEE_EUCALYPTUS__39783.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17003/4001_MAPLE_TEE_EUCALYPTUS_BACK__75336.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16989/4001_MAPLE_TEE_EUCALYPTUS__39783.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17003/4001_MAPLE_TEE_EUCALYPTUS_BACK__75336.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22453,16 +23077,16 @@
      "hex": "#355138",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16955/4001_MAPLE_TEE_FOREST_GREEN__50835.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16954/4001_MAPLE_TEE_FOREST_GREEN_BACK__94863.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16955/4001_MAPLE_TEE_FOREST_GREEN__50835.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16954/4001_MAPLE_TEE_FOREST_GREEN_BACK__94863.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22488,16 +23112,16 @@
      "hex": "#A4A4A2",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7622/4001_MAPLE_TEE_GREY_MARLE__45165.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7644/4001_MAPLE_TEE_GREY_MARLE_BACK__33115.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7622/4001_MAPLE_TEE_GREY_MARLE__45165.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7644/4001_MAPLE_TEE_GREY_MARLE_BACK__33115.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22523,16 +23147,16 @@
      "hex": "#3D81AE",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15904/4001_MAPLE_TEE_HYDRO__55281.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15905/4001_MAPLE_TEE_HYDRO_BACK__48863.1751512491.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15904/4001_MAPLE_TEE_HYDRO__55281.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15905/4001_MAPLE_TEE_HYDRO_BACK__48863.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22553,56 +23177,21 @@
      }
     },
     {
-     "name": "Lime",
-     "code": "LIME",
-     "hex": "#DDE0A7",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7620/4001_MAPLE_TEE_LIME__07517.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12470/4001_MAPLE_TEE_LIME_BACK__18506.1753653248.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       117,
-       91,
-       886,
-       919,
-       1000
-      ],
-      "b": [
-       116,
-       91,
-       889,
-       922,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Mauve",
      "code": "MAUVE",
      "hex": "#86727B",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7605/4001_MAPLE_TEE_MAUVE__37296.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7649/4001_MAPLE_TEE_MAUVE_BACK__30712.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7605/4001_MAPLE_TEE_MAUVE__37296.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7649/4001_MAPLE_TEE_MAUVE_BACK__30712.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22628,16 +23217,16 @@
      "hex": "#35374C",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15906/4001_MAPLE_TEE_MIDNIGHT_BLUE__05324.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15907/4001_MAPLE_TEE_MIDNIGHT_BLUE_BACK__03032.1751512491.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15906/4001_MAPLE_TEE_MIDNIGHT_BLUE__05324.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15907/4001_MAPLE_TEE_MIDNIGHT_BLUE_BACK__03032.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22663,16 +23252,16 @@
      "hex": "#7E958D",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12439/4001_MAPLE_TEE_MINERAL__61285.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12440/4001_MAPLE_TEE_MINERAL_BACK__11389.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12439/4001_MAPLE_TEE_MINERAL__61285.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12440/4001_MAPLE_TEE_MINERAL_BACK__11389.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22698,16 +23287,16 @@
      "hex": "#B2A795",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/19522/4001_MAPLE_TEE_MUSHROOM__18445.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/19521/4001_MAPLE_TEE_MUSHROOM_BACK__64031.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/19522/4001_MAPLE_TEE_MUSHROOM__18445.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/19521/4001_MAPLE_TEE_MUSHROOM_BACK__64031.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22728,56 +23317,21 @@
      }
     },
     {
-     "name": "Mustard",
-     "code": "MUSTARD",
-     "hex": "#E7AD52",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7584/4001_MAPLE_TEE_MUSTARD__09937.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7640/4001_MAPLE_TEE_MUSTARD_BACK__58097.1753653248.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       116,
-       89,
-       886,
-       919,
-       1000
-      ],
-      "b": [
-       116,
-       89,
-       887,
-       919,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Natural",
      "code": "NATURAL",
      "hex": "#FBF7EE",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16986/4001_MAPLE_TEE_NATURAL__46083.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17005/4001_MAPLE_TEE_NATURAL_BACK__44957.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16986/4001_MAPLE_TEE_NATURAL__46083.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17005/4001_MAPLE_TEE_NATURAL_BACK__44957.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22803,16 +23357,16 @@
      "hex": "#1E202C",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7589/4001_MAPLE_TEE_NAVY__98911.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7647/4001_MAPLE_TEE_NAVY_BACK__77465.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7589/4001_MAPLE_TEE_NAVY__98911.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7647/4001_MAPLE_TEE_NAVY_BACK__77465.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22838,16 +23392,16 @@
      "hex": "#E3DDE3",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16993/4001_MAPLE_TEE_ORCHID__94128.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17000/4001_MAPLE_TEE_ORCHID_BACK__79596.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16993/4001_MAPLE_TEE_ORCHID__94128.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17000/4001_MAPLE_TEE_ORCHID_BACK__79596.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22873,16 +23427,16 @@
      "hex": "#F6D5C6",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16992/4001_MAPLE_TEE_PALE_PINK__11097.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17002/4001_MAPLE_TEE_PALE_PINK_BACK__59026.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16992/4001_MAPLE_TEE_PALE_PINK__11097.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/17002/4001_MAPLE_TEE_PALE_PINK_BACK__59026.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22908,16 +23462,16 @@
      "hex": "#404A53",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7627/4001_MAPLE_TEE_PETROL_BLUE__53108.1753138804.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7670/4001_MAPLE_TEE_PETROL_BLUE_BACK__19589.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7627/4001_MAPLE_TEE_PETROL_BLUE__53108.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7670/4001_MAPLE_TEE_PETROL_BLUE_BACK__19589.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22943,16 +23497,16 @@
      "hex": "#F0D2D4",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7613/4001_MAPLE_TEE_PINK__27070.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7648/4001_MAPLE_TEE_PINK_BACK__45183.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7613/4001_MAPLE_TEE_PINK__27070.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7648/4001_MAPLE_TEE_PINK_BACK__45183.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -22978,16 +23532,16 @@
      "hex": "#B2B799",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7612/4001_MAPLE_TEE_PISTACHIO__47472.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7664/4001_MAPLE_TEE_PISTACIO_BACK__74688.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7612/4001_MAPLE_TEE_PISTACHIO__47472.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7664/4001_MAPLE_TEE_PISTACIO_BACK__74688.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -23013,16 +23567,16 @@
      "hex": "#989FB1",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7619/4001_MAPLE_TEE_POWDER__94808.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12465/4001_MAPLE_TEE_POWDER_BACK__68466.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7619/4001_MAPLE_TEE_POWDER__94808.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12465/4001_MAPLE_TEE_POWDER_BACK__68466.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -23048,16 +23602,16 @@
      "hex": "#603E71",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15911/4001_MAPLE_TEE_PURPLE__18537.1751512491.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15912/4001_MAPLE_TEE_PURPLE_BACK__02579.1751512491.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15911/4001_MAPLE_TEE_PURPLE__18537.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15912/4001_MAPLE_TEE_PURPLE_BACK__02579.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -23083,16 +23637,16 @@
      "hex": "#768D7D",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7610/4001_MAPLE_TEE_SAGE__58953.1752701471.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7665/4001_MAPLE_TEE_SAGE_BACK__69632.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7610/4001_MAPLE_TEE_SAGE__58953.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/7665/4001_MAPLE_TEE_SAGE_BACK__69632.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -23113,56 +23667,21 @@
      }
     },
     {
-     "name": "Seafoam",
-     "code": "SEAFOAM",
-     "hex": "#E6F3F4",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15294/4001_MAPLE_TEE_SEAFOAM__45574.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/15293/4001_MAPLE_TEE_SEAFOAM_BACK__04952.1753653248.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       117,
-       94,
-       884,
-       919,
-       1000
-      ],
-      "b": [
-       117,
-       94,
-       883,
-       919,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Walnut",
      "code": "WALNUT",
      "hex": "#6B5A4A",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/22989/4001_MAPLE_TEE_WALNUT__25409.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/22988/4001_MAPLE_TEE_WALNUT_BACK__90192.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/22989/4001_MAPLE_TEE_WALNUT__25409.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/22988/4001_MAPLE_TEE_WALNUT_BACK__90192.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -23188,16 +23707,16 @@
      "hex": "#FFFFFF",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16995/4001_MAPLE_TEE_WHITE__85281.1753653248.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16999/4001_MAPLE_TEE_WHITE_BACK__58035.1753653248.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16995/4001_MAPLE_TEE_WHITE__85281.1796861310.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/16999/4001_MAPLE_TEE_WHITE_BACK__58035.1796861310.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12849/4001_MAPLE_TEE_MAIN__48221.1723505766.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12848/4001_MAPLE_TEE_FRONT__03978.1701311536.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12850/4001_MAPLE_TEE_BACK__18247.1742764483.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/12851/4001_MAPLE_TEE_SIDE__23252.1742764483.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26322/4001_MAPLE_TEE_MAIN__50525.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26323/4001_MAPLE_TEE_FRONT__78804.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26319/4001_MAPLE_TEE_BACK__42504.1796861321.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/144/images/26320/4001_MAPLE_TEE_SIDE__17803.1796861321.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -23773,249 +24292,6 @@
    "source": "ascolour",
    "vendor_style": "4006",
    "spec_sheet": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_4006_US.pdf",
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "4008",
-   "name": "AS Colour Wo's Mali Tee. 4008",
-   "brand": "AS Colour",
-   "category": "Women's",
-   "subcategory": "T-Shirts",
-   "description": "Scoop neck, capped sleeves, curved hem, self-fabric binding on neck, side seamed, double needle hems, preshrunk to minimise shrinkage. Light weight, 4.4 oz, 34-singles, 100% combed cotton (heathers 15% viscose).",
-   "case_price": 5.5,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.44,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL",
-    "3XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Black",
-     "code": "BLACK",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/697/4008_MALI_TEE_BLACK__46086.1713398024.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/698/4008_MALI_TEE_BLACK_BACK__49790.1713398024.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15090/4008_MALI_TEE_MAIN__94334.1713398025.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15091/4008_MALI_TEE_FRONT__07198.1713398025.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15093/4008_MALI_TEE_LOOSE__96464.1713398026.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15095/4008_MALI_TEE_SIDE__65447.1713398026.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15092/4008_MALI_TEE_TURN__24484.1713398025.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       126,
-       56,
-       873,
-       955,
-       1000
-      ],
-      "b": [
-       127,
-       57,
-       871,
-       957,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Natural",
-     "code": "NATURAL",
-     "hex": "#FBF7EE",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/17018/4008_MALI_TEE_NATURAL__82099.1722229289.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/17017/4008_MALI_TEE_NATURAL_BACK__56599.1722229289.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15090/4008_MALI_TEE_MAIN__94334.1713398025.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15091/4008_MALI_TEE_FRONT__07198.1713398025.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15093/4008_MALI_TEE_LOOSE__96464.1713398026.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15095/4008_MALI_TEE_SIDE__65447.1713398026.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15092/4008_MALI_TEE_TURN__24484.1713398025.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       127,
-       57,
-       873,
-       952,
-       1000
-      ],
-      "b": [
-       127,
-       57,
-       873,
-       952,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "White",
-     "code": "WHITE",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/719/4008_MALI_TEE_WHITE__35491.1722229288.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/720/4008_MALI_TEE_WHITE_BACK__34806.1722229288.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15090/4008_MALI_TEE_MAIN__94334.1713398025.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15091/4008_MALI_TEE_FRONT__07198.1713398025.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15093/4008_MALI_TEE_LOOSE__96464.1713398026.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15095/4008_MALI_TEE_SIDE__65447.1713398026.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/150/images/15092/4008_MALI_TEE_TURN__24484.1713398025.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       126,
-       57,
-       873,
-       953,
-       1000
-      ],
-      "b": [
-       126,
-       57,
-       873,
-       953,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "4008",
-   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_4008_US.pdf",
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "4009",
-   "name": "AS Colour Wo's Mali L/S Tee. 4009",
-   "brand": "AS Colour",
-   "category": "Women's",
-   "subcategory": "Longsleeve T-Shirts",
-   "description": "Scoop neck, curved hem, self-fabric binding on neck, side seamed, double needle hems, preshrunk to minimise shrinkage. Light weight, 4.4 oz, 34-singles, 100% combed cotton (heathers 15% viscose).",
-   "case_price": 7.0,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.66,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Black",
-     "code": "BLACK",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/14098/4009_WOS_MALI_LS_TEE_BLACK__45357.1713398374.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/14099/4009_WOS_MALI_LS_TEE_BLACK_BACK__16542.1713398374.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15100/4009_WOS_MALI_LS_TEE_WHITE_MAIN__75663.1713398376.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15097/4009_WOS_MALI_LS_TEE_WHITE_FRONT__83525.1713398375.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15098/4009_WOS_MALI_LS_TEE_WHITE_BACK__78248.1713398375.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15101/4009_WOS_MALI_LS_TEE_WHITE_SIDE__19579.1713398376.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15096/4009_WOS_MALI_LS_TEE_WHITE_TURN__51661.1713398375.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       51,
-       103,
-       968,
-       939,
-       1000
-      ],
-      "b": [
-       50,
-       101,
-       971,
-       944,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "White",
-     "code": "WHITE",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/14101/4009_WOS_MALI_LS_TEE_WHITE__96285.1713398374.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/14102/4009_WOS_MALI_LS_TEE_WHITE_BACK__94026.1713398374.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15100/4009_WOS_MALI_LS_TEE_WHITE_MAIN__75663.1713398376.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15097/4009_WOS_MALI_LS_TEE_WHITE_FRONT__83525.1713398375.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15098/4009_WOS_MALI_LS_TEE_WHITE_BACK__78248.1713398375.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15101/4009_WOS_MALI_LS_TEE_WHITE_SIDE__19579.1713398376.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/963/images/15096/4009_WOS_MALI_LS_TEE_WHITE_TURN__51661.1713398375.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       51,
-       105,
-       968,
-       936,
-       1000
-      ],
-      "b": [
-       52,
-       104,
-       971,
-       942,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "4009",
-   "spec_sheet": null,
    "decoration_spec_sheet": null
   },
   {
@@ -25335,42 +25611,6 @@
      }
     },
     {
-     "name": "Sand",
-     "code": "SAND",
-     "hex": "#B7B09D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/23480/4026_WOS_CLASSIC_TEE_SAND__07060.1792364826.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/23479/4026_WOS_CLASSIC_TEE_SAND_BACK__85874.1792364826.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/25565/4026_WOS_CLASSIC_TEE_MAIN__75089.1783899652.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/25566/4026_WOS_CLASSIC_TEE_FRONT__43039.1783899652.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/25563/4026_WOS_CLASSIC_TEE_BACK__17645.1783899652.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/25564/4026_WOS_CLASSIC_TEE_SIDE__14012.1783899652.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/515/images/25562/4026_WOS_CLASSIC_TEE_TURN__37718.1783899652.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       84,
-       89,
-       912,
-       917,
-       1000
-      ],
-      "b": [
-       84,
-       87,
-       912,
-       919,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Storm",
      "code": "STORM",
      "hex": "#A4ABA7",
@@ -26017,42 +26257,6 @@
    ],
    "size_upcharges": {},
    "colors": [
-    {
-     "name": "Army",
-     "code": "ARMY",
-     "hex": "#4E4A36",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/22815/4051_WOS_BASIC_TEE_ARMY__63772.1769052749.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/22816/4051_WOS_BASIC_TEE_ARMY_BACK__52174.1769052749.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/15080/4051_WOS_BASIC_TEE_MAIN__31937.1713397246.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/15078/4051_WOS_BASIC_TEE_FRONT__42075.1713397246.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/15081/4051_WOS_BASIC_TEE_LOOSE__15158.1713397246.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/15083/4051_WOS_BASIC_TEE_SIDE__06057.1713397247.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/345/images/15079/4051_WOS_BASIC_TEE_TURN__46346.1713397246.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       116,
-       104,
-       884,
-       912,
-       1000
-      ],
-      "b": [
-       116,
-       102,
-       886,
-       914,
-       1000
-      ]
-     }
-    },
     {
      "name": "Black",
      "code": "BLACK",
@@ -28558,72 +28762,6 @@
    "decoration_spec_sheet": null
   },
   {
-   "style": "4065",
-   "name": "AS Colour Wo's Maple Faded Tee. 4065",
-   "brand": "AS Colour",
-   "category": "Women's",
-   "subcategory": "T-Shirts",
-   "description": "Neck ribbing, side seamed, neck seam twin needle stitch, shoulder to shoulder tape, double needle hems, preshrunk to minimise shrinkage. Mid weight, 5.3 oz, 26-singles, 100% combed cotton.",
-   "case_price": 9.1,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.66,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Faded Black",
-     "code": "FADED BLACK",
-     "hex": "#424243",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/17105/4065_WOS_FADED_TEE_FADED_BLACK__89520.1761768905.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/17104/4065_WOS_FADED_TEE_FADED_BLACK_BACK__03422.1761768905.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/24751/4065_WOS_FADED_TEE_MAIN__41017.1771451946.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/24749/4065_WOS_FADED_TEE_FRONT__46704.1771451946.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/24746/4065_WOS_FADED_TEE_BACK__77669.1771451945.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/24750/4065_WOS_FADED_TEE_SIDE__98784.1771451946.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/175/images/24747/4065_WOS_FADED_TEE_TURN__52056.1771451945.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       116,
-       89,
-       884,
-       919,
-       1000
-      ],
-      "b": [
-       116,
-       89,
-       886,
-       919,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "4065",
-   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_4065_US.pdf",
-   "decoration_spec_sheet": null
-  },
-  {
    "style": "4068S",
    "name": "AS Colour Wo's Crop Tank. 4068S",
    "brand": "AS Colour",
@@ -30334,42 +30472,6 @@
        63,
        111,
        942,
-       881,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Butter",
-     "code": "BUTTER",
-     "hex": "#F4F0D7",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/25267/4080_WOS_HEAVY_TEE_BUTTER__05195.1779330276.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/25262/4080_WOS_HEAVY_TEE_BUTTER_BACK__62926.1779330275.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/12611/4080_WOS_HEAVY_TEE_MAIN__92712.1698088029.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/12608/4080_WOS_HEAVY_TEE_FRONT__72615.1698088029.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/12612/4080_WOS_HEAVY_TEE_BACK__38532.1698088030.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/12609/4080_WOS_HEAVY_TEE_SIDE__31218.1698088029.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/580/images/12610/4080_WOS_HEAVY_TEE_TURN__16477.1698088029.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       63,
-       111,
-       940,
-       883,
-       1000
-      ],
-      "b": [
-       63,
-       111,
-       940,
        881,
        1000
       ]
@@ -33854,42 +33956,6 @@
        1000
       ]
      }
-    },
-    {
-     "name": "Eucalyptus",
-     "code": "EUCALYPTUS",
-     "hex": "#938E71",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/10138/4146_WOS_HEAVY_HOOD_EUCALYPTUS__23438.1753139633.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/10140/4146_WOS_HEAVY_HOOD_EUCALYPTUS_BACK__58153.1753139633.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/18154/4146_WOS_HEAVY_HOOD_MAIN__40004.1726014332.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/18151/4146_WOS_HEAVY_HOOD_FRONT__79095.1726014332.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/18155/4146_WOS_HEAVY_HOOD_LOOSE__84924.1726014332.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/18153/4146_WOS_HEAVY_HOOD_SIDE__86356.1726014332.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/521/images/18152/4146_WOS_HEAVY_HOOD_TURN__05444.1726014332.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       101,
-       54,
-       901,
-       968,
-       1000
-      ],
-      "b": [
-       101,
-       51,
-       901,
-       965,
-       1000
-      ]
-     }
     }
    ],
    "source": "ascolour",
@@ -36517,70 +36583,6 @@
    "source": "ascolour",
    "vendor_style": "4640",
    "spec_sheet": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_4640_US.pdf",
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "4640S",
-   "name": "AS Colour Wo's Active Bra Top. 4640S",
-   "brand": "AS Colour",
-   "category": "Women's",
-   "subcategory": "Singlets / Tanks",
-   "description": "Matte finish, continuous removable bust cup, racer back, internal elastic, moisture wicking, quick drying, high elastane content for resilience, suitable for low to medium impact activities Tear-out AS Colour label. Mid weight, 6.5 oz, 70% recycled nylon 30% elastane, PFAS free.",
-   "case_price": 16.75,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.44,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Ecru",
-     "code": "ECRU",
-     "hex": "#E4E0D4",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1281/images/23923/4640_WOS_ACTIVE_BRA_TOP_ECRU__62861.1759183279.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1281/images/23924/4640_WOS_ACTIVE_BRA_TOP_ECRU_BACK__55229.1759115151.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1281/images/24010/4640_WOS_ACTIVE_BRA_TOP_MAIN__05212.1759183280.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1281/images/24011/4640_WOS_ACTIVE_BRA_TOP_FRONT__93487.1759183281.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       175,
-       232,
-       826,
-       773,
-       1000
-      ],
-      "b": [
-       172,
-       232,
-       828,
-       773,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "4640S",
-   "spec_sheet": null,
    "decoration_spec_sheet": null
   },
   {
@@ -40536,70 +40538,6 @@
    "decoration_spec_sheet": null
   },
   {
-   "style": "5001RS",
-   "name": "AS Colour Staple Raglan Tee. 5001RS",
-   "brand": "AS Colour",
-   "category": "T-Shirts",
-   "subcategory": "T-Shirts",
-   "description": "Neck ribbing, side seamed, raglan sleeves, double needle hems, preshrunk to minimise shrinkage. Mid weight, 5.3 oz, 28-singles, 100% combed cotton.",
-   "case_price": 6.1,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.66,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL",
-    "3XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "White",
-     "code": "WHITE",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1282/images/24018/5001R_STAPLE_RAGLAN_TEE_WHITE__91719.1759183619.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1282/images/24017/5001R_STAPLE_RAGLAN_TEE_WHITE_BACK__32224.1759183619.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1282/images/24014/5001R_STAPLE_RAGLAN_TEE_MAIN__96909.1759183618.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1282/images/24016/5001R_STAPLE_RAGLAN_TEE_FRONT__96716.1759183618.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       54,
-       52,
-       947,
-       960,
-       1000
-      ],
-      "b": [
-       56,
-       59,
-       947,
-       960,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "5001RS",
-   "spec_sheet": null,
-   "decoration_spec_sheet": null
-  },
-  {
    "style": "5001S",
    "name": "AS Colour Staple Tee. 5001S",
    "brand": "AS Colour",
@@ -41300,69 +41238,6 @@
    "source": "ascolour",
    "vendor_style": "5001V",
    "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5001V_US.pdf",
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "5009",
-   "name": "AS Colour Ink L/S Tee. 5009",
-   "brand": "AS Colour",
-   "category": "T-Shirts",
-   "subcategory": "Longsleeve T-Shirts",
-   "description": "Neck ribbing, side seamed, shoulder to shoulder tape, double needle hems, preshrunk to minimise shrinkage. Mid weight, 5.3 oz, 26-singles, 100% combed cotton (heathers 15% viscose).",
-   "case_price": 7.15,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.88,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "White",
-     "code": "WHITE",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/193/images/1214/5009_INK_LS_TEE_WHITE__00724.1741652261.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/193/images/1215/5009_INK_LS_TEE_WHITE_BACK__04389.1741652261.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/193/images/20509/5009_INK_LS_TEE_MAIN__39092.1741652262.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/193/images/20511/5009_INK_LS_TEE_FRONT__64577.1741652262.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       68,
-       64,
-       934,
-       944,
-       1000
-      ],
-      "b": [
-       68,
-       64,
-       936,
-       944,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "5009",
-   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5009_US.pdf",
    "decoration_spec_sheet": null
   },
   {
@@ -46823,7 +46698,7 @@
    "brand": "AS Colour",
    "category": "T-Shirts",
    "subcategory": "T-Shirts",
-   "description": "Neck ribbing, side seamed, shoulder to shoulder tape, preshrunk to minimise shrinkage High visibility safety garment. Tested by NZWTA - Class F + Hi-Vis cert AS/NZS 1906.4 (Orange & Yellow only) Tear out ASC label. Mid weight, 5.9 oz, 20-singles, 65% polyester 35% cotton.",
+   "description": "Neck ribbing, side seamed, shoulder to shoulder tape, preshrunk to minimise shrinkage Enhanced visibility garment. No retroreflective material Tear out ASC label. Mid weight, 5.9 oz, 20-singles, 65% polyester 35% cotton.",
    "case_price": 8.1,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -48563,7 +48438,7 @@
    "brand": "AS Colour",
    "category": "T-Shirts",
    "subcategory": "Longsleeve T-Shirts",
-   "description": "Cuffed Sleeves, wide neck ribbing, side seamed, preshrunk to minimise shrinkage High visibility safety garment. Tested by NZWTA - Class F + Hi-Vis certification AS/NZS 1906.4 Tear-out AS Colour label. Mid weight, 5.9 oz, 20-singles, 65% polyester 35% cotton.",
+   "description": "Cuffed Sleeves, wide neck ribbing, side seamed, preshrunk to minimise shrinkage Enhanced visibility garment. No retroreflective material Tear-out AS Colour label. Mid weight, 5.9 oz, 20-singles, 65% polyester 35% cotton.",
    "case_price": 9.9,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -48663,107 +48538,6 @@
    "source": "ascolour",
    "vendor_style": "5054F",
    "spec_sheet": null,
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "5056ASC",
-   "name": "AS Colour General L/S Tee. 5056ASC",
-   "brand": "AS Colour",
-   "category": "T-Shirts",
-   "subcategory": "Longsleeve T-Shirts",
-   "description": "Cuffed sleeves, wide neck ribbing, side seamed, shoulder to shoulder tape, double needle hems, preshrunk to minimise shrinkage Tear-out AS Colour label. Heavy weight, 5.9 oz, 20-singles, 100% carded cotton.",
-   "case_price": 7.1,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 1.32,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL",
-    "3XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Black",
-     "code": "BLACK",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/3667/5056_GENERAL_LONG_SLEEVE_BLACK__46687.1751405933.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/3675/5056_GENERAL_LONG_SLEEVE_TEE_BLACK_BACK__24692.1751405933.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22860/5056_GENERAL_LONG_SLEEVE_MAIN_BLACK__45490.1751405935.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22857/5056_GENERAL_LONG_SLEEVE_FRONT_BLACK__01837.1751405934.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22858/5056_GENERAL_LONG_SLEEVE_BACK_BLACK__98547.1751405935.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22859/5056_GENERAL_LONG_SLEEVE_SIDE_BLACK__52616.1751405935.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       56,
-       67,
-       942,
-       945,
-       1000
-      ],
-      "b": [
-       53,
-       67,
-       947,
-       945,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "White",
-     "code": "WHITE",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/17676/5056_GENERAL_LONG_SLEEVE_WHITE__45645.1752811527.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/17677/5056_GENERAL_LONG_SLEEVE_TEE_WHITE_BACK__97765.1752811527.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22860/5056_GENERAL_LONG_SLEEVE_MAIN_BLACK__45490.1751405935.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22857/5056_GENERAL_LONG_SLEEVE_FRONT_BLACK__01837.1751405934.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22858/5056_GENERAL_LONG_SLEEVE_BACK_BLACK__98547.1751405935.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/344/images/22859/5056_GENERAL_LONG_SLEEVE_SIDE_BLACK__52616.1751405935.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       55,
-       69,
-       942,
-       945,
-       1000
-      ],
-      "b": [
-       58,
-       67,
-       942,
-       945,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "5056",
-   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5056_US.pdf",
    "decoration_spec_sheet": null
   },
   {
@@ -48918,6 +48692,39 @@
        53,
        69,
        944,
+       945,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "White",
+     "code": "WHITE",
+     "hex": "#FFFFFF",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/867/images/26318/5056_GENERAL_LONG_SLEEVE_WHITE__06722.1796859887.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/867/images/26317/5056_GENERAL_LONG_SLEEVE_WHITE_BACK__57122.1796859887.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/867/images/20512/5056_GENERAL_LONG_SLEEVE_MAIN__12860.1741652451.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/867/images/20514/5056_GENERAL_LONG_SLEEVE_FRONT__50588.1741652452.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       55,
+       69,
+       942,
+       945,
+       1000
+      ],
+      "b": [
+       58,
+       67,
+       942,
        945,
        1000
       ]
@@ -49299,42 +49106,6 @@
    ],
    "size_upcharges": {},
    "colors": [
-    {
-     "name": "Faded Mustard",
-     "code": "FADED MUSTARD",
-     "hex": "#C19D5F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1371/images/25898/5065_FADED_TEE_FADED_MUSTARD__24755.1790047616.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1371/images/25899/5065_FADED_TEE_FADED_MUSTARD_BACK__45315.1789963664.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/220/images/14768/5065_FADED_TEE_FADED_MAIN__79878.1713238420.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/220/images/14766/5065_FADED_TEE_FADED_FRONT__11859.1713238419.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/220/images/14764/5065_FADED_TEE_FADED_LOOSE__29989.1713238419.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/220/images/14767/5065_FADED_TEE_FADED_SIDE__54328.1713238420.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/220/images/14763/5065_FADED_TEE_FADED_TURN__98756.1713238419.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       51,
-       43,
-       942,
-       962,
-       1000
-      ],
-      "b": [
-       51,
-       43,
-       944,
-       962,
-       1000
-      ]
-     }
-    },
     {
      "name": "Faded Rose",
      "code": "FADED ROSE",
@@ -50035,42 +49806,6 @@
       ],
       "b": [
        38,
-       53,
-       959,
-       954,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Jade",
-     "code": "JADE",
-     "hex": "#084037",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/4712/5071_CLASSIC_LONGSLEEVE_JADE__24735.1792365285.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/4722/5071_CLASSIC_LONGSLEEVE_JADE_BACK__36303.1792365285.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/14872/5071_CLASSIC_LS_MAIN__90831.1713302202.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/14869/5071_CLASSIC_LS_FRONT__35654.1713302202.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/14868/5071_CLASSIC_LS_BACK__67370.1713302202.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/14871/5071_CLASSIC_LS_SIDE__97606.1713302202.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/493/images/14867/5071_CLASSIC_LS_TURN__81451.1713302202.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       40,
-       53,
-       959,
-       952,
-       1000
-      ],
-      "b": [
-       40,
        53,
        959,
        954,
@@ -54932,39 +54667,6 @@
        1000
       ]
      }
-    },
-    {
-     "name": "Peach",
-     "code": "PEACH",
-     "hex": "#F4BA8A",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/892/images/12863/5101_SUPPLY_HOOD_PEACH__93608.1695682993.1280.1280__07641.1753229831.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/892/images/12857/5101_SUPPLY_HOOD_PEACH_BACK__19509.1695682993.1280.1280__45873.1753229831.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/892/images/25916/5101_SUPPLY_HOOD_BLACK_MAIN__08386.1790047928.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/892/images/25915/5101_SUPPLY_HOOD_BLACK_FRONT__67488.1790047928.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       131,
-       37,
-       869,
-       981,
-       1000
-      ],
-      "b": [
-       131,
-       39,
-       869,
-       980,
-       1000
-      ]
-     }
     }
    ],
    "source": "ascolour",
@@ -55395,42 +55097,6 @@
        37,
        869,
        980,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Sand",
-     "code": "SAND",
-     "hex": "#B7B09D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/23606/5102_STENCIL_HOOD_SAND__89955.1767564698.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/23605/5102_STENCIL_HOOD_SAND_BACK__24575.1767564698.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/25532/5102_STENCIL_HOOD_MAIN__72702.1783377068.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/25535/5102_STENCIL_HOOD_FRONT__76101.1783377069.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/25533/5102_STENCIL_HOOD_BACK__07646.1783377068.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/25534/5102_STENCIL_HOOD_SIDE__00096.1783377068.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/222/images/25530/5102_STENCIL_HOOD_TURN__90865.1783377068.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       131,
-       36,
-       869,
-       980,
-       1000
-      ],
-      "b": [
-       131,
-       39,
-       869,
-       981,
        1000
       ]
      }
@@ -56357,42 +56023,6 @@
      }
     },
     {
-     "name": "Gravel",
-     "code": "GRAVEL",
-     "hex": "#79797F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/18704/5104_STENCIL_ZIP_HOOD_GRAVEL__30042.1783553363.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/23292/5104_STENCIL_ZIP_HOOD_GRAVEL_BACK__30526.1783553363.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/25560/5104_STENCIL_ZIP_HOOD_MAIN__31568.1783553368.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/25561/5104_STENCIL_ZIP_HOOD_FRONT__29971.1783553368.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/25559/5104_STENCIL_ZIP_HOOD_BACK__96333.1783553368.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/25556/5104_STENCIL_ZIP_HOOD_SIDE__18459.1783553366.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1097/images/25557/5104_STENCIL_ZIP_HOOD_TURN__47083.1783553367.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       131,
-       36,
-       868,
-       978,
-       1000
-      ],
-      "b": [
-       132,
-       41,
-       868,
-       980,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Navy",
      "code": "NAVY",
      "hex": "#1E202C",
@@ -56431,6 +56061,64 @@
    ],
    "source": "ascolour",
    "vendor_style": "5104",
+   "spec_sheet": null,
+   "decoration_spec_sheet": null
+  },
+  {
+   "style": "5104S",
+   "name": "AS Colour Stencil Zip Hood. 5104S",
+   "brand": "AS Colour",
+   "category": "Sweatshirts/Fleece",
+   "subcategory": "Zip Sweatshirts",
+   "description": "The Stencil Zip Hood is a 10.3 oz mid-weight fleece made from 80% cotton and 20% recycled polyester. With a regular fit, kangaroo pocket, SBS zip, tonal drawcord, and ribbed cuffs, it saves approximately 8 500ml plastic bottles from landfill. Mid weight, 10.3 oz, 80% cotton 20% recycled polyester anti-pill CVC fleece<br/>Cotton facing on fleece.",
+   "case_price": 24.25,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 2.43,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Gravel",
+     "code": "GRAVEL",
+     "hex": "#79797F",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1393/images/26301/5104_STENCIL_ZIP_HOOD_GRAVEL__78211.1796847316.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1393/images/26303/5104_STENCIL_ZIP_HOOD_GRAVEL__94922.1796847333.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1393/images/26302/5104_STENCIL_ZIP_HOOD_GRAVEL__84597.1796847332.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       131,
+       36,
+       868,
+       978,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5104S",
    "spec_sheet": null,
    "decoration_spec_sheet": null
   },
@@ -56492,39 +56180,6 @@
        1000
       ]
      }
-    },
-    {
-     "name": "Navy",
-     "code": "NAVY",
-     "hex": "#1E202C",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1043/images/17285/5109_SUPPLY_ZIP_HOOD_NAVY__73965.1789607197.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1043/images/17286/5109_SUPPLY_ZIP_HOOD_NAVY_BACK__58595.1789607197.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1043/images/25888/5109_SUPPLY_ZIP_HOOD_MAIN__42346.1789607198.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1043/images/25889/5109_SUPPLY_ZIP_HOOD_FRONT__92361.1789607198.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       131,
-       37,
-       868,
-       980,
-       1000
-      ],
-      "b": [
-       132,
-       37,
-       868,
-       980,
-       1000
-      ]
-     }
     }
    ],
    "source": "ascolour",
@@ -56570,8 +56225,8 @@
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20338/5120_PREMIUM_HOOD_MAIN__90378.1741576256.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20339/5120_PREMIUM_HOOD_FRONT__50143.1741576257.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26315/5120_PREMIUM_HOOD_MAIN__42107.1796856559.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26314/5120_PREMIUM_HOOD_FRONT__63295.1796856558.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -56603,8 +56258,8 @@
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20338/5120_PREMIUM_HOOD_MAIN__90378.1741576256.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20339/5120_PREMIUM_HOOD_FRONT__50143.1741576257.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26315/5120_PREMIUM_HOOD_MAIN__42107.1796856559.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26314/5120_PREMIUM_HOOD_FRONT__63295.1796856558.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -56636,8 +56291,8 @@
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20338/5120_PREMIUM_HOOD_MAIN__90378.1741576256.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20339/5120_PREMIUM_HOOD_FRONT__50143.1741576257.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26315/5120_PREMIUM_HOOD_MAIN__42107.1796856559.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26314/5120_PREMIUM_HOOD_FRONT__63295.1796856558.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
@@ -56653,39 +56308,6 @@
        37,
        868,
        981,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "White Heather",
-     "code": "WHITE HEATHER",
-     "hex": "#E4E4E6",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/4555/5120_PREMIUM_HOOD_WHITE_MARLE__57672.1751343729.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/4556/5120_PREMIUM_HOOD_WHITE_MARLE_BACK__50105.1751343729.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20338/5120_PREMIUM_HOOD_MAIN__90378.1741576256.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/20339/5120_PREMIUM_HOOD_FRONT__50143.1741576257.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       131,
-       37,
-       869,
-       978,
-       1000
-      ],
-      "b": [
-       131,
-       37,
-       868,
-       980,
        1000
       ]
      }
@@ -57402,39 +57024,6 @@
    "size_upcharges": {},
    "colors": [
     {
-     "name": "Ecru",
-     "code": "ECRU",
-     "hex": "#E4E0D4",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/19800/5130_UNITED_CREW_ECRU__91683.1753826189.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/19801/5130_UNITED_CREW_ECRU_BACK__23047.1753826189.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/20358/5130_UNITED_CREW_MAIN__28069.1741578991.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/20357/5130_UNITED_CREW_FRONT__27759.1741578991.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       76,
-       86,
-       926,
-       919,
-       1000
-      ],
-      "b": [
-       76,
-       86,
-       924,
-       919,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Athletic Heather",
      "code": "ATHLETIC HEATHER",
      "hex": "#A4A4A2",
@@ -57496,39 +57085,6 @@
        84,
        926,
        921,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "White Heather",
-     "code": "WHITE HEATHER",
-     "hex": "#E4E4E6",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/14342/5130_UNITED_CREW_WHITE_MARLE__40757.1753826189.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/14335/5130_UNITED_CREW_WHITE_MARLE_BACK__19015.1753826189.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/20358/5130_UNITED_CREW_MAIN__28069.1741578991.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/973/images/20357/5130_UNITED_CREW_FRONT__27759.1741578991.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       76,
-       87,
-       926,
-       919,
-       1000
-      ],
-      "b": [
-       76,
-       86,
-       926,
-       920,
        1000
       ]
      }
@@ -58092,42 +57648,6 @@
      }
     },
     {
-     "name": "Eucalyptus",
-     "code": "EUCALYPTUS",
-     "hex": "#938E71",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/10145/5146_HEAVY_HOOD_EUCALYPTUS__75919.1759358031.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/10148/5146_HEAVY_HOOD_EUCALYPTUS_BACK__31962.1759358031.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/23738/5146_HEAVY_HOOD_MAIN__19023.1756694337.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/23736/5146_HEAVY_HOOD_FRONT__57951.1756694336.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/23735/5146_HEAVY_HOOD_BACK__88128.1756694336.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/23737/5146_HEAVY_HOOD_SIDE__96352.1756694336.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/23734/5146_HEAVY_HOOD_TURN__36502.1756694336.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       104,
-       28,
-       899,
-       966,
-       1000
-      ],
-      "b": [
-       104,
-       30,
-       894,
-       966,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Athletic Heather",
      "code": "ATHLETIC HEATHER",
      "hex": "#A4A4A2",
@@ -58275,6 +57795,61 @@
    "source": "ascolour",
    "vendor_style": "5146",
    "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5146_US.pdf",
+   "decoration_spec_sheet": null
+  },
+  {
+   "style": "5146S",
+   "name": "AS Colour Heavy Hood. 5146S",
+   "brand": "AS Colour",
+   "category": "Sweatshirts/Fleece",
+   "subcategory": "Hooded Sweatshirts",
+   "description": "Pre-shrunk to minimise shrinkage, dropped shoulders, pullover hood, inset sleeves, self-fabric hood lining, 2x2 cuff and hem ribbing. Heavy weight, 11.8 oz, 80% cotton 20% recycled polyester CVC fleece<br/>Cotton facing on fleece.",
+   "case_price": 24.5,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 3.75,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Eucalyptus",
+     "code": "EUCALYPTUS",
+     "hex": "#938E71",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/523/images/10145/5146_HEAVY_HOOD_EUCALYPTUS__75919.1753150591.1280.1280.jpg?c=1",
+      "back_flat": null,
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": []
+     },
+     "crop": {
+      "f": [
+       104,
+       28,
+       899,
+       966,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5146S",
+   "spec_sheet": null,
    "decoration_spec_sheet": null
   },
   {
@@ -64806,6 +64381,146 @@
    "decoration_spec_sheet": null
   },
   {
+   "style": "5535",
+   "name": "AS Colour Garage Jacket. 5535",
+   "brand": "AS Colour",
+   "category": "Outerwear",
+   "subcategory": "Jackets",
+   "description": "Collared Jacket, two side pockets, 2-way SBS zip to close, adjustable hem, unlined. Heavy weight, 7.8 oz, 100% cotton drill.",
+   "case_price": 36.95,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 5.95,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Black",
+     "code": "BLACK",
+     "hex": "#000000",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26280/5535_GARAGE_JACKET_BLACK__23113.1796777350.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26283/5535_GARAGE_JACKET_BLACK_BACK__40261.1796777350.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26288/5535_GARAGE_JACKET_MAIN__92837.1796777351.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26277/5535_GARAGE_JACKET_FRONT__02851.1796701671.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26281/5535_GARAGE_JACKET_BACK__02944.1796777350.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26279/5535_GARAGE_JACKET_SIDE__17794.1796777350.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26278/5535_GARAGE_JACKET_TURN__52400.1796777350.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       46,
+       116,
+       955,
+       891,
+       1000
+      ],
+      "b": [
+       45,
+       117,
+       955,
+       884,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Espresso",
+     "code": "ESPRESSO",
+     "hex": "#4C4B48",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26284/5535_GARAGE_JACKET_ESPRESSO__86040.1796777350.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26285/5535_GARAGE_JACKET_ESPRESSO_BACK__15641.1796777350.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26288/5535_GARAGE_JACKET_MAIN__92837.1796777351.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26277/5535_GARAGE_JACKET_FRONT__02851.1796701671.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26281/5535_GARAGE_JACKET_BACK__02944.1796777350.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26279/5535_GARAGE_JACKET_SIDE__17794.1796777350.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26278/5535_GARAGE_JACKET_TURN__52400.1796777350.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       45,
+       116,
+       955,
+       886,
+       1000
+      ],
+      "b": [
+       45,
+       116,
+       955,
+       883,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Ink Blue",
+     "code": "INK BLUE",
+     "hex": "#2D2A33",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26286/5535_GARAGE_JACKET_INK_BLUE__82231.1796777350.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26287/5535_GARAGE_JACKET_INK_BLUE_BACK__00190.1796777350.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26288/5535_GARAGE_JACKET_MAIN__92837.1796777351.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26277/5535_GARAGE_JACKET_FRONT__02851.1796701671.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26281/5535_GARAGE_JACKET_BACK__02944.1796777350.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26279/5535_GARAGE_JACKET_SIDE__17794.1796777350.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1389/images/26278/5535_GARAGE_JACKET_TURN__52400.1796777350.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       45,
+       116,
+       955,
+       892,
+       1000
+      ],
+      "b": [
+       45,
+       117,
+       955,
+       884,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5535",
+   "spec_sheet": null,
+   "decoration_spec_sheet": null
+  },
+  {
    "style": "5590",
    "name": "AS Colour Hooded Puffer Jacket. 5590",
    "brand": "AS Colour",
@@ -65890,42 +65605,6 @@
        1000
       ]
      }
-    },
-    {
-     "name": "Navy",
-     "code": "NAVY",
-     "hex": "#1E202C",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/2314/5910_COURT_SHORT_NAVY__27196.1585628618.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/2317/5910_COURT_SHORT_NAVY_BACK__15702.1743031378.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/20997/5910_COURT_SHORTS_MAIN_1__16669.1743031380.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/20995/5910_COURT_SHORTS_FRONT__44061.1743031379.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/20998/5910_COURT_SHORTS_BACK__33164.1743031380.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/20996/5910_COURT_SHORTS_SIDE_1__37336.1743031380.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/260/images/20994/5910_COURT_SHORTS_TURN_1__26642.1743031379.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       90,
-       159,
-       901,
-       877,
-       1000
-      ],
-      "b": [
-       89,
-       159,
-       904,
-       880,
-       1000
-      ]
-     }
     }
    ],
    "source": "ascolour",
@@ -65940,7 +65619,7 @@
    "category": "Bottoms",
    "subcategory": "Shorts",
    "description": "Perforated double-layer fabric shorts, on-seam side pockets, side splits at hem, elastic waistband, white drawcord with metal tips, preshrunk to minimise shrinkage. Light weight, 7.1 oz, 100% polyester.",
-   "case_price": 10.9,
+   "case_price": 11.1,
    "case_sale_price": null,
    "sale_start_date": null,
    "sale_end_date": null,
@@ -65958,34 +65637,34 @@
    "size_upcharges": {},
    "colors": [
     {
-     "name": "White",
-     "code": "WHITE",
-     "hex": "#FFFFFF",
+     "name": "Navy",
+     "code": "NAVY",
+     "hex": "#1E202C",
      "pms": null,
      "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1147/images/20983/5910_COURT_SHORT_WHITE_FRONT__83250.1585628641.1280.1280__42457.1743021929.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1147/images/20984/5910_COURT_SHORT_WHITE_BACK__30474.1585628636.1280.1280__20627.1743021929.1280.1280.jpg?c=1",
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1394/images/26306/5910_COURT_SHORTS_NAVY__91120.1796847510.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1394/images/26307/5910_COURT_SHORTS_NAVY_BACK__46677.1796847526.1280.1280.jpg?c=1",
       "front_model": null,
       "back_model": null,
       "side_model": null,
       "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1147/images/20993/5910_COURT_SHORTS_MAIN__71634.1743021931.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1147/images/20992/5910_COURT_SHORTS_FRONT__44873.1743021930.1280.1280.jpg?c=1"
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1394/images/26309/5910_COURT_SHORTS_NAVY__44689.1796847557.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1394/images/26308/5910_COURT_SHORTS_NAVY__43886.1796847557.1280.1280.jpg?c=1"
       ]
      },
      "crop": {
       "f": [
-       93,
+       90,
        159,
        901,
-       878,
+       877,
        1000
       ],
       "b": [
-       96,
-       161,
-       912,
-       875,
+       89,
+       159,
+       904,
+       880,
        1000
       ]
      }
@@ -66869,70 +66548,6 @@
    "source": "ascolour",
    "vendor_style": "5921",
    "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5921_US.pdf",
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "5921S",
-   "name": "AS Colour Stencil Track Pants. 5921S",
-   "brand": "AS Colour",
-   "category": "Bottoms",
-   "subcategory": "Trackpants",
-   "description": "Self-fabric elasticated waistband & hem cuffs, tonal drawcord, 2 side pockets, preshrunk to minimise shrinkage Saving approx. 5.5 500ml plastic bottles from landfill. Mid-heavy weight, 10.3 oz, 80% cotton 20% recycled polyester anti-pill CVC fleece.",
-   "case_price": 18.5,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 2.2,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL",
-    "3XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Pistachio",
-     "code": "PISTACHIO",
-     "hex": "#B2B799",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/947/images/13936/5921_STENCIL_TRACKPANTS_PISTACHIO__44159.1696805465.1280.1280__48253.1741641451.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/947/images/13937/5921_STENCIL_TRACKPANTS_PISTACHIO_BACK__34399.1696805465.1280.1280__63785.1741641451.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/947/images/20396/5921_STENCIL_TRACK_PANTS_MAIN__28484.1741641453.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/947/images/20395/5921_STENCIL_TRACK_PANTS_FRONT__57404.1741641453.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       230,
-       39,
-       765,
-       986,
-       1000
-      ],
-      "b": [
-       229,
-       39,
-       764,
-       986,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "5921S",
-   "spec_sheet": null,
    "decoration_spec_sheet": null
   },
   {
