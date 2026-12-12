@@ -200,6 +200,34 @@ def measure_crop(url):
     return [round(v * 1000) for v in box] + [round(W / H * 1000)]
 
 
+def fix_outlier_crops(products, log_fn=None):
+    """A white garment on a white photo measures too small (only the shading
+    and seams are darker than the background), and a failed download leaves no
+    box. Every colour of a style is shot the same way, so when one colour's box
+    is much smaller than the style's usual box, or missing while others have
+    one, use the style's median box instead (12 Dec 2026)."""
+    import statistics
+    fixed = []
+    for p in products:
+        for side, key in (("f", "front_flat"), ("b", "back_flat")):
+            boxes = [c["crop"][side] for c in p.get("colors") or [] if (c.get("crop") or {}).get(side)]
+            if len(boxes) < 2:
+                continue
+            med = [round(statistics.median(b[i] for b in boxes)) for i in range(5)]
+            mw, mh = med[2] - med[0], med[3] - med[1]
+            for c in p["colors"]:
+                if not (c.get("images") or {}).get(key):
+                    continue
+                b = (c.get("crop") or {}).get(side)
+                bad = b is None or (len(boxes) >= 3 and ((b[2] - b[0]) < 0.8 * mw or (b[3] - b[1]) < 0.8 * mh))
+                if bad:
+                    c.setdefault("crop", {})[side] = med[:4] + [b[4] if b else med[4]]
+                    fixed.append((p.get("style"), c.get("name"), side))
+    if log_fn and fixed:
+        log_fn("crop boxes: %d colour photos used their style's usual framing: %s" % (len(fixed), ", ".join("%s %s %s" % f for f in fixed[:20])))
+    return fixed
+
+
 def add_crops(products, previous):
     """Reuse last week's box when the photo URL is unchanged; measure the rest."""
     old = {}
