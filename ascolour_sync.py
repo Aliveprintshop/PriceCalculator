@@ -397,6 +397,7 @@ def main():
         except Exception:
             pass
     ss_sync.add_crops(products, previous)
+    ss_sync.fix_outlier_crops(products, log)   # white-on-white and missing crops
     LOG.extend(ss_sync.LOG)
 
     doc = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
