@@ -1573,6 +1573,31 @@
      everything in here: keep the panel's buttons clear of it. */
   #alive-flow.hostbar .tipbox.bgtool .tb{padding-bottom:96px;}
 }
+
+/* ---- Quick options, price breaks on page 1, sleeve view, back button (12 Dec 2026) ---- */
+#alive-flow .qopts{margin-top:0;padding:4px 18px 18px;}
+#alive-flow .qgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+#alive-flow .qsel{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--border);border-radius:var(--r);padding:8px 10px 8px 14px;background:var(--surface);}
+#alive-flow .qsel.on{border-color:var(--blue);background:var(--blue-light);}
+#alive-flow .qsel span{font-family:var(--disp);font-size:12.5px;font-weight:800;color:var(--text);}
+#alive-flow .qsel select{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--border);border-radius:8px;padding:7px 8px;background:#fff;min-height:38px;cursor:pointer;}
+#alive-flow .qsleeves{margin-top:10px;}
+#alive-flow .qerr{margin-top:10px;color:var(--amber,#b45309);font-size:13px;font-weight:700;}
+#alive-flow .pbcard{padding:14px 18px 16px;margin-top:16px;}
+#alive-flow .pbhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;}
+#alive-flow .pbhead .lbl{font-family:var(--disp);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text);}
+#alive-flow .pbhead .aux{font-weight:800;font-size:14px;}
+#alive-flow .pbcard .pbsub{margin-top:6px;}
+#alive-flow .sides.many{flex-wrap:wrap;}
+#alive-flow .sides.many button{min-width:0;padding-left:12px;padding-right:12px;}
+#alive-flow .sleevesvg{position:absolute;inset:0;width:100%;height:100%;display:block;background:#f6f7f9;}
+#alive-flow .laterlink{text-align:center;margin-top:8px;font-size:13px;color:var(--muted,#6b7280);}
+#alive-flow .laterlink .linkbtn{font-size:13px;}
+#alive-flow .backdesign{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;width:100%;margin:0 0 14px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r-lg);background:var(--surface);cursor:pointer;
+  font-family:var(--disp);font-size:13px;font-weight:800;color:var(--blue-dark,#1B5FB0);text-align:left;}
+#alive-flow .backdesign:hover{border-color:var(--blue);}
+#alive-flow .backdesign em{font-style:normal;font-weight:600;font-size:12px;color:var(--muted,#6b7280);}
+@media (max-width:560px){ #alive-flow .qgrid{grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -1721,10 +1746,12 @@ function locations(p, method){
     switch(pt){
       case 'hat':return [{key:'front',label:'Front',cls:'front'},{key:'back',label:'Back',cls:'side'},{key:'left-side',label:'Left Side',cls:'side'},{key:'right-side',label:'Right Side',cls:'side'}];
       case 'beanie':return [{key:'front',label:'Front',cls:'front'},{key:'back',label:'Back',cls:'side'}];
-      case 'polo': case 'jacket':
-        return [{key:'left-chest',label:'Left Chest',cls:'front'},{key:'right-chest',label:'Right Chest',cls:'front'},{key:'left-sleeve',label:'Left Sleeve',cls:'side'},{key:'right-sleeve',label:'Right Sleeve',cls:'side'}];
+      /* Apparel embroidery spots (Austin, 12 Dec 2026): Left Chest, Right Chest,
+         Front Center (8" wide) and both sleeves, the same on polos, jackets and
+         sweatshirts. Chests and center price as a front spot, sleeves as a side spot. */
+      case 'polo': case 'jacket': case 'sweatshirt':
+        return [{key:'left-chest',label:'Left Chest',cls:'front'},{key:'right-chest',label:'Right Chest',cls:'front'},{key:'front-center',label:'Front Center (8" wide)',cls:'front'},{key:'left-sleeve',label:'Left Sleeve',cls:'side'},{key:'right-sleeve',label:'Right Sleeve',cls:'side'}];
       case 'bag':return [{key:'front-center',label:'Front Center',cls:'front'}];
-      case 'sweatshirt':return [{key:'front-center',label:'Front Center (8" max)',cls:'front'},{key:'left-sleeve',label:'Left Sleeve',cls:'side'},{key:'right-sleeve',label:'Right Sleeve',cls:'side'}];
       default:return [];
     }
   }
@@ -3395,7 +3422,24 @@ var S = {
 var LOC = {};  /* key -> location record for the current method */
 
 var LOC_VIEW = {'front':'front','front-center':'front','left-chest':'front','right-chest':'front',
-                'back':'back','left-sleeve':null,'right-sleeve':null,'left-side':null,'right-side':null};
+                'back':'back','left-sleeve':'lsleeve','right-sleeve':'rsleeve','left-side':null,'right-side':null};
+/* Sleeve views (Austin, 12 Dec 2026). No supplier sends a per-colour sleeve
+   photo, so a sleeve print is shown on a simple sleeve drawn in the garment
+   colour. */
+function isSleeveSide(sd){ return sd === 'lsleeve' || sd === 'rsleeve'; }
+function sleeveSvg(c, sd){
+  var hx = String((c && c.hex) || '#888888'); if(!/^#?[0-9a-f]{3,6}$/i.test(hx.replace('#',''))) hx = '#888888';
+  if(hx[0] !== '#') hx = '#' + hx;
+  var flip = sd === 'rsleeve' ? ' transform="translate(200 0) scale(-1 1)"' : '';
+  return '<svg class="sleevesvg" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + (sd === 'rsleeve' ? 'Right' : 'Left') + ' sleeve">' +
+    '<defs><linearGradient id="slvsh" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>' +
+    '<g' + flip + '><path d="M30 62 Q96 18 170 34 L148 236 L58 236 Z" fill="' + esc(hx) + '" stroke="rgba(0,0,0,.25)" stroke-width="2" stroke-linejoin="round"/>' +
+    '<path d="M30 62 Q96 18 170 34 L148 236 L58 236 Z" fill="url(#slvsh)"/>' +
+    '<path d="M58 236 L148 236 L146 262 Q103 268 60 262 Z" fill="' + esc(hx) + '" stroke="rgba(0,0,0,.25)" stroke-width="2" stroke-linejoin="round"/>' +
+    '<path d="M58 236 L148 236 L146 262 Q103 268 60 262 Z" fill="rgba(0,0,0,.12)"/>' +
+    '<path d="M36 74 Q98 32 164 46" fill="none" stroke="rgba(0,0,0,.2)" stroke-width="1.5" stroke-dasharray="4 4"/></g>' +
+    '</svg>';
+}
 var TYPE_LABEL = {tshirt:'T-shirt', sweatshirt:'Sweatshirt', polo:'Polo', jacket:'Jacket', hat:'Hat', beanie:'Beanie',
                   bag:'Bag', bottom:'Bottoms', drinkware:'Drinkware', other:'Product'};
 var TYPE_NOUN  = {tshirt:'shirt', sweatshirt:'piece', polo:'polo', jacket:'jacket', hat:'hat', beanie:'beanie',
@@ -3437,6 +3481,7 @@ function defaultPlace(key){
   if(key === 'left-chest')  return {cx:0.64, cy:0.33, w:0.12, rot:0};
   if(key === 'right-chest') return {cx:0.36, cy:0.33, w:0.12, rot:0};
   if(key === 'front-center')return {cx:0.5, cy:0.38, w:0.24, rot:0};
+  if(key === 'left-sleeve' || key === 'right-sleeve') return {cx:0.5, cy:0.30, w:0.34, rot:0};
   if(key === 'back')        return {cx:0.5, cy:0.37, w:0.34, rot:0};
   return {cx:0.5, cy:0.40, w:0.30, rot:0};
 }
@@ -3825,6 +3870,7 @@ function currentClip(){
 /* The hero: a photo, or the clip playing the way Vyper does it — muted, looped,
    inline, no browser chrome, one control. */
 function heroMedia(c, p){
+  if(S.gal == null && isSleeveSide(S.side)) return sleeveSvg(c, S.side);
   var m = currentClip();
   if(!m) return '<img src="' + esc(heroImage(c)) + '" alt="' + esc(cleanName(p)) + '">';
   var still = S.vidPaused || prefersStill();
@@ -4046,7 +4092,7 @@ function productCard(overlayHtml, foot, rail, strip){
      (crops.json, measured per style). The art box keeps the whole photo's
      shape, so placement coordinates are unchanged; the stage just shows
      the part of it where the product is. */
-  var box = S.gal == null ? cropBox(c, S.side === 'back' && colorBack(c) ? 'back' : 'front') : null;
+  var box = S.gal == null && !isSleeveSide(S.side) ? cropBox(c, S.side === 'back' && colorBack(c) ? 'back' : 'front') : null;
   if(S.gal === 'm:front'){ var mce = CROPS_M[String(p.style).toUpperCase()]; box = (mce && mce.m) || null; }
   var stageStyle = editor ? ' style="aspect-ratio:' + frame + '"' : '', artStyle = '';
   /* No crop box — a gallery photo, or one of the two styles with no crop data.
@@ -4069,9 +4115,21 @@ function productCard(overlayHtml, foot, rail, strip){
   /* Front/Back stays on screen even while a work photo is showing — it is how
      you get back to the garment, and letting it vanish shifted everything
      below it by its own height every time a gallery tile was tapped. */
-  var sides = colorBack(c)
-    ? '<div class="sides"><button type="button" data-side="front" class="' + (S.gal == null && S.side === 'front' ? 'on' : '') + '">Front</button>' +
-      '<button type="button" data-side="back" class="' + (S.gal == null && S.side === 'back' ? 'on' : '') + '">Back</button></div>' : '';
+  /* Front / Back, plus a tab for each sleeve being printed. */
+  var sideList = [['front', 'Front']];
+  if(colorBack(c)) sideList.push(['back', 'Back']);
+  [['left-sleeve', 'lsleeve', 'Left Sleeve'], ['right-sleeve', 'rsleeve', 'Right Sleeve']].forEach(function(x){
+    if(LOC[x[0]] && S.locs.indexOf(x[0]) > -1) sideList.push([x[1], x[2]]); });
+  if(isSleeveSide(S.side) && !sideList.some(function(x){ return x[0] === S.side; })) S.side = 'front';
+  var sides = sideList.length > 1
+    ? '<div class="sides' + (sideList.length > 2 ? ' many' : '') + '">' + sideList.map(function(x){
+        return '<button type="button" data-side="' + x[0] + '" class="' + (S.gal == null && S.side === x[0] ? 'on' : '') + '">' + x[1] + '</button>'; }).join('') + '</div>' : '';
+  /* Uploads happen on the photo; "send it later" is a small link under it
+     (Austin, 12 Dec 2026). */
+  var later = S.phase === 'artwork'
+    ? '<div class="laterlink">' + (S.mode === 'later'
+        ? '<span>Design to follow: email it after you order.</span> <button type="button" class="linkbtn" data-mode="now">Upload it now instead</button>'
+        : '<button type="button" class="linkbtn" data-mode="later">No design yet? Send it later</button>') + '</div>' : '';
   /* Desktop (two columns): the name, style and rating sit at the top of the
      RIGHT column (prodHead) so the photo gets the whole left card, with a
      short reassurance line above it and a full-view button on it.
@@ -4089,7 +4147,7 @@ function productCard(overlayHtml, foot, rail, strip){
     '<div class="stage' + (editor ? '' : ' compact') + (box ? ' cropped' : '') + '"' + stageStyle + '>' +
       '<div class="stage-art" id="f-stage"' + artStyle + '>' + heroMedia(c, p) + imprintBoxHtml(p) +
       (editor && S.gal == null ? (overlayHtml || '') : '') + '</div>' + heroVidBtn() + '</div></div>' +
-    sides + (strip || '') + (foot ? '<div class="pcard-foot">' + foot + '</div>' : '') + (rail || '') +
+    sides + later + (strip || '') + (foot ? '<div class="pcard-foot">' + foot + '</div>' : '') + (rail || '') +
   '</div>';
 }
 /* Brand, name, style and (design step only) blurb + rating. */
@@ -4649,8 +4707,37 @@ function optsBlock(){
   return '<div class="optsum"><div><span class="sec-lbl">Print' + tip('method') + '</span><b>' + esc(what) + ' · ' + esc(where) + '</b></div>' +
     (many ? '<button type="button" class="dbtn" data-opts="1">Change</button>' : '') + '</div>';
 }
-/* What each quantity break costs per piece, and how far the next saving is. */
-function priceBreaks(){
+/* Quick options (Austin, 12 Dec 2026): decoration and every print spot on one
+   card, always open. Screen print: a colour count per side (None, 1-8) and an
+   on/off per sleeve. Embroidery and full color: a tap per spot. */
+function quickOpts(){
+  if(S.p._pcna) return optsBlock();
+  var keys = Object.keys(LOC), body = '';
+  if(S.method === 'sp' && !S.p._drinkware && LOC.front){
+    var cap = E.MAX_INK;
+    var sel = function(k){
+      if(!LOC[k]) return '';
+      var on = S.locs.indexOf(k) > -1, v = on ? (S.inks[k] || 1) : 0, o = '<option value="0"' + (v ? '' : ' selected') + '>None</option>';
+      for(var i = 1; i <= cap; i++) o += '<option value="' + i + '"' + (i === v ? ' selected' : '') + '>' + i + ' color' + (i > 1 ? 's' : '') + '</option>';
+      return '<label class="qsel' + (on ? ' on' : '') + '"><span>' + esc(LOC[k].label) + '</span><select data-qink="' + k + '">' + o + '</select></label>';
+    };
+    var pill = function(k){
+      if(!LOC[k]) return '';
+      var on = S.locs.indexOf(k) > -1;
+      return '<button type="button" class="lpill' + (on ? ' on' : '') + '" data-loc="' + k + '">' + (on ? '✓ ' : '+ ') + esc(LOC[k].label) + '</button>';
+    };
+    body = '<div class="sec-lbl">Print locations' + tip('colors') + '</div><div class="qgrid">' + sel('front') + sel('back') + '</div>' +
+      '<div class="lpills qsleeves">' + pill('left-sleeve') + pill('right-sleeve') + '</div>';
+  }else if(keys.length > 1){
+    body = locPills().replace('Print locations', S.method === 'em' ? 'Embroidery locations' : 'Print locations');
+  }else if(keys.length === 1){
+    body = '<div class="sec-lbl">Print location</div><div class="onlym">' + esc(LOC[keys[0]].label) + '</div>';
+  }
+  return '<div class="optsbox qopts">' + methodTabs() + body + (S.qErr ? '<div class="qerr">' + esc(S.qErr) + '</div>' : '') + '</div>';
+}
+/* What each quantity break costs per piece, and how far the next saving is.
+   open=true: the design step shows it as a plain card, always open. */
+function priceBreaks(open){
   var q = realQty(), mn = minQ(), tiers = [mn, 24, 36, 48, 50, 72, 144, 300].filter(function(t, i, a){ return t >= mn && a.indexOf(t) === i; });
   var rows = [], last = null;
   tiers.forEach(function(t){ var u = withShip(E.unitPrice(S.p, pricingCfg(t)), t); if(u != null && (last == null || u < last - 0.004)){ rows.push({q:t, u:u}); last = u; } });
@@ -4663,6 +4750,9 @@ function priceBreaks(){
      the live per-piece price is already in the footer bar. The summary still
      carries the number so nothing is hidden that a customer needs at a glance. */
   var now = cur ? money(cur.u) + ' at ' + cur.q + '+' : 'from ' + money(rows[0].u);
+  if(open) return '<div class="pcard pbcard"><div class="pbhead"><span class="lbl">Price per piece</span><span class="aux">' + esc(now) + '</span></div>' +
+    '<div class="pbsub">' + esc(basisLabel()) + tip('pricing') + '</div><div class="pbrow">' +
+    rows.map(function(r){ return '<span class="pb' + (cur && cur.q === r.q ? ' on' : '') + '"><i>' + r.q + '+</i><b>' + money(r.u) + '</b></span>'; }).join('') + '</div>' + nudge + '</div>';
   return '<details class="acc pbacc"' + (S.accPrice ? ' open' : '') + ' data-acc="accPrice">' +
     '<summary><span class="lbl">Price per piece</span><span class="aux">' + esc(now) + '</span></summary>' +
     '<div class="accbody"><div class="pbsub">' + esc(basisLabel()) + tip('pricing') + '</div><div class="pbrow">' +
@@ -5106,9 +5196,14 @@ function artNotePhone(){
 function artNote(){
   if(S.mode === 'later') return '';
   var miss = S.locs.filter(function(k){ return !S.art[k]; }).map(function(k){ return LOC[k].label; });
-  if(miss.length) return 'Upload a design for ' + miss.join(', ') + ', or choose “Send my design later”.';
+  if(miss.length) return 'Upload a design for ' + miss.join(', ') + ' on the photo, or tap “Send it later”.';
   var ask = S.locs.filter(inkPending).map(function(k){ return LOC[k].label; });
-  return ask.length ? 'Tell us how many ink colors are in your ' + ask.join(' and ') + ' design.' : '';
+  if(ask.length) return 'Tell us how many ink colors are in your ' + ask.join(' and ') + ' design.';
+  /* The upload cards are gone, so their messages come here. */
+  var bad = S.locs.filter(function(k){ return S.art[k] && S.art[k].uploadFailed; }).map(function(k){ return LOC[k].label; });
+  if(bad.length) return 'Your ' + bad.join(' and ') + ' file did not upload. Email it to us after you order, or upload it again.';
+  var np = S.locs.filter(function(k){ return S.art[k] && S.art[k].noPreview; }).map(function(k){ return S.art[k].name; });
+  return np.length ? 'Attached: ' + np.join(', ') + '. We can’t preview this file type here; our art team will place it.' : '';
 }
 
 /* placement editor (ported from the demo, which ported it from v2) */
@@ -5258,7 +5353,7 @@ function saveBox(){
    whichever one does. */
 function thumbSide(){
   if(S.mode === 'later') return '';
-  if(layersFor(S.side).length) return S.side;
+  if(!isSleeveSide(S.side) && layersFor(S.side).length) return S.side;
   if(layersFor('front').length) return 'front';
   if(layersFor('back').length) return 'back';
   return '';
@@ -6033,17 +6128,13 @@ function render(){
            then colours, then the design. */
         '<div class="colL">' + productCard(overlay(), twoCol ? '' : artColorFoot(), detailsAcc(S.p), tools() + mediaStrip(c)) + '</div><div class="colR">' +
           deskHead() +
-          (twoCol ? optsBlock() : '') +
+          /* Decoration and print spots, then the price breaks, on the first
+             page (Austin, 12 Dec 2026). The design itself goes on the photo. */
+          quickOpts() + priceBreaks(true) +
           (twoCol && artColorFoot() ? '<div class="pcard gcard"><div class="pcard-foot">' + artColorFoot() + '</div></div>' : '') +
-          '<div class="sec-lbl">Your design' + tip('artwork,colors') + '</div>' +
-          (phone
-            ? designBlock()
-            : '<div class="' + (S.nudge && !artReady() ? 'needpick' : '') + '">' + modePicker() + '</div>' +
-              '<div class="lcards">' + S.locs.map(locCard).join('') + '</div>' +
-              (twoCol ? '' : optsBlock())) +
           (S.err ? '<div class="warn">' + esc(S.err) + '</div>' : '') +
           '<div class="undercta' + (S.nudge && !artReady() ? ' nudge' : '') + '">'
-            + (phone ? artNotePhone() : artNote()) + '</div>' +
+            + artNote() + '</div>' +
         '</div>' +
       '</div></div>' +
       whyAliveSection() +
@@ -6054,6 +6145,9 @@ function render(){
       '<div class="wrap">' +
       '<button type="button" class="allprod" data-goto="artwork">&larr; Back to design</button>' +
       '<div class="shell solo dual locked"><div class="colL">' + productCard(overlay(), '', '') + '</div><div class="colR">' + deskHead() +
+        /* Always visible, also inside the website where the step bar hides the
+           link above (Austin, 12 Dec 2026). */
+        '<button type="button" class="backdesign" data-goto="artwork"><span>&larr;</span> Back to design <em>Change color, artwork or placement</em></button>' +
         '<div class="pcard sizecard">' + sizeFoot() + priceBreaks() + taFoot() + '</div>' +
         accBlock('accGuar', 'Your design is in good hands', whyAlive(), 'ghacc') +
         accBlock('accHelp', 'Need a hand?', helpBar(), 'helpacc') +
@@ -6222,9 +6316,24 @@ function wire(){
   root.querySelectorAll('[data-loc]').forEach(function(b){
     b.onclick = function(){ var k = b.dataset.loc, i = S.locs.indexOf(k);
       if(i > -1){ if(S.locs.length > 1){ S.locs.splice(i,1); delete S.art[k]; } }
-      else { S.locs.push(k); if(S.mode === 'later' && needsInkCount(k)) setTimeout(laterPrompt, 0); }
-      render(); };
+      else { S.locs.push(k); if(S.mode === 'later' && needsInkCount(k)) setTimeout(laterPrompt, 0);
+        /* Show the spot just added, so the upload button is right there. */
+        if(LOC[k] && LOC[k].side && S.phase === 'artwork'){ S.side = LOC[k].side; S.gal = null; } }
+      S.qErr = ''; render(); };
   });
+  /* Screen print: None or 1-8 colors for the front and the back. */
+  root.querySelectorAll('[data-qink]').forEach(function(sel){ sel.onchange = function(){
+    var k = sel.dataset.qink, v = +sel.value, i = S.locs.indexOf(k);
+    S.qErr = '';
+    if(!v){
+      if(i > -1 && S.locs.length > 1){ S.locs.splice(i, 1); delete S.art[k]; }
+      else if(i > -1){ S.qErr = 'Choose at least one print location.'; }
+    }else{
+      S.inks[k] = v;
+      var d = S.art[k]; if(d){ d.inkAsk = ''; d.inkSet = true; }
+      if(i < 0){ S.locs.push(k); if(LOC[k] && LOC[k].side){ S.side = LOC[k].side; S.gal = null; } }
+    }
+    render(); }; });
   root.querySelectorAll('[data-ink]').forEach(function(s){ s.onchange = function(){
     var k = s.dataset.ink, d = S.art[k]; S.inks[k] = +s.value;
     if(d && (d.inkAsk || (d.inkAuto && d.inkAuto !== S.inks[k]))){ d.inkAsk = ''; d.inkSet = true; render(); } else refreshPrice(); }; });
