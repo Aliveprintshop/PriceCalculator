@@ -333,7 +333,33 @@ def main():
         c = str(r.get("colour") or "").strip().upper()
         if c:
             hexes[c] = r.get("hex") or r.get("hex2") or ""
-    products_api = [p for p in paged("/catalog/products") if isinstance(p, dict)]
+    # The style list comes in pages of 250, and AS Colour's order can shift
+    # between page requests (a new style pushed the Carrie Tote 1001 off the
+    # list on 9 Dec 2026). Read it twice and keep every style seen once.
+    seen = {}
+    for _ in range(2):
+        for p in paged("/catalog/products"):
+            if isinstance(p, dict) and str(p.get("styleCode") or "").strip():
+                seen.setdefault(str(p.get("styleCode")).strip(), p)
+    # Any style we had last time but didn't see now is asked for by itself.
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            prev = json.load(f)
+        prev = prev.get("products", prev) if isinstance(prev, dict) else prev
+        for code in {str(x.get("style") or "") for x in prev if isinstance(x, dict)}:
+            base = code[:-len(SUFFIX)] if code.endswith(SUFFIX) else code
+            if base and base not in seen:
+                try:
+                    j = call(f"/catalog/products/{urllib.parse.quote(base)}")
+                    got = [j] if isinstance(j, dict) and j.get("styleCode") else [r for r in rows(j) if isinstance(r, dict)]
+                except Exception:
+                    got = []
+                if got:
+                    seen[base] = got[0]
+                    log(f"{base}: missing from the style list this time, read on its own")
+    except (OSError, ValueError):
+        pass
+    products_api = list(seen.values())
     live = [p for p in products_api if not p.get("discontinued")
             and str(p.get("productType") or "").strip().lower() not in SKIP_TYPES]
     log(f"AS Colour styles: {len(products_api)}; current apparel/hats/bags candidates: {len(live)}; "
