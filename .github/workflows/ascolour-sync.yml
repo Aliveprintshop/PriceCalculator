@@ -64,4 +64,4 @@ jobs:
       - name: Publish (run the catalog sync)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run sync.yml --ref main
+        run: for i in 1 2 3; do gh workflow run sync.yml --ref main && exit 0; echo "Dispatch failed, retrying ($i/3)"; sleep 20; done; exit 1
