@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:47:32Z",
+ "generated_at": "2026-12-15T11:41:03Z",
  "source": "OTTO CAP public catalog",
  "product_count": 6,
  "products": [
@@ -759,6 +759,23 @@
      }
     },
     {
+     "name": "Light Loden/Brown/Kelly/Natural",
+     "code": "18070531",
+     "hex": "#DFD2A8",
+     "otto_sku": "31-069-18070531-A",
+     "images": {
+      "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-F.medium.jpg",
+      "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-B.medium.jpg",
+      "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-F.medium.jpg",
+      "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-B.medium.jpg",
+      "side_model": null,
+      "gallery": [
+       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-FB.medium.jpg",
+       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-I.medium.jpg"
+      ]
+     }
+    },
+    {
      "name": "Khaki/Black",
      "code": "3203",
      "hex": "#B29A76",
@@ -996,7 +1013,7 @@
    "brand": "OTTO CAP",
    "category": "Caps",
    "subcategory": "Performance Caps",
-   "description": "The 113 six-panel performance cap is built to move, breathe, and keep up with long days in the heat. Made with lightweight GridTek™ fabric, it features a textured grid pattern that creates natural air channels for cooling, plus laser-cut perforations on the back for maximum airflow. Includes a premium TPU snapback and a GridTek™ sweatband with sweat control tech to help prevent discoloration. Key Product Features GridTek™ Fabric - Lightweight, enhanced stretch textured grid with cooling, UV Guard®, and moisture-wicking technology Textured Grid - Pattern that creates air channels for enhanced breathability and cooling Laser-Perforated Back - Water-drop perforations maximize ventilation, plus 1.25\" of non-perforated area for decoration TPU Snapback - Premium closure with softer, flexible design for all-day wear GridTek™ Sweatband - Enhanced stretch with cooling, UV Guard®, and moisture-wic",
+   "description": "The 113 six-panel performance cap is built to move, breathe, and keep up with long days in the heat. Made with lightweight GridTek® fabric, it features a textured grid pattern that creates natural air channels for cooling, plus laser-cut perforations on the back for maximum airflow. Includes a premium TPU snapback and a GridTek® sweatband with sweat control tech to help prevent discoloration. Key Product Features GridTek® Fabric - Lightweight, enhanced stretch textured grid with cooling, UV Guard®, and moisture-wicking technology Textured Grid - Pattern that creates air channels for enhanced breathability and cooling Laser-Perforated Back - Water-drop perforations maximize ventilation, plus 1.25\" of non-perforated area for decoration TPU Snapback - Premium closure with softer, flexible design for all-day wear GridTek® Sweatband - Enhanced stretch with cooling, UV Guard®, and moisture-wic",
    "case_price": 12.25,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -1607,23 +1624,6 @@
       "gallery": [
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/18-202/18-202-0203-FB.medium.jpg",
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/i/18-202/18-202-0203-I.medium.png"
-      ]
-     }
-    },
-    {
-     "name": "Black/Gray",
-     "code": "0314",
-     "hex": "#040203",
-     "otto_sku": "18-202-0314",
-     "images": {
-      "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/18-202/18-202-0314-F.medium.jpg",
-      "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/18-202/18-202-0314-B.medium.jpg",
-      "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/18-202/18-202-0314-F.medium.jpg",
-      "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/18-202/18-202-0314-B.medium.jpg",
-      "side_model": null,
-      "gallery": [
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/18-202/18-202-0314-FB.medium.jpg",
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/i/18-202/18-202-0314-I.medium.png"
       ]
      }
     },
@@ -2517,23 +2517,6 @@
       "gallery": [
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030389-FB.medium.jpg",
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030389-I.medium.jpg"
-      ]
-     }
-    },
-    {
-     "name": "Black/Gold/Black",
-     "code": "030603",
-     "hex": "#060709",
-     "otto_sku": "39-165-030603-A",
-     "images": {
-      "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030603-F.medium.jpg",
-      "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030603-B.medium.jpg",
-      "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030603-F.medium.jpg",
-      "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030603-B.medium.jpg",
-      "side_model": null,
-      "gallery": [
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/39-165/39-165-030603-FB.medium.jpg",
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/i/39-165/39-165-030603-A-I.medium.png"
       ]
      }
     },
