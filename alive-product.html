@@ -6815,7 +6815,7 @@ window.addEventListener('message', function(ev){
     else {
       out.ok = true; out.unit = pp; out.perSize = {};
       /* The parts, for the quote builder's price breakdown. */
-      try{ if(!S.p._drinkware){ out.blank = r2u(E.blankUnit(S.p, qty, 0)); out.deco = r2u(E.decoUnit(S.p, cfg, qty)); } }catch(e){}
+      try{ if(!S.p._drinkware){ out.blank = r2u(E.blankUnit(S.p, qty, 0)); try{ var bc = (S.p.case_sale_price!=null)?S.p.case_sale_price:S.p.case_price; if(bc!=null && !isNaN(bc) && Math.abs(out.blank - (+bc*1.5)) < 0.011) out.blank = r2u(+bc*1.5); }catch(e){} out.deco = r2u(E.decoUnit(S.p, cfg, qty)); } }catch(e){}
       out.locLabels = locs.map(function(k){ var l = E.locations(S.p, m).filter(function(x){ return x.key === k; })[0]; return l ? l.label : k; });
       out.inks = {front: cfg.frontColors, back: cfg.backColors};
       Object.keys(sizes).forEach(function(z){ var u = E.sizeUpchargePer(S.p, z, cfg); if(u > 0) out.perSize[z] = u; });
