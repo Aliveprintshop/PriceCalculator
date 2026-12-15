@@ -6790,6 +6790,8 @@ window.addEventListener('message', function(ev){
    builder can compare it with the last invoice (5 Dec 2026). The builder
    sends the method, the print spots (a few candidate keys each, first one
    this product offers wins), ink counts and the size breakdown. */
+/* Cents round half up, like Printavo (8.37 x 1.5 = 12.555 -> 12.56; toFixed gave 12.55). 15 Dec 2026. */
+function r2u(n){ return Math.round((+n + 1e-9) * 100) / 100; }
 window.addEventListener('message', function(ev){
   if(!QUOTE || !ev.data || ev.data.type !== 'alive-quote-price' || !quoteOk(ev.origin) || !S.p) return;
   var r = ev.data.req || {}, out = {type:'alive-quote-priced', id:r.id, style:S.p.style};
@@ -6813,7 +6815,7 @@ window.addEventListener('message', function(ev){
     else {
       out.ok = true; out.unit = pp; out.perSize = {};
       /* The parts, for the quote builder's price breakdown. */
-      try{ if(!S.p._drinkware){ out.blank = +E.blankUnit(S.p, qty, 0).toFixed(2); out.deco = +E.decoUnit(S.p, cfg, qty).toFixed(2); } }catch(e){}
+      try{ if(!S.p._drinkware){ out.blank = r2u(E.blankUnit(S.p, qty, 0)); out.deco = r2u(E.decoUnit(S.p, cfg, qty)); } }catch(e){}
       out.locLabels = locs.map(function(k){ var l = E.locations(S.p, m).filter(function(x){ return x.key === k; })[0]; return l ? l.label : k; });
       out.inks = {front: cfg.frontColors, back: cfg.backColors};
       Object.keys(sizes).forEach(function(z){ var u = E.sizeUpchargePer(S.p, z, cfg); if(u > 0) out.perSize[z] = u; });
