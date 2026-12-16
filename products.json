@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:23:25.731726+00:00",
+  "generated_at": "2026-12-16T07:29:27.855720+00:00",
   "source": "SanMar SFTP (ftp.sanmar.com) + custom-products.xlsx",
   "markup_percent": 50,
   "turnaround": {
@@ -760439,6 +760439,7 @@
             "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5258BK_B_FR.jpg",
             "gallery": [
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5258BK_D_FR.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5258BK_D_DEFAULT.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5258BK_A_FR.jpg"
             ]
           },
@@ -761083,6 +761084,7 @@
           "images": {
             "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/KK-640SBK_A__4045.jpg",
             "gallery": [
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/KK-640BK_D_DEFAULT.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/KK-640SBK_D_FR_4584.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/KK-640SBK_A_LS-1.jpg"
             ]
@@ -761177,9 +761179,9 @@
             "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36BK_B_FR.jpg",
             "gallery": [
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36BK_D_FR.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36BK_D_DEFAULT.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36_B_DETAIL.jpg",
-              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36BK_B_BACK.jpg",
-              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36BK_B_CLIP.jpg"
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/6003-36BK_B_BACK.jpg"
             ]
           },
           "imprintBox": [
@@ -761466,10 +761468,10 @@
             "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_FR.jpg",
             "back_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_BACK.jpg",
             "gallery": [
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_DEFAULT.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_LS.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_RS.jpg",
-              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_LS.jpg",
-              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_RS.jpg"
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_LS.jpg"
             ]
           },
           "imprintBox": [
@@ -761640,10 +761642,10 @@
             "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_FR.jpg",
             "back_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_BACK.jpg",
             "gallery": [
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_DEFAULT.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_LS.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_B_RS.jpg",
-              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_LS.jpg",
-              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_RS.jpg"
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/SM-5288BK_D_LS.jpg"
             ]
           },
           "imprintBox": [
