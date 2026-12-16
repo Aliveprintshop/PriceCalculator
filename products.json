@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:58:37.137430+00:00",
+  "generated_at": "2026-12-16T07:23:25.731726+00:00",
   "source": "SanMar SFTP (ftp.sanmar.com) + custom-products.xlsx",
   "markup_percent": 50,
   "turnaround": {
@@ -211,7 +211,7 @@
       "_notes": "Per location. No color surcharge."
     }
   },
-  "product_count": 3792,
+  "product_count": 3795,
   "products": [
     {
       "style": "108084",
@@ -833491,13 +833491,13 @@
           "hex": "#4E4A36",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/22506/1103_FINN_FIVE_PANEL_CAP_ARMY__58822.1761001973.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/22505/1103_FINN_FIVE_PANEL_CAP_ARMY_BACK__41353.1761001973.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/22506/1103_FINN_FIVE_PANEL_CAP_ARMY__58822.1797299066.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/22505/1103_FINN_FIVE_PANEL_CAP_ARMY_BACK__41353.1797299066.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/22504/1103_FINN_FIVE_PANEL_CAP_ARMY_SIDE__58838.1761001973.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/22504/1103_FINN_FIVE_PANEL_CAP_ARMY_SIDE__58838.1797299066.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
@@ -833526,13 +833526,13 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15986/1103_FINN_FIVE_PANEL_CAP_BLACK__25992.1761001973.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15989/1103_FINN_FIVE_PANEL_CAP_BLACK_BACK__46302.1761001973.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15986/1103_FINN_FIVE_PANEL_CAP_BLACK__25992.1797299066.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15989/1103_FINN_FIVE_PANEL_CAP_BLACK_BACK__46302.1797299066.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15987/1103_FINN_FIVE_PANEL_CAP_BLACK_SIDE__23533.1761001973.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15987/1103_FINN_FIVE_PANEL_CAP_BLACK_SIDE__23533.1797299066.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
@@ -833556,18 +833556,53 @@
           }
         },
         {
+          "name": "Espresso",
+          "code": "ESPRESSO",
+          "hex": "#4C4B48",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26369/1103_FINN_FIVE_PANEL_CAP_ESPRESSO__39043.1797291577.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26370/1103_FINN_FIVE_PANEL_CAP_ESPRESSO_BACK__34926.1797299066.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26371/1103_FINN_FIVE_PANEL_CAP_ESPRESSO_SIDE__84900.1797299066.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              206,
+              269,
+              777,
+              772,
+              1000
+            ],
+            "b": [
+              189,
+              284,
+              803,
+              781,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Mineral",
           "code": "MINERAL",
           "hex": "#7E958D",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15983/1103_FINN_FIVE_PANEL_CAP_MINERAL__65057.1761001973.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15985/1103_FINN_FIVE_PANEL_CAP_MINERAL_BACK__49023.1761001973.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15983/1103_FINN_FIVE_PANEL_CAP_MINERAL__65057.1797299066.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15985/1103_FINN_FIVE_PANEL_CAP_MINERAL_BACK__49023.1797299066.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15988/1103_FINN_FIVE_PANEL_CAP_MINERAL_SIDE__59108.1761001973.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15988/1103_FINN_FIVE_PANEL_CAP_MINERAL_SIDE__59108.1797299066.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
@@ -833596,13 +833631,13 @@
           "hex": "#1E202C",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15995/1103_FINN_FIVE_PANEL_CAP_NAVY__13060.1761001973.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15994/1103_FINN_FIVE_PANEL_CAP_NAVY_BACK__65630.1761001973.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15995/1103_FINN_FIVE_PANEL_CAP_NAVY__13060.1797299066.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15994/1103_FINN_FIVE_PANEL_CAP_NAVY_BACK__65630.1797299066.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/16000/1103_FINN_FIVE_PANEL_CAP_NAVY_SIDE__51655.1761001973.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/16000/1103_FINN_FIVE_PANEL_CAP_NAVY_SIDE__51655.1797299066.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
@@ -833621,6 +833656,75 @@
               282,
               795,
               793,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pigeon Blue",
+          "code": "PIGEON BLUE",
+          "hex": "#73859B",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26372/1103_FINN_FIVE_PANEL_CAP_PIGEON_BLUE__56301.1797299066.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26373/1103_FINN_FIVE_PANEL_CAP_PIGEON_BLUE_BACK__40416.1797299066.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              209,
+              268,
+              780,
+              799,
+              1000
+            ],
+            "b": [
+              187,
+              285,
+              795,
+              773,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Shadow",
+          "code": "SHADOW",
+          "hex": "#626367",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26375/1103_FINN_FIVE_PANEL_CAP_SHADOW__32169.1797299066.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26376/1103_FINN_FIVE_PANEL_CAP_SHADOW_BACK__75406.1797299066.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/26377/1103_FINN_FIVE_PANEL_CAP_SHADOW_SIDE__36855.1797299066.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15684/1103_FINN_FIVE_PANEL_CAP_MAIN__40253.1715819924.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15685/1103_FINN_FIVE_PANEL_CAP_FRONT__80219.1715819924.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/130/images/15686/1103_FINN_FIVE_PANEL_CAP_TURN__53520.1715819925.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              212,
+              270,
+              779,
+              761,
+              1000
+            ],
+            "b": [
+              192,
+              286,
+              797,
+              739,
               1000
             ]
           }
@@ -833858,13 +833962,13 @@
           "hex": "#323031",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23688/1105_FINN_2_TONE_NYLON_CAP_COAL_BLACK__03439.1755827958.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23051/1105_FINN_2-TONE_NYLON_CAP_COAL_BLACK_BACK__94203.1755827956.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23688/1105_FINN_2_TONE_NYLON_CAP_COAL_BLACK__03439.1797300207.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23051/1105_FINN_2-TONE_NYLON_CAP_COAL_BLACK_BACK__94203.1797300207.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23048/1105_FINN_2-TONE_NYLON_CAP_COAL_BLACK_SIDE__04501.1755827956.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23048/1105_FINN_2-TONE_NYLON_CAP_COAL_BLACK_SIDE__04501.1797300207.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15692/1105_FINN_2_TONE_NYLON_CAP_MAIN__49322.1715819987.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15690/1105_FINN_2_TONE_NYLON_CAP_FRONT__78809.1715819987.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15691/1105_FINN_2_TONE_NYLON_CAP_TURN__58789.1715819987.1280.1280.jpg?c=1"
@@ -833893,13 +833997,13 @@
           "hex": "#E4E0D4",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23047/1105_FINN_2_TONE_NYLON_CAP_ECRU_COAL__43067.1751584834.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23050/1105_FINN_2-TONE_NYLON_CAP_ECRU_COAL_BACK__62238.1751584834.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23047/1105_FINN_2_TONE_NYLON_CAP_ECRU_COAL__43067.1797300207.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23050/1105_FINN_2-TONE_NYLON_CAP_ECRU_COAL_BACK__62238.1797300207.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23049/1105_FINN_2_TONE_NYLON_CAP_ECRU_COAL_SIDE__05132.1751584834.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/23049/1105_FINN_2_TONE_NYLON_CAP_ECRU_COAL_SIDE__05132.1797300207.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15692/1105_FINN_2_TONE_NYLON_CAP_MAIN__49322.1715819987.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15690/1105_FINN_2_TONE_NYLON_CAP_FRONT__78809.1715819987.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15691/1105_FINN_2_TONE_NYLON_CAP_TURN__58789.1715819987.1280.1280.jpg?c=1"
@@ -833918,6 +834022,74 @@
               294,
               771,
               730,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Sunset/fire",
+          "code": "SUNSET/FIRE",
+          "hex": "#F7C46C",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/26378/1105_FINN_2-TONE_NYLON_CAP_SUNSET_FIRE__88141.1797296269.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/26379/1105_FINN_2-TONE_NYLON_CAP_SUNSET_FIRE_BACK__95203.1797300207.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15692/1105_FINN_2_TONE_NYLON_CAP_MAIN__49322.1715819987.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15690/1105_FINN_2_TONE_NYLON_CAP_FRONT__78809.1715819987.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15691/1105_FINN_2_TONE_NYLON_CAP_TURN__58789.1715819987.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              230,
+              271,
+              780,
+              735,
+              1000
+            ],
+            "b": [
+              238,
+              295,
+              770,
+              709,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Walnut/ecru",
+          "code": "WALNUT/ECRU",
+          "hex": "#6B5A4A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/26381/1105_FINN_2-TONE_NYLON_CAP_WALNUT_ECRU__31833.1797300207.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/26382/1105_FINN_2-TONE_NYLON_CAP_WALNUT_ECRU_BACK__80374.1797300207.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15692/1105_FINN_2_TONE_NYLON_CAP_MAIN__49322.1715819987.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15690/1105_FINN_2_TONE_NYLON_CAP_FRONT__78809.1715819987.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/900/images/15691/1105_FINN_2_TONE_NYLON_CAP_TURN__58789.1715819987.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              228,
+              275,
+              776,
+              706,
+              1000
+            ],
+            "b": [
+              235,
+              290,
+              773,
+              686,
               1000
             ]
           }
@@ -839948,18 +840120,18 @@
             ]
           },
           "crop": {
-            "b": [
-              238,
-              260,
-              770,
-              730,
-              1000
-            ],
             "f": [
               240,
               266,
               766,
               778,
+              1000
+            ],
+            "b": [
+              238,
+              260,
+              770,
+              730,
               1000
             ]
           }
@@ -841888,13 +842060,13 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/14533/1151_CLASS_WOOL_CAP_BLACK_FRONT__48143.1793570345.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/14530/1151_CLASS_WOOL_CAP_BLACK_BACK__38878.1793570346.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/14533/1151_CLASS_WOOL_CAP_BLACK_FRONT__48143.1797301062.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/14530/1151_CLASS_WOOL_CAP_BLACK_BACK__38878.1797301062.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/7867/1151_CLASS_WOOL_CAP_BLACK__14568.1793570345.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/7867/1151_CLASS_WOOL_CAP_BLACK__14568.1797301062.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24618/1151_CLASS_WOOL_CAP_MAIN__66681.1768873207.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24619/1151_CLASS_WOOL_CAP_FRONT__44247.1768873208.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24617/1151_CLASS_WOOL_CAP_TURN__19393.1768873207.1280.1280.jpg?c=1"
@@ -841923,13 +842095,13 @@
           "hex": "#4C4B48",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26049/1151_CLASS_WOOL_CAP_ESPRESSO__62000.1793569318.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26050/1151_CLASS_WOOL_CAP_ESPRESSO_BACK__78897.1793570345.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26049/1151_CLASS_WOOL_CAP_ESPRESSO__62000.1797301062.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26050/1151_CLASS_WOOL_CAP_ESPRESSO_BACK__78897.1797301062.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26051/1151_CLASS_WOOL_CAP_ESPRESSO_SIDE__27874.1793570345.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26051/1151_CLASS_WOOL_CAP_ESPRESSO_SIDE__27874.1797301062.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24618/1151_CLASS_WOOL_CAP_MAIN__66681.1768873207.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24619/1151_CLASS_WOOL_CAP_FRONT__44247.1768873208.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24617/1151_CLASS_WOOL_CAP_TURN__19393.1768873207.1280.1280.jpg?c=1"
@@ -841958,8 +842130,8 @@
           "hex": "#355138",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26052/1151_CLASS_WOOL_CAP_FOREST_GREEN__37967.1793570345.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26053/1151_CLASS_WOOL_CAP_FOREST_GREEN_BACK__74808.1793570345.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26052/1151_CLASS_WOOL_CAP_FOREST_GREEN__37967.1797301062.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26053/1151_CLASS_WOOL_CAP_FOREST_GREEN_BACK__74808.1797301062.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -841982,6 +842154,40 @@
               268,
               841,
               778,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26384/1151_CLASS_WOOL_CAP_INK_BLUE__14409.1797296427.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/26385/1151_CLASS_WOOL_CAP_INK_BLUE_BACK__62865.1797301062.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24618/1151_CLASS_WOOL_CAP_MAIN__66681.1768873207.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24619/1151_CLASS_WOOL_CAP_FRONT__44247.1768873208.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/652/images/24617/1151_CLASS_WOOL_CAP_TURN__19393.1768873207.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              221,
+              277,
+              807,
+              806,
+              1000
+            ],
+            "b": [
+              183,
+              267,
+              832,
+              825,
               1000
             ]
           }
@@ -842358,13 +842564,13 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14524/1153_CLASS_FIVE_PANEL_CAP_BLACK_FRONT__08854.1721094821.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14529/1153_CLASS_FIVE_PANEL_CAP_BLACK_BACK__94393.1721094821.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14524/1153_CLASS_FIVE_PANEL_CAP_BLACK_FRONT__08854.1797300655.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14529/1153_CLASS_FIVE_PANEL_CAP_BLACK_BACK__94393.1797300655.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/7908/1153_CLASS_FIVE_PANEL_CAP_BLACK__46439.1721094821.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/7908/1153_CLASS_FIVE_PANEL_CAP_BLACK__46439.1797300655.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8821/1153_CLASS_FIVE_PANEL_CAP_MAIN__84009.1670271724.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8820/1153_CLASS_FIVE_PANEL_CAP_FRONT__14301.1670271725.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8819/1153_CLASS_FIVE_PANEL_CAP_TURN__81102.1670271739.1280.1280.jpg?c=1"
@@ -842393,13 +842599,13 @@
           "hex": "#D1CDCA",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/16797/1153_CLASS_FIVE_PANEL_CAP_BONE__13191.1751500869.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/23724/1153_CLASS_FIVE_PANEL_CAP_BONE_BACK__57922.1756687906.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/16797/1153_CLASS_FIVE_PANEL_CAP_BONE__13191.1797300655.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/23724/1153_CLASS_FIVE_PANEL_CAP_BONE_BACK__57922.1797300655.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/16796/1153_CLASS_FIVE_PANEL_CAP_BONE_SIDE__07693.1751500869.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/16796/1153_CLASS_FIVE_PANEL_CAP_BONE_SIDE__07693.1797300655.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8821/1153_CLASS_FIVE_PANEL_CAP_MAIN__84009.1670271724.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8820/1153_CLASS_FIVE_PANEL_CAP_FRONT__14301.1670271725.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8819/1153_CLASS_FIVE_PANEL_CAP_TURN__81102.1670271739.1280.1280.jpg?c=1"
@@ -842428,13 +842634,13 @@
           "hex": "#35374C",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14528/1153_CLASS_FIVE_PANEL_CAP_MIDNIGHT_BLUE_FRONT__82368.1721094821.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14522/1153_CLASS_FIVE_PANEL_CAP_MIDNIGHT_BLUE_BACK__99310.1721094821.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14528/1153_CLASS_FIVE_PANEL_CAP_MIDNIGHT_BLUE_FRONT__82368.1797300655.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/14522/1153_CLASS_FIVE_PANEL_CAP_MIDNIGHT_BLUE_BACK__99310.1797300655.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/7913/1153_CLASS_FIVE_PANEL_CAP_MIDNIGHT_BLUE__30057.1721094821.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/7913/1153_CLASS_FIVE_PANEL_CAP_MIDNIGHT_BLUE__30057.1797300655.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8821/1153_CLASS_FIVE_PANEL_CAP_MAIN__84009.1670271724.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8820/1153_CLASS_FIVE_PANEL_CAP_FRONT__14301.1670271725.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8819/1153_CLASS_FIVE_PANEL_CAP_TURN__81102.1670271739.1280.1280.jpg?c=1"
@@ -842458,18 +842664,53 @@
           }
         },
         {
+          "name": "Shadow",
+          "code": "SHADOW",
+          "hex": "#626367",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/26387/1153_CLASS_FIVE_PANEL_CAP_SHADOW__36039.1797296533.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/26388/1153_CLASS_FIVE_PANEL_CAP_SHADOW_BACK__24977.1797300655.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/26389/1153_CLASS_FIVE_PANEL_CAP_SHADOW_SIDE__65528.1797300655.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8821/1153_CLASS_FIVE_PANEL_CAP_MAIN__84009.1670271724.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8820/1153_CLASS_FIVE_PANEL_CAP_FRONT__14301.1670271725.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8819/1153_CLASS_FIVE_PANEL_CAP_TURN__81102.1670271739.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              243,
+              241,
+              779,
+              710,
+              1000
+            ],
+            "b": [
+              243,
+              239,
+              776,
+              684,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Walnut",
           "code": "WALNUT",
           "hex": "#6B5A4A",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/22927/1153_CLASS_FIVE_PANEL_CAP_WALNUT__31409.1756687904.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/22926/1153_CLASS_FIVE_PANEL_CAP_WALNUT_BACK__11801.1756687904.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/22927/1153_CLASS_FIVE_PANEL_CAP_WALNUT__31409.1797300655.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/22926/1153_CLASS_FIVE_PANEL_CAP_WALNUT_BACK__11801.1797300655.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
             "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/22928/1153_CLASS_FIVE_PANEL_CAP_WALNUT_SIDE__45795.1756687904.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/22928/1153_CLASS_FIVE_PANEL_CAP_WALNUT_SIDE__45795.1797300655.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8821/1153_CLASS_FIVE_PANEL_CAP_MAIN__84009.1670271724.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8820/1153_CLASS_FIVE_PANEL_CAP_FRONT__14301.1670271725.1280.1280.jpg?c=1",
               "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/654/images/8819/1153_CLASS_FIVE_PANEL_CAP_TURN__81102.1670271739.1280.1280.jpg?c=1"
@@ -844245,6 +844486,41 @@
               242,
               745,
               702,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Shadow",
+          "code": "SHADOW",
+          "hex": "#626367",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/655/images/26390/1160_FRAME_CAP_SHADOW__31039.1797296625.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/655/images/26391/1160_FRAME_CAP_SHADOW_BACK__16960.1797300898.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/655/images/26392/1160_FRAME_CAP_SHADOW_SIDE__69848.1797300898.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/655/images/8822/1160_FRAME_CAP_MAIN__25503.1670271896.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/655/images/8824/1160_FRAME_CAP_FRONT__32319.1670271897.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/655/images/8823/1160_FRAME_CAP_TURN__02527.1670271907.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              258,
+              214,
+              739,
+              724,
+              1000
+            ],
+            "b": [
+              253,
+              241,
+              750,
+              733,
               1000
             ]
           }
@@ -848060,6 +848336,41 @@
           }
         },
         {
+          "name": "Cypress",
+          "code": "CYPRESS",
+          "hex": "#51594A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/662/images/26393/1180_ACTIVE_CAP_CYPRESS__61648.1797296717.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/662/images/26394/1180_ACTIVE_CAP_CYPRESS_BACK__33361.1797296718.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/662/images/26395/1180_ACTIVE_CAP_CYPRESS_SIDE__66871.1797296719.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/662/images/15216/1180_ACTIVE_CAP_MAIN__39213.1713412267.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/662/images/15215/1180_ACTIVE_CAP_FRONT__20954.1713412266.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/662/images/15217/1180_ACTIVE_CAP_TURN__82539.1713412267.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              212,
+              275,
+              793,
+              717,
+              1000
+            ],
+            "b": [
+              241,
+              300,
+              766,
+              689,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Ecru",
           "code": "ECRU",
           "hex": "#E4E0D4",
@@ -851083,8 +851394,8 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/10180/3034_KIDS_RELAX_CREW_BLACK__22423.1715550428.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/10183/3034_KIDS_RELAX_CREW_BLACK_BACK__31915.1715550428.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/10180/3034_KIDS_RELAX_CREW_BLACK__22423.1797302913.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/10183/3034_KIDS_RELAX_CREW_BLACK_BACK__31915.1797302913.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851113,13 +851424,48 @@
           }
         },
         {
+          "name": "Ecru",
+          "code": "ECRU",
+          "hex": "#E4E0D4",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/26410/3034_KIDS_RELAX_CREW_ECRU__45877.1797302913.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/26411/3034_KIDS_RELAX_CREW_ECRU_BACK__46733.1797302913.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21418/3034_KIDS_RELAX_CREW_GREY_MAIN__21962.1743976548.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21417/3034_KIDS_RELAX_CREW_FRONT__76748.1743976547.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21416/3034_KIDS_RELAX_CREW_LOOSE__46766.1743976547.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21420/3034_KIDS_RELAX_CREW_GREY_SIDE__27103.1743976548.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              30,
+              172,
+              972,
+              833,
+              1000
+            ],
+            "b": [
+              30,
+              172,
+              972,
+              831,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Athletic Heather",
           "code": "ATHLETIC HEATHER",
           "hex": "#A4A4A2",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/24475/3034_KIDS_RELAX_CREW_GREY_MARLE__28382.1763695363.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/24474/3034_KIDS_RELAX_CREW_GREY_MARLE_BACK__93499.1763695362.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/24475/3034_KIDS_RELAX_CREW_GREY_MARLE__28382.1797302913.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/24474/3034_KIDS_RELAX_CREW_GREY_MARLE_BACK__93499.1797302913.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851143,6 +851489,76 @@
               172,
               972,
               834,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/26396/3034_KIDS_RELAX_CREW_INK_BLUE__13607.1797302913.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/26397/3034_KIDS_RELAX_CREW_INK_BLUE_BACK__87160.1797302913.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21418/3034_KIDS_RELAX_CREW_GREY_MAIN__21962.1743976548.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21417/3034_KIDS_RELAX_CREW_FRONT__76748.1743976547.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21416/3034_KIDS_RELAX_CREW_LOOSE__46766.1743976547.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21420/3034_KIDS_RELAX_CREW_GREY_SIDE__27103.1743976548.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              30,
+              172,
+              972,
+              834,
+              1000
+            ],
+            "b": [
+              30,
+              172,
+              972,
+              834,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pine Green",
+          "code": "PINE GREEN",
+          "hex": "#1D342A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/26412/3034_KIDS_RELAX_CREW_PINE_GREEN__19502.1797302913.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/26413/3034_KIDS_RELAX_CREW_PINE_GREEN_BACK__84551.1797302913.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21418/3034_KIDS_RELAX_CREW_GREY_MAIN__21962.1743976548.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21417/3034_KIDS_RELAX_CREW_FRONT__76748.1743976547.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21416/3034_KIDS_RELAX_CREW_LOOSE__46766.1743976547.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/771/images/21420/3034_KIDS_RELAX_CREW_GREY_SIDE__27103.1743976548.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              30,
+              172,
+              972,
+              834,
+              1000
+            ],
+            "b": [
+              30,
+              172,
+              972,
+              833,
               1000
             ]
           }
@@ -851171,7 +851587,9 @@
       "available_sizes": [
         "8",
         "10",
-        "12"
+        "12",
+        "14",
+        "16"
       ],
       "size_upcharges": {},
       "colors": [
@@ -851181,8 +851599,8 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/10188/3035_YOUTH_RELAX_CREW_BLACK__33850.1715550015.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/10191/3035_YOUTH_RELAX_CREW_BLACK_BACK__81704.1715550015.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/10188/3035_YOUTH_RELAX_CREW_BLACK__33850.1797303084.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/10191/3035_YOUTH_RELAX_CREW_BLACK_BACK__81704.1797303084.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851211,13 +851629,48 @@
           }
         },
         {
+          "name": "Ecru",
+          "code": "ECRU",
+          "hex": "#E4E0D4",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/26414/3035_YOUTH_RELAX_CREW_ECRU__19579.1797303084.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/26415/3035_YOUTH_RELAX_CREW_ECRU_BACK__69968.1797303084.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21431/18_07_24_KIDS_REMY_RELAX_CREW_30_MAIN__13144.1743976908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21432/3035_YOUTH_RELAX_CREW_FRONT__70710.1743976907.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21433/3035_YOUTH_RELAX_CREW_LOOSE__41621.1743976907.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21434/3035_YOUTH_RELAX_CREW_SIDE__32494.1743976908.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              11,
+              124,
+              990,
+              876,
+              1000
+            ],
+            "b": [
+              10,
+              124,
+              989,
+              874,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Athletic Heather",
           "code": "ATHLETIC HEATHER",
           "hex": "#A4A4A2",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/24477/3035_YOUTH_RELAX_CREW_GREY_MARLE__92960.1763933077.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/24479/3035_YOUTH_RELAX_CREW_GREY_MARLE_BACK__55964.1763933078.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/24477/3035_YOUTH_RELAX_CREW_GREY_MARLE__92960.1797303084.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/24479/3035_YOUTH_RELAX_CREW_GREY_MARLE_BACK__55964.1797303084.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851241,6 +851694,76 @@
               122,
               989,
               876,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/26398/3035_YOUTH_RELAX_CREW_INK_BLUE__53879.1797303084.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/26399/3035_YOUTH_RELAX_CREW_INK_BLUE_BACK__02105.1797303084.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21431/18_07_24_KIDS_REMY_RELAX_CREW_30_MAIN__13144.1743976908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21432/3035_YOUTH_RELAX_CREW_FRONT__70710.1743976907.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21433/3035_YOUTH_RELAX_CREW_LOOSE__41621.1743976907.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21434/3035_YOUTH_RELAX_CREW_SIDE__32494.1743976908.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              10,
+              122,
+              989,
+              874,
+              1000
+            ],
+            "b": [
+              10,
+              122,
+              989,
+              874,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pine Green",
+          "code": "PINE GREEN",
+          "hex": "#1D342A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/26416/3035_YOUTH_RELAX_CREW_PINE_GREEN__18147.1797303084.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/26417/3035_YOUTH_RELAX_CREW_PINE_GREEN_BACK__71788.1797303084.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21431/18_07_24_KIDS_REMY_RELAX_CREW_30_MAIN__13144.1743976908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21432/3035_YOUTH_RELAX_CREW_FRONT__70710.1743976907.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21433/3035_YOUTH_RELAX_CREW_LOOSE__41621.1743976907.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/772/images/21434/3035_YOUTH_RELAX_CREW_SIDE__32494.1743976908.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              10,
+              122,
+              989,
+              874,
+              1000
+            ],
+            "b": [
+              10,
+              122,
+              989,
+              874,
               1000
             ]
           }
@@ -851309,6 +851832,76 @@
           }
         },
         {
+          "name": "Charity Pink",
+          "code": "CHARITY PINK",
+          "hex": "#D56793",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26418/3036_KIDS_RELAX_HOOD_CHARITY_PINK__56184.1797301699.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26419/3036_KIDS_RELAX_HOOD_CHARITY_PINK_BACK__28467.1797301700.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21411/3036_KIDS_RELAX_HOOD_MAIN__05672.1743976353.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21408/3036_KIDS_RELAX_HOOD_FRONT__40235.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21409/3036_KIDS_RELAX_HOOD_BACK__37256.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21410/3036_KIDS_RELAX_HOOD_SIDE__25266.1743976352.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              74,
+              52,
+              929,
+              962,
+              1001
+            ]
+          }
+        },
+        {
+          "name": "Ecru",
+          "code": "ECRU",
+          "hex": "#E4E0D4",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26420/3036_KIDS_RELAX_HOOD_ECRU__62294.1797301701.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26421/3036_KIDS_RELAX_HOOD_ECRU_BACK__10915.1797301716.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21411/3036_KIDS_RELAX_HOOD_MAIN__05672.1743976353.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21408/3036_KIDS_RELAX_HOOD_FRONT__40235.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21409/3036_KIDS_RELAX_HOOD_BACK__37256.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21410/3036_KIDS_RELAX_HOOD_SIDE__25266.1743976352.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              74,
+              52,
+              927,
+              960,
+              1000
+            ],
+            "b": [
+              74,
+              54,
+              927,
+              962,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Athletic Heather",
           "code": "ATHLETIC HEATHER",
           "hex": "#A4A4A2",
@@ -851342,6 +851935,111 @@
               1000
             ]
           }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26400/3036_KIDS_RELAX_HOOD_INK_BLUE__35476.1797297051.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26401/3036_KIDS_RELAX_HOOD_INK_BLUE_BACK__07025.1797297052.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21411/3036_KIDS_RELAX_HOOD_MAIN__05672.1743976353.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21408/3036_KIDS_RELAX_HOOD_FRONT__40235.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21409/3036_KIDS_RELAX_HOOD_BACK__37256.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21410/3036_KIDS_RELAX_HOOD_SIDE__25266.1743976352.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Liberty",
+          "code": "LIBERTY",
+          "hex": "#253668",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26422/3036_KIDS_RELAX_HOOD_LIBERTY__58494.1797301733.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26423/3036_KIDS_RELAX_HOOD_LIBERTY_BACK__75360.1797301748.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21411/3036_KIDS_RELAX_HOOD_MAIN__05672.1743976353.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21408/3036_KIDS_RELAX_HOOD_FRONT__40235.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21409/3036_KIDS_RELAX_HOOD_BACK__37256.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21410/3036_KIDS_RELAX_HOOD_SIDE__25266.1743976352.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              74,
+              51,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pine Green",
+          "code": "PINE GREEN",
+          "hex": "#1D342A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26424/3036_KIDS_RELAX_HOOD_PINE_GREEN__96945.1797301780.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/26425/3036_KIDS_RELAX_HOOD_PINE_GREEN_BACK__52760.1797301795.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21411/3036_KIDS_RELAX_HOOD_MAIN__05672.1743976353.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21408/3036_KIDS_RELAX_HOOD_FRONT__40235.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21409/3036_KIDS_RELAX_HOOD_BACK__37256.1743976352.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/773/images/21410/3036_KIDS_RELAX_HOOD_SIDE__25266.1743976352.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ]
+          }
         }
       ],
       "source": "ascolour",
@@ -851367,7 +852065,9 @@
       "available_sizes": [
         "8",
         "10",
-        "12"
+        "12",
+        "14",
+        "16"
       ],
       "size_upcharges": {},
       "colors": [
@@ -851377,8 +852077,8 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10204/3037_YOUTH_RELAX_HOOD_BLACK__73430.1715550812.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10207/3037_YOUTH_RELAX_HOOD_BLACK_BACK__03057.1715550812.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10204/3037_YOUTH_RELAX_HOOD_BLACK__73430.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10207/3037_YOUTH_RELAX_HOOD_BLACK_BACK__03057.1797303376.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851408,13 +852108,85 @@
           }
         },
         {
+          "name": "Charity Pink",
+          "code": "CHARITY PINK",
+          "hex": "#D56793",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26426/3037_YOUTH_RELAX_HOOD_CHARITY_PINK__12042.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26427/3037_YOUTH_RELAX_HOOD_CHARITY_PINK_BACK__11015.1797303376.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15591/3037_YOUTH_RELAX_HOOD_MAIN__59483.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15589/3037_YOUTH_RELAX_HOOD_FRONT__61589.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15588/3037_YOUTH_RELAX_HOOD_BACK__05165.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15590/3037_YOUTH_RELAX_HOOD_SIDE__41246.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15587/3037_YOUTH_RELAX_HOOD_TURN__58491.1715550812.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              74,
+              52,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              74,
+              52,
+              929,
+              962,
+              1001
+            ]
+          }
+        },
+        {
+          "name": "Ecru",
+          "code": "ECRU",
+          "hex": "#E4E0D4",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26428/3037_YOUTH_RELAX_HOOD_ECRU__23410.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26429/3037_YOUTH_RELAX_HOOD_ECRU_BACK__84679.1797303376.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15591/3037_YOUTH_RELAX_HOOD_MAIN__59483.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15589/3037_YOUTH_RELAX_HOOD_FRONT__61589.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15588/3037_YOUTH_RELAX_HOOD_BACK__05165.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15590/3037_YOUTH_RELAX_HOOD_SIDE__41246.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15587/3037_YOUTH_RELAX_HOOD_TURN__58491.1715550812.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              74,
+              52,
+              927,
+              960,
+              1000
+            ],
+            "b": [
+              74,
+              54,
+              927,
+              962,
+              1000
+            ]
+          }
+        },
+        {
           "name": "Athletic Heather",
           "code": "ATHLETIC HEATHER",
           "hex": "#A4A4A2",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10205/3037_YOUTH_RELAX_HOOD_GREY_MARLE__27691.1715550812.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10206/3037_YOUTH_RELAX_HOOD_GREY_MARLE_BACK__16481.1715550812.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10205/3037_YOUTH_RELAX_HOOD_GREY_MARLE__27691.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/10206/3037_YOUTH_RELAX_HOOD_GREY_MARLE_BACK__16481.1797303376.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851439,6 +852211,114 @@
               47,
               932,
               965,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26402/3037_YOUTH_RELAX_HOOD_INK_BLUE__13312.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26403/3037_YOUTH_RELAX_HOOD_INK_BLUE_BACK__94341.1797303376.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15591/3037_YOUTH_RELAX_HOOD_MAIN__59483.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15589/3037_YOUTH_RELAX_HOOD_FRONT__61589.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15588/3037_YOUTH_RELAX_HOOD_BACK__05165.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15590/3037_YOUTH_RELAX_HOOD_SIDE__41246.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15587/3037_YOUTH_RELAX_HOOD_TURN__58491.1715550812.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Liberty",
+          "code": "LIBERTY",
+          "hex": "#253668",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26430/3037_YOUTH_RELAX_HOOD_LIBERTY__61596.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26431/3037_YOUTH_RELAX_HOOD_LIBERTY_BACK__26744.1797303376.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15591/3037_YOUTH_RELAX_HOOD_MAIN__59483.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15589/3037_YOUTH_RELAX_HOOD_FRONT__61589.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15588/3037_YOUTH_RELAX_HOOD_BACK__05165.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15590/3037_YOUTH_RELAX_HOOD_SIDE__41246.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15587/3037_YOUTH_RELAX_HOOD_TURN__58491.1715550812.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              74,
+              51,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pine Green",
+          "code": "PINE GREEN",
+          "hex": "#1D342A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26432/3037_YOUTH_RELAX_HOOD_PINE_GREEN__99166.1797303376.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/26433/3037_YOUTH_RELAX_HOOD_PINE_GREEN_BACK__00846.1797303376.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15591/3037_YOUTH_RELAX_HOOD_MAIN__59483.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15589/3037_YOUTH_RELAX_HOOD_FRONT__61589.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15588/3037_YOUTH_RELAX_HOOD_BACK__05165.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15590/3037_YOUTH_RELAX_HOOD_SIDE__41246.1715550812.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/774/images/15587/3037_YOUTH_RELAX_HOOD_TURN__58491.1715550812.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              73,
+              52,
+              929,
+              963,
+              1000
+            ],
+            "b": [
+              73,
+              52,
+              929,
+              963,
               1000
             ]
           }
@@ -851603,8 +852483,8 @@
           "hex": "#000000",
           "pms": null,
           "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15325/3040_KIDS_RELAX_TRACK_PANTS_BLACK__54630.1714961964.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15327/3040_KIDS_RELAX_TRACK_PANTS_BLACK_BACK__09467.1714961964.1280.1280.jpg?c=1",
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15325/3040_KIDS_RELAX_TRACK_PANTS_BLACK__54630.1797303465.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15327/3040_KIDS_RELAX_TRACK_PANTS_BLACK_BACK__09467.1797303465.1280.1280.jpg?c=1",
             "front_model": null,
             "back_model": null,
             "side_model": null,
@@ -851628,6 +852508,111 @@
               122,
               756,
               902,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Athletic Heather",
+          "code": "ATHLETIC HEATHER",
+          "hex": "#A4A4A2",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/26434/3040_KIDS_RELAX_TRACK_PANTS_GREY_MARLE__52814.1797303465.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/26435/3040_KIDS_RELAX_TRACK_PANTS_GREY_MARLE_BACK__93656.1797303465.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15484/3040_KIDS_RELAX_TRACK_PANTS_MAIN__97279.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15480/3040_KIDS_RELAX_TRACK_PANTS_FRONT__39128.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15481/3040_KIDS_RELAX_TRACK_PANTS_LOOSE__86803.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15482/3040_KIDS_RELAX_TRACK_PANTS_SIDE__63540.1714961964.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              256,
+              122,
+              755,
+              902,
+              1000
+            ],
+            "b": [
+              256,
+              122,
+              755,
+              902,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/26404/3040_KIDS_RELAX_TRACK_PANTS_INK_BLUE__28462.1797303465.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/26405/3040_KIDS_RELAX_TRACK_PANTS_INK_BLUE_BACK__78408.1797303465.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15484/3040_KIDS_RELAX_TRACK_PANTS_MAIN__97279.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15480/3040_KIDS_RELAX_TRACK_PANTS_FRONT__39128.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15481/3040_KIDS_RELAX_TRACK_PANTS_LOOSE__86803.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15482/3040_KIDS_RELAX_TRACK_PANTS_SIDE__63540.1714961964.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              256,
+              123,
+              755,
+              902,
+              1000
+            ],
+            "b": [
+              256,
+              120,
+              755,
+              902,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pine Green",
+          "code": "PINE GREEN",
+          "hex": "#1D342A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/26436/3040_KIDS_RELAX_TRACK_PANTS_PINE_GREEN__17626.1797303465.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/26437/3040_KIDS_RELAX_TRACK_PANTS_PINE_GREEN_BACK__95765.1797303465.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15484/3040_KIDS_RELAX_TRACK_PANTS_MAIN__97279.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15480/3040_KIDS_RELAX_TRACK_PANTS_FRONT__39128.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15481/3040_KIDS_RELAX_TRACK_PANTS_LOOSE__86803.1714961964.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/987/images/15482/3040_KIDS_RELAX_TRACK_PANTS_SIDE__63540.1714961964.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              256,
+              122,
+              755,
+              902,
+              1000
+            ],
+            "b": [
+              258,
+              123,
+              755,
+              900,
               1000
             ]
           }
@@ -851656,7 +852641,9 @@
       "available_sizes": [
         "8",
         "10",
-        "12"
+        "12",
+        "14",
+        "16"
       ],
       "size_upcharges": {},
       "colors": [
@@ -851694,10 +852681,383 @@
               1000
             ]
           }
+        },
+        {
+          "name": "Athletic Heather",
+          "code": "ATHLETIC HEATHER",
+          "hex": "#A4A4A2",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/26443/3041_YOUTH_RELAX_TRACK_PANTS_GREY_MARLE__62874.1797303683.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/26441/3041_YOUTH_RELAX_TRACK_PANTS_GREY_MARLE_BACK__56633.1797303682.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16372/3041_YOUTH_RELAX_TRACK_PANTS_MAIN__40660.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16374/3041_YOUTH_RELAX_TRACK_PANTS_FRONT__54862.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16373/3041_YOUTH_RELAX_TRACK_PANTS_LOOSE__06690.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16371/3041_YOUTH_RELAX_TRACK_PANTS_SIDE__91450.1718247350.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              249,
+              62,
+              765,
+              924,
+              1000
+            ],
+            "b": [
+              248,
+              58,
+              763,
+              929,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/26442/3041_YOUTH_RELAX_TRACK_PANTS_INK_BLUE__78591.1797303683.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/26440/3041_YOUTH_RELAX_TRACK_PANTS_INK_BLUE_BACK__56483.1797303682.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16372/3041_YOUTH_RELAX_TRACK_PANTS_MAIN__40660.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16374/3041_YOUTH_RELAX_TRACK_PANTS_FRONT__54862.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16373/3041_YOUTH_RELAX_TRACK_PANTS_LOOSE__06690.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16371/3041_YOUTH_RELAX_TRACK_PANTS_SIDE__91450.1718247350.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              248,
+              61,
+              765,
+              928,
+              1000
+            ],
+            "b": [
+              249,
+              60,
+              766,
+              929,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Pine Green",
+          "code": "PINE GREEN",
+          "hex": "#1D342A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/26439/3041_YOUTH_RELAX_TRACK_PANTS_PINE_GREEN__77801.1797303682.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/26438/3041_YOUTH_RELAX_TRACK_PANTS_PINE_GREEN_BACK__62786.1797303682.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16372/3041_YOUTH_RELAX_TRACK_PANTS_MAIN__40660.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16374/3041_YOUTH_RELAX_TRACK_PANTS_FRONT__54862.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16373/3041_YOUTH_RELAX_TRACK_PANTS_LOOSE__06690.1718247350.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/988/images/16371/3041_YOUTH_RELAX_TRACK_PANTS_SIDE__91450.1718247350.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              250,
+              61,
+              763,
+              928,
+              1000
+            ],
+            "b": [
+              251,
+              60,
+              765,
+              928,
+              1000
+            ]
+          }
         }
       ],
       "source": "ascolour",
       "vendor_style": "3041",
+      "spec_sheet": null,
+      "decoration_spec_sheet": null
+    },
+    {
+      "style": "3044",
+      "name": "AS Colour Kids Relax Cuffless. 3044",
+      "brand": "AS Colour",
+      "category": "Youth",
+      "subcategory": "Kids",
+      "description": "3044 KIDS RELAX CUFFLESS. TO BE FILLED IN.",
+      "case_price": 12.0,
+      "case_sale_price": null,
+      "sale_start_date": null,
+      "sale_end_date": null,
+      "msrp": null,
+      "piece_weight_lbs": 0.88,
+      "product_status": "Regular",
+      "discontinued": false,
+      "available_sizes": [
+        "2",
+        "4",
+        "6"
+      ],
+      "size_upcharges": {},
+      "colors": [
+        {
+          "name": "Black",
+          "code": "BLACK",
+          "hex": "#000000",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26348/3044_KIDS_RELAX_CUFFLESS_BLACK__80105.1797290951.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26350/3044_KIDS_RELAX_CUFFLESS_BLACK_BACK__83460.1797290967.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26345/3044_KIDS_RELAX_CUFFLESS_FRONT__22981.1797290925.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26346/3044_KIDS_RELAX_CUFFLESS_FRONT__43480.1797290926.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26349/3044_KIDS_RELAX_CUFFLESS_BACK__16645.1797290957.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26347/3044_KIDS_RELAX_CUFFLESS_SIDE__28302.1797290942.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              241,
+              119,
+              766,
+              923,
+              1000
+            ],
+            "b": [
+              243,
+              119,
+              768,
+              923,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Athletic Heather",
+          "code": "ATHLETIC HEATHER",
+          "hex": "#A4A4A2",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26352/3044_KIDS_RELAX_CUFFLESS_GREY_MARLE__07060.1797290998.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26353/3044_KIDS_RELAX_CUFFLESS_GREY_MARLE_BACK__48187.1797291014.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26345/3044_KIDS_RELAX_CUFFLESS_FRONT__22981.1797290925.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26346/3044_KIDS_RELAX_CUFFLESS_FRONT__43480.1797290926.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26349/3044_KIDS_RELAX_CUFFLESS_BACK__16645.1797290957.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26347/3044_KIDS_RELAX_CUFFLESS_SIDE__28302.1797290942.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              243,
+              119,
+              768,
+              924,
+              1000
+            ],
+            "b": [
+              243,
+              119,
+              768,
+              924,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26406/3044_KIDS_RELAX_CUFFLESS_INK_BLUE__16593.1797297477.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26407/3044_KIDS_RELAX_CUFFLESS_INK_BLUE_BACK__14541.1797297478.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26345/3044_KIDS_RELAX_CUFFLESS_FRONT__22981.1797290925.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26346/3044_KIDS_RELAX_CUFFLESS_FRONT__43480.1797290926.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26349/3044_KIDS_RELAX_CUFFLESS_BACK__16645.1797290957.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1395/images/26347/3044_KIDS_RELAX_CUFFLESS_SIDE__28302.1797290942.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              243,
+              119,
+              768,
+              923,
+              1000
+            ],
+            "b": [
+              243,
+              119,
+              768,
+              923,
+              1000
+            ]
+          }
+        }
+      ],
+      "source": "ascolour",
+      "vendor_style": "3044",
+      "spec_sheet": null,
+      "decoration_spec_sheet": null
+    },
+    {
+      "style": "3045",
+      "name": "AS Colour Youth Relax Cuffless. 3045",
+      "brand": "AS Colour",
+      "category": "Youth",
+      "subcategory": "Kids",
+      "description": "3045 YOUTH RELAX CUFFLESS. TO BE FILLED IN.",
+      "case_price": 15.0,
+      "case_sale_price": null,
+      "sale_start_date": null,
+      "sale_end_date": null,
+      "msrp": null,
+      "piece_weight_lbs": 0.88,
+      "product_status": "Regular",
+      "discontinued": false,
+      "available_sizes": [
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "size_upcharges": {},
+      "colors": [
+        {
+          "name": "Black",
+          "code": "BLACK",
+          "hex": "#000000",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26365/3045_YOUTH_RELAX_CUFFLESS_BLACK__55002.1797291503.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26366/3045_YOUTH_RELAX_CUFFLESS_BLACK_BACK__19115.1797291519.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26361/3045_YOUTH_RELAX_CUFFLESS_FRONT__15901.1797291425.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26362/3045_YOUTH_RELAX_CUFFLESS_FRONT__35964.1797291441.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26364/3045_YOUTH_RELAX_CUFFLESS_BACK__49320.1797291487.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26363/3045_YOUTH_RELAX_CUFFLESS_SIDE__85668.1797291472.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              241,
+              119,
+              766,
+              923,
+              1000
+            ],
+            "b": [
+              243,
+              119,
+              768,
+              923,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Athletic Heather",
+          "code": "ATHLETIC HEATHER",
+          "hex": "#A4A4A2",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26367/3045_YOUTH_RELAX_CUFFLESS_GREY_MARLE__13196.1797291550.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26368/3045_YOUTH_RELAX_CUFFLESS_GREY_MARLE_BACK__19353.1797291566.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26361/3045_YOUTH_RELAX_CUFFLESS_FRONT__15901.1797291425.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26362/3045_YOUTH_RELAX_CUFFLESS_FRONT__35964.1797291441.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26364/3045_YOUTH_RELAX_CUFFLESS_BACK__49320.1797291487.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26363/3045_YOUTH_RELAX_CUFFLESS_SIDE__85668.1797291472.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              243,
+              119,
+              768,
+              924,
+              1000
+            ],
+            "b": [
+              243,
+              119,
+              768,
+              924,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Ink Blue",
+          "code": "INK BLUE",
+          "hex": "#2D2A33",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26408/3045_YOUTH_RELAX_CUFFLESS_INK_BLUE__48082.1797297537.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26409/3045_YOUTH_RELAX_CUFFLESS_INK_BLUE_BACK__15118.1797297538.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26361/3045_YOUTH_RELAX_CUFFLESS_FRONT__15901.1797291425.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26362/3045_YOUTH_RELAX_CUFFLESS_FRONT__35964.1797291441.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26364/3045_YOUTH_RELAX_CUFFLESS_BACK__49320.1797291487.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1396/images/26363/3045_YOUTH_RELAX_CUFFLESS_SIDE__85668.1797291472.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              243,
+              119,
+              768,
+              923,
+              1000
+            ],
+            "b": [
+              243,
+              119,
+              768,
+              923,
+              1000
+            ]
+          }
+        }
+      ],
+      "source": "ascolour",
+      "vendor_style": "3045",
       "spec_sheet": null,
       "decoration_spec_sheet": null
     },
@@ -886350,7 +887710,7 @@
       "brand": "AS Colour",
       "category": "Sweatshirts/Fleece",
       "subcategory": "Zip Sweatshirts",
-      "description": "Lined hood, raglan sleeves, kangaroo pocket, tonal drawcord, metal zip, hem & cuff 1x1 cuff ribbing, preshrunk to minimize shrinkage. Mid weight, 8.5oz, 80% cotton 20% polyester anti-pill CVC fleece.",
+      "description": "Lined hood, raglan sleeves, kangaroo pocket, tonal drawcord, metal zip on wearer’s left, hem & cuff 1x1 cuff ribbing, preshrunk to minimize shrinkage. Mid weight, 8.5oz, 80% cotton 20% polyester anti-pill CVC fleece.",
       "case_price": 17.5,
       "case_sale_price": null,
       "sale_start_date": null,
@@ -886646,7 +888006,7 @@
       "brand": "AS Colour",
       "category": "Sweatshirts/Fleece",
       "subcategory": "Zip Sweatshirts",
-      "description": "Lined hood, raglan sleeves, kangaroo pocket, tonal drawcord, metal zip, hem & cuff 1x1 cuff ribbing, preshrunk to minimise shrinkage. Mid weight, 8.5 oz, 80% cotton 20% polyester anti-pill CVC fleece<br/>Cotton facing on fleece.",
+      "description": "Lined hood, raglan sleeves, kangaroo pocket, tonal drawcord, metal zip on wearer’s left, hem & cuff 1x1 cuff ribbing, preshrunk to minimise shrinkage. Mid weight, 8.5 oz, 80% cotton 20% polyester anti-pill CVC fleece<br/>Cotton facing on fleece.",
       "case_price": 18.0,
       "case_sale_price": null,
       "sale_start_date": null,
@@ -886760,39 +888120,6 @@
               37,
               868,
               980,
-              1000
-            ]
-          }
-        },
-        {
-          "name": "Petrol Blue",
-          "code": "PETROL BLUE",
-          "hex": "#404A53",
-          "pms": null,
-          "images": {
-            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/4547/5120_PREMIUM_HOOD_PETROL_BLUE__44485.1751343729.1280.1280.jpg?c=1",
-            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/4548/5120_PREMIUM_HOOD_PETROL_BLUE_BACK__05193.1751343729.1280.1280.jpg?c=1",
-            "front_model": null,
-            "back_model": null,
-            "side_model": null,
-            "gallery": [
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26315/5120_PREMIUM_HOOD_MAIN__42107.1796856559.1280.1280.jpg?c=1",
-              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/482/images/26314/5120_PREMIUM_HOOD_FRONT__63295.1796856558.1280.1280.jpg?c=1"
-            ]
-          },
-          "crop": {
-            "f": [
-              129,
-              37,
-              868,
-              980,
-              1000
-            ],
-            "b": [
-              131,
-              37,
-              868,
-              981,
               1000
             ]
           }
@@ -894434,7 +895761,7 @@
       "brand": "AS Colour",
       "category": "Outerwear",
       "subcategory": "Jackets",
-      "description": "Collared jacket, two side pockets, YKK zipper, adjustable cuffs and hem Invisible left chest lining access zip to assist with branding. Heavy weight, 8.8 oz, 100% cotton drill, 100% recycled polyester padded lining & wadding.",
+      "description": "Collared jacket, two side pockets, YKK zipper on wearer’s left, adjustable cuffs and hem Invisible left chest lining access zip to assist with branding. Heavy weight, 8.8 oz, 100% cotton drill, 100% recycled polyester padded lining & wadding.",
       "case_price": 48.95,
       "case_sale_price": null,
       "sale_start_date": null,
@@ -894623,6 +895950,109 @@
       "source": "ascolour",
       "vendor_style": "5526",
       "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5526_US.pdf",
+      "decoration_spec_sheet": null
+    },
+    {
+      "style": "5527",
+      "name": "AS Colour Canvas Heavy Jacket. 5527",
+      "brand": "AS Colour",
+      "category": "Outerwear",
+      "subcategory": "Jackets",
+      "description": "Showcasing the AS Colour Canvas Heavy Jacket, tailored in robust heavy weight 100% cotton duck canvas. Featuring a cozy blanket lining and recycled polyester padded sleeves, it offers durability and warmth. Includes YKK zip closure, adjustable cuffs, and ample pocket space for functionality. Heavy weight, 13.8 oz, 100% cotton duck canvas, polyester blanket lining for body, recycled polyester padded sleeve lining.",
+      "case_price": 48.95,
+      "case_sale_price": null,
+      "sale_start_date": null,
+      "sale_end_date": null,
+      "msrp": null,
+      "piece_weight_lbs": 6.39,
+      "product_status": "Regular",
+      "discontinued": false,
+      "available_sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "size_upcharges": {},
+      "colors": [
+        {
+          "name": "Black",
+          "code": "BLACK",
+          "hex": "#000000",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/8948/5527_CANVAS_HEAVY_JACKET_BLACK__27290.1671157481.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/8946/5527_CANVAS_HEAVY_JACKET_BLACK_BACK__15075.1671157485.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16851/5527_CANVAS_HEAVY_JACKET_MAIN__20468.1721359908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16855/5527_CANVAS_HEAVY_JACKET_FRONT__90067.1721359909.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16852/5527_CANVAS_HEAVY_JACKET_STYLE__53542.1721359908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16853/5527_CANVAS_HEAVY_JACKET_SIDE__38219.1721359909.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16856/5527_CANVAS_HEAVY_JACKET_TURN__17993.1721359909.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              8,
+              87,
+              994,
+              927,
+              1000
+            ],
+            "b": [
+              10,
+              87,
+              992,
+              930,
+              1000
+            ]
+          }
+        },
+        {
+          "name": "Walnut",
+          "code": "WALNUT",
+          "hex": "#6B5A4A",
+          "pms": null,
+          "images": {
+            "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/23015/5527_CANVAS_HEAVY_JACKET_WALNUT__25814.1751576944.1280.1280.jpg?c=1",
+            "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/23017/5527_CANVAS_HEAVY_JACKET_WALNUT_BACK__66888.1751576945.1280.1280.jpg?c=1",
+            "front_model": null,
+            "back_model": null,
+            "side_model": null,
+            "gallery": [
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16851/5527_CANVAS_HEAVY_JACKET_MAIN__20468.1721359908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16855/5527_CANVAS_HEAVY_JACKET_FRONT__90067.1721359909.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16852/5527_CANVAS_HEAVY_JACKET_STYLE__53542.1721359908.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16853/5527_CANVAS_HEAVY_JACKET_SIDE__38219.1721359909.1280.1280.jpg?c=1",
+              "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/643/images/16856/5527_CANVAS_HEAVY_JACKET_TURN__17993.1721359909.1280.1280.jpg?c=1"
+            ]
+          },
+          "crop": {
+            "f": [
+              8,
+              87,
+              994,
+              932,
+              1000
+            ],
+            "b": [
+              10,
+              89,
+              992,
+              930,
+              1000
+            ]
+          }
+        }
+      ],
+      "source": "ascolour",
+      "vendor_style": "5527",
+      "spec_sheet": "https://store-hsi95a83fz.mybigcommerce.com/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5527_US.pdf",
       "decoration_spec_sheet": null
     },
     {
@@ -894904,7 +896334,7 @@
       "brand": "AS Colour",
       "category": "Outerwear",
       "subcategory": "Jackets",
-      "description": "Collared Jacket, two side pockets, 2-way SBS zip to close, adjustable hem, unlined. Heavy weight, 7.8 oz, 100% cotton drill.",
+      "description": "Collared Jacket, two side pockets, 2-way SBS zip on wearer’s left to close, adjustable hem, unlined. Heavy weight, 7.8 oz, 100% cotton drill.",
       "case_price": 36.95,
       "case_sale_price": null,
       "sale_start_date": null,
