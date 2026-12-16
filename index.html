@@ -1840,8 +1840,8 @@ function cardMoqText(it){return (cardShowQty(it)>cardQty(it)&&cardShowPrice(it)!
 function dwCardMeta(p){
   var b=dwBreakList(p),min=b.length?b[0]:24;
   if(min<SHOW_QTY&&dwPriceAt(p,SHOW_QTY)!=null)return '<span class="card-meta-rush">All-Inclusive</span>'+
-         '<span class="card-meta-moq">'+((p&&p._pcna)?'Item, logo &amp; shipping included':'Bottle + logo included')+'</span>';
-  var what=(p&&p._pcna)?'item, logo &amp; shipping included':'bottle + logo included';
+         '<span class="card-meta-moq">'+((p&&p._pcna)?'Item, logo &amp; Free Shipping':'Bottle + logo included')+'</span>';
+  var what=(p&&p._pcna)?'item, logo &amp; Free Shipping':'bottle + logo included';
   return '<span class="card-meta-rush">All-Inclusive</span>'+
          '<span class="card-meta-moq">Minimum '+min+' pcs &middot; '+what+'</span>';
 }
