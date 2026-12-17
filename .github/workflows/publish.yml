@@ -19,6 +19,7 @@ on:
       - 'crops-m.json'
       - 'media/**'
       - 'split-products.py'
+      - 'swatches.py'
       - 'stock_build.py'
       - '.github/workflows/publish.yml'
 

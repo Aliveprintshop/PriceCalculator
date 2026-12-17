@@ -108,6 +108,14 @@ def main(src, out):
     data = json.load(open(src, encoding='utf-8'))
     rows = data if isinstance(data, list) else (data.get('products') or [])
     os.makedirs(out, exist_ok=True)
+    # Swatches that match the colour name: split two-tone, no placeholder grey (swatches.py, 17 Dec 2026).
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from swatches import fix_rows
+        fixed, words = fix_rows(rows, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync-sanmar.py'))
+        print('swatches: %s (dictionary %d names)' % (dict(fixed), words))
+    except Exception as e:
+        print('::warning::swatch fix skipped: %s' % e)
     hexmap, seen, n = {}, set(), 0
     for p in rows:
         for c in p.get('colors') or []:
