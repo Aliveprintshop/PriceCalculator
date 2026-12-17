@@ -5,7 +5,7 @@
 
    On WordPress (page /crew-shirts/, a Custom HTML block):
      <div id="alive-crew-lp"></div>
-     <script src="https://aliveprintshop.github.io/PriceCalculator/crew-lp.js"></script>
+     <script src="https://aliveprintshop.github.io/PriceCalculator/crew-lp.js?v=4"></script>
    Served from GitHub Pages, so a change here goes live without touching WordPress.
 
    Prices are the website's own all-inclusive prices at 48 pieces, 1-color
@@ -71,7 +71,7 @@
     /* products */
     '.acl .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}',
     '.acl .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;color:inherit}.acl .card:hover{border-color:var(--b);box-shadow:0 10px 28px rgba(27,109,206,.12);transform:translateY(-2px)}',
-    '.acl .card .im{background:var(--soft);aspect-ratio:1/1;position:relative}.acl .card .im img{width:100%;height:100%;object-fit:contain;padding:14px;mix-blend-mode:multiply}',
+    '.acl .card .im{background:var(--soft);aspect-ratio:1/1;position:relative}.acl .card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px;mix-blend-mode:multiply}',
     '.acl .card .tg{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:99px}',
     '.acl .card .bd{padding:16px;display:flex;flex-direction:column;gap:4px;flex:1}.acl .card .br{font-size:12.5px;color:var(--mut);font-weight:700}.acl .card h3{font-size:18px}',
     '.acl .card .nt{font-size:14px;color:var(--mut);margin:2px 0 8px;flex:1}.acl .card .pp{font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.02em}.acl .card .pp small{font-size:13px;color:var(--mut);font-weight:700;letter-spacing:0}',
@@ -85,7 +85,7 @@
     '.acl .why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.acl .why .c{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}',
     '.acl .why .c img{width:100%;aspect-ratio:4/3;object-fit:cover}.acl .why .c div{padding:16px}.acl .why h3{font-size:17px;margin-bottom:4px}.acl .why p{margin:0;font-size:14.5px;color:var(--mut)}',
     /* kit */
-    '.acl .kit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.acl .kit img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}',
+    '.acl .kit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.acl .kit img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;padding:18px}',
     '.acl .ladder{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:12px}.acl .ladder li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}',
     '.acl .ladder b{color:var(--ink);display:block}.acl .ladder span{color:var(--mut);font-size:14.5px}.acl .ladder i{font-style:normal;font-size:12px;font-weight:800;color:var(--b);background:#EEF5FD;border-radius:99px;padding:3px 9px;flex:none;margin-top:2px}',
     /* guarantee */
