@@ -67,7 +67,7 @@
     /* proof bar */
     '.acl .proof{border-bottom:1px solid var(--line)}.acl .proof .w{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:22px;padding-bottom:22px;text-align:center}',
     '.acl .proof b{display:flex;align-items:center;justify-content:center;gap:4px;font-size:24px;color:var(--ink);font-weight:800}.acl .proof span{font-size:13.5px;color:var(--mut);font-weight:600}.acl .proof a{color:inherit}',
-    '.acl .logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 38px;padding:26px 0 0}.acl .logos img{height:34px;width:auto;filter:grayscale(1);opacity:.7}',
+    'html,body{overflow-x:clip}.acl .lw{max-width:1160px;margin:0 auto;padding:0 20px 26px}.acl .logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 38px;padding:26px 0 0}.acl .logos img{height:34px;width:auto;filter:grayscale(1);opacity:.7}',
     /* products */
     '.acl .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}',
     '.acl .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.15s;color:inherit}.acl .card:hover{border-color:var(--b);box-shadow:0 10px 28px rgba(27,109,206,.12);transform:translateY(-2px)}',
@@ -137,7 +137,7 @@
     '<section class="proof"><div class="w">' +
       '<a href="' + REVIEWS + '" target="_blank" rel="noopener"><b>4.9 ' + STAR + '</b><span>299 Google reviews</span></a>' +
       '<div><b>2008</b><span>Printing since</span></div><div><b>3M+</b><span>Items produced</span></div><div><b>25,000</b><span>Sq ft shop in Las Vegas</span></div></div>' +
-      '<div class="w"><div class="logos" aria-label="Customers">' + logos + '</div></div></section>' +
+      '<div class="lw"><div class="logos" aria-label="Customers">' + logos + '</div></div></section>' +
 
     '<section class="sec"><div class="w"><p class="eb">Pick your shirt</p><h2>Four shirts crews order most.</h2>' +
       '<p class="lead">Every price is per shirt at 48 pieces with a 1-color logo on the front. All-inclusive pricing with Free Shipping. More pieces, lower price.</p>' +
