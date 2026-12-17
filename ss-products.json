@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11T07:16:35Z",
+ "generated_at": "2026-12-17T19:15:51Z",
  "source": "S&S Activewear API v2",
  "brands": [
   "Imperial",
   "Independent Trading Co.",
   "Valucap"
  ],
- "product_count": 170,
+ "product_count": 169,
  "products": [
   {
    "style": "1287",
@@ -806,38 +806,6 @@
        350,
        983,
        652,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Dark Grey",
-     "code": "59",
-     "hex": "#3D3935",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/107223_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/107223_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/107223_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       319,
-       983,
-       679,
-       800
-      ],
-      "b": [
-       19,
-       345,
-       983,
-       655,
        800
       ]
      }
@@ -4061,152 +4029,6 @@
    ],
    "source": "ss",
    "vendor_style": "5068",
-   "spec_sheet": null,
-   "decoration_spec_sheet": null
-  },
-  {
-   "style": "6012",
-   "name": "Imperial The Edelweiss Cuffed Beanie. 6012",
-   "brand": "Imperial",
-   "category": "Caps",
-   "subcategory": "Headwear",
-   "description": "10/50/20/20 cashmere/Merino wool/nylon/Tencel. Ribbed-knit. 8\" with 3\" cuff. Imperial rubber patch on back.",
-   "case_price": 10.4,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 0.24,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "OSFA"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Fog",
-     "code": "59",
-     "hex": "#7B8A8E",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111714_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111714_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       21,
-       80,
-       981,
-       921,
-       800
-      ],
-      "b": [
-       19,
-       89,
-       979,
-       913,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Graphite",
-     "code": "10",
-     "hex": "#5C595B",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111715_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111715_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       19,
-       56,
-       981,
-       945,
-       800
-      ],
-      "b": [
-       21,
-       68,
-       979,
-       933,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Sand",
-     "code": "24",
-     "hex": "#AB9C91",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111716_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111716_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       21,
-       70,
-       981,
-       933,
-       800
-      ],
-      "b": [
-       19,
-       68,
-       981,
-       933,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Shadow",
-     "code": "11",
-     "hex": "#4D464D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/111717_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/111717_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       19,
-       82,
-       981,
-       920,
-       800
-      ],
-      "b": [
-       19,
-       51,
-       981,
-       950,
-       800
-      ]
-     }
-    }
-   ],
-   "source": "ss",
-   "vendor_style": "6012",
    "spec_sheet": null,
    "decoration_spec_sheet": null
   },
@@ -11953,70 +11775,6 @@
    "size_upcharges": {},
    "colors": [
     {
-     "name": "Beach Orange",
-     "code": "66",
-     "hex": "#FFA500",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/108302_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/108302_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/108302_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       17,
-       45,
-       981,
-       942,
-       800
-      ],
-      "b": [
-       6,
-       84,
-       994,
-       903,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Cosmos",
-     "code": "63",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/112042_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/112042_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/112042_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       67,
-       981,
-       935,
-       800
-      ],
-      "b": [
-       19,
-       138,
-       983,
-       864,
-       800
-      ]
-     }
-    },
-    {
      "name": "Desert",
      "code": "23",
      "hex": "#DF9166",
@@ -12049,70 +11807,6 @@
      }
     },
     {
-     "name": "Green Duck Camo",
-     "code": "98",
-     "hex": "#000000",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/97220_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/97220_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/97220_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       151,
-       983,
-       849,
-       800
-      ],
-      "b": [
-       19,
-       182,
-       983,
-       818,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Grey Bone Fish",
-     "code": "11",
-     "hex": "#CCCCCC",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/97221_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/97221_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/97221_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       157,
-       983,
-       845,
-       800
-      ],
-      "b": [
-       19,
-       185,
-       981,
-       815,
-       800
-      ]
-     }
-    },
-    {
      "name": "White Bone Fish",
      "code": "00",
      "hex": "#FFFFFF",
@@ -12140,38 +11834,6 @@
        196,
        983,
        804,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Winter Blue",
-     "code": "62",
-     "hex": "#3474A6",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/112044_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/112044_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/112044_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       21,
-       70,
-       979,
-       933,
-       800
-      ],
-      "b": [
-       19,
-       145,
-       977,
-       857,
        800
       ]
      }
@@ -12326,38 +11988,6 @@
        101,
        981,
        899,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Cobalt Blue/ White",
-     "code": "10",
-     "hex": "#0047AB",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100615_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100615_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100615_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       157,
-       981,
-       845,
-       800
-      ],
-      "b": [
-       21,
-       191,
-       983,
-       808,
        800
       ]
      }
@@ -16176,7 +15806,7 @@
     {
      "name": "Charcoal Heather",
      "code": "03",
-     "hex": "#2A2A2A",
+     "hex": "#373A36",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140771_f_fl.jpg",
@@ -16605,8 +16235,8 @@
     "3XL"
    ],
    "size_upcharges": {
-    "2XL": 1.71,
-    "3XL": 1.71
+    "3XL": 1.71,
+    "2XL": 1.71
    },
    "colors": [
     {
@@ -17622,7 +17252,7 @@
     {
      "name": "Saddle",
      "code": "55",
-     "hex": "#C2805A",
+     "hex": "#8C5C30",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103020_f_fl.jpg",
@@ -17725,7 +17355,7 @@
     {
      "name": "Saddle",
      "code": "55",
-     "hex": "#C2805A",
+     "hex": "#8C5C30",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/103022_f_fl.jpg",
@@ -20029,7 +19659,7 @@
     {
      "name": "Blue Magic",
      "code": "25",
-     "hex": "#0077C0",
+     "hex": "#7A99AC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/112920_f_fl.jpg",
@@ -22336,7 +21966,7 @@
     {
      "name": "Charcoal",
      "code": "10",
-     "hex": "#6A737A",
+     "hex": "#5B6770",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/52964_f_fl.jpg",
@@ -23255,7 +22885,7 @@
     {
      "name": "Saddle",
      "code": "56",
-     "hex": "#C2805A",
+     "hex": "#8C5C30",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/67643_f_fl.jpg",
@@ -24462,7 +24092,7 @@
     {
      "name": "Blue Magic",
      "code": "25",
-     "hex": "#0077C0",
+     "hex": "#7A99AC",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/112923_f_fl.jpg",
@@ -30125,7 +29755,7 @@
     {
      "name": "Pigment Army",
      "code": "39",
-     "hex": "#344512",
+     "hex": "#59563E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139549_f_fl.jpg",
@@ -30517,7 +30147,7 @@
     {
      "name": "Pigment Red",
      "code": "70",
-     "hex": "#C10933",
+     "hex": "#9D2235",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/139557_f_fl.jpg",
@@ -33457,7 +33087,7 @@
     {
      "name": "Sea Green",
      "code": "05",
-     "hex": "#78C7B9",
+     "hex": "#6BBBAE",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/41620_f_fl.jpg",
@@ -33890,7 +33520,7 @@
     {
      "name": "Pigment Army",
      "code": "44",
-     "hex": "#344512",
+     "hex": "#59563E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135143_f_fl.jpg",
@@ -34843,7 +34473,7 @@
     {
      "name": "Pigment Army",
      "code": "44",
-     "hex": "#344512",
+     "hex": "#59563E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135145_f_fl.jpg",
@@ -35796,7 +35426,7 @@
     {
      "name": "Pigment Army",
      "code": "54",
-     "hex": "#344512",
+     "hex": "#59563E",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/135275_f_fl.jpg",
@@ -41487,7 +41117,7 @@
     {
      "name": "Charcoal",
      "code": "10",
-     "hex": "#6A737A",
+     "hex": "#5B6770",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/38424_f_fl.jpg",
@@ -42493,7 +42123,7 @@
     {
      "name": "Saddle",
      "code": "55",
-     "hex": "#C2805A",
+     "hex": "#8C5C30",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/64741_f_fl.jpg",
@@ -42925,7 +42555,7 @@
     {
      "name": "Charcoal",
      "code": "10",
-     "hex": "#6A737A",
+     "hex": "#5B6770",
      "pms": null,
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/31224_f_fl.jpg",
