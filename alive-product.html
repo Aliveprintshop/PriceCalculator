@@ -6867,7 +6867,7 @@ loadCatalog()
 var UPC = {
   /* Alive OS Leads (11 Dec 2026): the lead, its artwork and the rep alert live there; Alive OS copies the contact into GHL. */
   leads: 'https://alive-orders.austin-662.workers.dev/api/leads',
-  done: false, box: null, k: null, busy: false, form: {name:'', email:'', phone:'', notes:''}
+  done: false, box: null, k: null, busy: false, form: {name:'', email:'', phone:'', qty:'', notes:''}
 };
 var UPC_METHOD = {sp:'Screen printing', em:'Embroidery', ht:'Heat transfer'};
 function upcTrack(ev, params){
@@ -6956,8 +6956,10 @@ function upcView(n, extra){
         '<label for="upc-name">Name</label><input id="upc-name" autocomplete="name" value="' + esc(f.name) + '">' +
         '<label for="upc-email">Email</label><input id="upc-email" type="email" inputmode="email" autocomplete="email" value="' + esc(f.email) + '">' +
         '<label for="upc-phone">Phone</label><input id="upc-phone" type="tel" inputmode="tel" autocomplete="tel" value="' + esc(f.phone) + '">' +
-        '<label for="upc-notes">Project details <span style="font-weight:600;color:#6b7280">(optional)</span></label>' +
-        '<textarea id="upc-notes" placeholder="How many pieces, when you need them, anything else">' + esc(f.notes) + '</textarea>' +
+        '<label for="upc-qty">How many do you need' + (isOneSize() ? '' : ', and what sizes') + '?</label>' +
+        '<input id="upc-qty" value="' + esc(f.qty || '') + '" placeholder="' + (isOneSize() ? 'e.g. 24' : 'e.g. 48 (12 S, 12 M, 12 L, 12 XL)') + '">' +
+        '<label for="upc-notes">Anything else? <span style="font-weight:600;color:#6b7280">(optional)</span></label>' +
+        '<textarea id="upc-notes" placeholder="When you need them, other items, questions">' + esc(f.notes) + '</textarea>' +
         '<div class="upc-err" id="upc-err" role="alert">' + (extra ? esc(extra) : '') + '</div>' +
         '<button type="submit" class="upc-btn upc-pri" id="upc-send" style="margin-top:14px">Send to our team</button>' +
       '</form>' +
@@ -6978,7 +6980,7 @@ function upcView(n, extra){
 function upcGrab(){
   var g = function(id){ var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; };
   if(!document.getElementById('upc-f')) return;
-  UPC.form = {name:g('upc-name'), email:g('upc-email'), phone:g('upc-phone'), notes:g('upc-notes')};
+  UPC.form = {name:g('upc-name'), email:g('upc-email'), phone:g('upc-phone'), qty:g('upc-qty'), notes:g('upc-notes')};
 }
 function upcSubmit(){
   if(UPC.busy) return;
@@ -6987,6 +6989,7 @@ function upcSubmit(){
   if(!f.name) bad = 'Please add your name.';
   else if(!emailOk(f.email)) bad = 'Please enter a valid email address.';
   else if(f.phone.replace(/\D/g, '').length < 10) bad = 'Please enter a phone number we can reach you at.';
+  else if(!/\d/.test(f.qty || '')) bad = 'Please tell us about how many you need.';
   if(bad){ var er = document.getElementById('upc-err'); if(er) er.textContent = bad; return; }
   UPC.busy = true;
   var btn = document.getElementById('upc-send'); if(btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
@@ -7015,10 +7018,11 @@ function upcSubmit(){
       '— ARTWORK —\n' + (art.join('\n') || 'None uploaded') +
       (missing.length ? '\nDid not finish uploading: ' + missing.join(', ') + ' — ask the customer to email it.' : '') + '\n\n' +
       '— CONTACT —\nName: ' + f.name + '\nEmail: ' + f.email + '\nPhone: ' + f.phone + '\n\n' +
+      '— QUANTITY AND SIZES —\n' + (f.qty || '—') + '\n\n' +
       '— CUSTOMER NOTES —\n' + (f.notes || '—');
     var payload = {
       firstName:firstName, lastName:lastName, email:f.email, phone:f.phone,
-      orderNotes:f.notes, noteText:noteText,
+      orderNotes:'Quantity and sizes: ' + f.qty + (f.notes ? '\n\n' + f.notes : ''), noteText:noteText, qty:f.qty,
       productStyle:S.p.style, productName:cleanName(S.p), productColor:c.name || '',
       decoration:UPC_METHOD[S.method] || S.method || '', locations:S.locs.join(', '),
       artworkUrls:art.join('\n'), productLink:link,
