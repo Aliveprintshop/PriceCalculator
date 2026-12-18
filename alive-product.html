@@ -5202,6 +5202,8 @@ function artNotePhone(){
 function artNote(){
   if(S.mode === 'later') return '';
   var miss = S.locs.filter(function(k){ return !S.art[k]; }).map(function(k){ return LOC[k].label; });
+  if(miss.length && !S.locs.some(function(k){ return S.art[k]; }))
+    return 'No design yet? Just continue &mdash; you can email it after you order.';
   if(miss.length) return 'Upload a design for ' + miss.join(', ') + ' on the photo, or tap “Send it later”.';
   var ask = S.locs.filter(inkPending).map(function(k){ return LOC[k].label; });
   if(ask.length) return 'Tell us how many ink colors are in your ' + ask.join(' and ') + ' design.';
@@ -6241,6 +6243,16 @@ function go(phase, scroll){
     trackStep('continue_to_sizes', {item_id:String(S.p.style), method:S.method,
                                     locations:S.locs.length});
   }
+  /* No design uploaded at all and they move on to sizes: that IS "send it
+     later" (Austin, 18 Dec 2026) -- no nudge, no extra click. Same flag the
+     link sets, so cart, checkout and the Orders dashboard get "artwork to
+     follow". Coming back to the design step undoes it, so they can still
+     upload. A design on some spots but not others still gets the nudge. */
+  if(phase === 'sizes' && S.phase === 'artwork' && S.mode !== 'later'
+     && !S.locs.some(function(k){ return S.art[k]; })){
+    S.mode = 'later'; S.autoLater = true; trackDesign('later');
+  }
+  if(phase === 'artwork' && S.autoLater){ S.mode = 'now'; S.autoLater = false; }
   S.phase = phase; S.gal = null; S.sel = null;
   ensureFrame();
   render();
@@ -6481,7 +6493,7 @@ function wire(){
   var mc = root.querySelector('[data-mcta]');
   if(mc) mc.onclick = function(){
     if(S.phase === 'artwork'){
-      if(artReady()) go('sizes');
+      if(artReady() || !S.locs.some(function(k){ return S.art[k]; })) go('sizes');
       else { var pk = S.locs.filter(function(k){ return S.art[k]; }).filter(inkPending)[0];
         if(pk && S.locs.every(function(k){ return !!S.art[k]; })){ inkPrompt(pk); return; }
         S.nudge = true; render(); scrollToEl(root.querySelector('.modes')); }   /* show what's missing */
