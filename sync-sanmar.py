@@ -668,6 +668,104 @@ def fix_front_images(products, styles):
     return products
 
 
+# ---------------------------------------------------------------------------
+# Hats: show a straight-on front (and a back) wherever SanMar publishes one
+# ---------------------------------------------------------------------------
+# For caps SanMar's FRONT columns usually hold an ANGLED shot: "_hat_left",
+# "_flat_right", and even "_flat_front" is a 3/4 view for most caps (checked
+# by eye, Dec 2026). NE501 shipped with no front_flat at all, so the page fell
+# back to the uncropped "_hat_left" model shot. The square-on photo usually
+# exists at the same path under another view name:
+#
+#   _hat_straight / _flat_straight   always square-on
+#   _full_front / _hat_front         square-on (Port Authority, Richardson...)
+#
+# For every cap colour whose front is not already one of those, probe them in
+# that order (in the colour's own file-name casing) and move the first that
+# really exists into front_flat. Colours with no back get _hat_back /
+# _flat_back the same way. apply_color_crops then measures the new photos
+# (they are tall 1200x1800 frames with the cap at the top, so the crop matters).
+# Network failure is not fatal: unconfirmed photos stay as they are.
+# ---------------------------------------------------------------------------
+HAT_FRONT_OK = re.compile(r"_(?:hat|flat|full)_straight\.jpg$|_full_front\.jpg$|_hat_front\.jpg$", re.I)
+HAT_FRONT_TRY = ("hat_straight", "flat_straight", "full_front", "hat_front")
+HAT_BACK_TRY = ("hat_back", "flat_back")
+
+
+def _view_variants(url, view):
+    """Same file with a different two-word view suffix, in the source casing."""
+    m = re.search(r"_([A-Za-z]+)_([A-Za-z0-9]+)\.jpg$", url or "")
+    if not m:
+        return []
+    pre = url[:m.start()]
+    a, b = view.split("_")
+    out = []
+    if m.group(1).isupper():
+        out.append(f"{pre}_{a.upper()}_{b.upper()}.jpg")
+    if m.group(1)[:1].isupper():
+        out.append(f"{pre}_{a.title()}_{b.title()}.jpg")
+    out.append(f"{pre}_{a}_{b}.jpg")
+    return list(dict.fromkeys(out))
+
+
+def is_cap(p):
+    return str(p.get("category", "")).strip().lower() in ("caps", "headwear", "hats")
+
+
+def prefer_front_on_hat_images(products):
+    import concurrent.futures
+    import urllib.request
+
+    jobs = []   # (colour images dict, key to set, [candidate urls])
+    for p in products:
+        if not is_cap(p):
+            continue
+        for c in p.get("colors") or []:
+            imgs = c.setdefault("images", {})
+            fr = imgs.get("front_flat") or imgs.get("front_model") or ""
+            if "sanmar.com" not in fr:
+                continue
+            srcs = [u for u in (fr, imgs.get("front_model"), imgs.get("back_flat"),
+                                imgs.get("back_model")) if u]
+            if not HAT_FRONT_OK.search(fr):
+                cands = [v for view in HAT_FRONT_TRY for u in srcs for v in _view_variants(u, view)]
+                jobs.append((imgs, "front_flat", list(dict.fromkeys(cands))))
+            if not (imgs.get("back_flat") or imgs.get("back_model")):
+                cands = [v for view in HAT_BACK_TRY for u in srcs for v in _view_variants(u, view)]
+                jobs.append((imgs, "back_flat", list(dict.fromkeys(cands))))
+    if not jobs:
+        return products
+
+    todo = sorted({u for _, _, cands in jobs for u in cands})
+    log(f"  hats: {len(jobs)} cap photos to improve, probing {len(todo)} candidate files")
+
+    def exists(url):
+        req = urllib.request.Request(url, method="HEAD")
+        try:
+            with urllib.request.urlopen(req, timeout=FLAT_PROBE_TIMEOUT) as r:
+                size = int(r.headers.get("Content-Length") or 0)
+                return url, r.status == 200 and size >= FLAT_MIN_BYTES
+        except Exception:
+            return url, False
+
+    found = {}
+    with concurrent.futures.ThreadPoolExecutor(FLAT_PROBE_WORKERS) as pool:
+        for url, ok in pool.map(exists, todo):
+            found[url] = ok
+
+    fronts = backs = 0
+    for imgs, key, cands in jobs:
+        hit = next((u for u in cands if found.get(u)), None)
+        if hit:
+            imgs[key] = hit
+            if key == "front_flat":
+                fronts += 1
+            else:
+                backs += 1
+    log(f"  hats: {fronts} fronts switched to a straight-on photo, {backs} backs added")
+    return products
+
+
 def apply_front_overrides(products, overrides):
     """filters.json "front_image_overrides": {"STYLE|Colour name": url}.
     Hand-made, correctly framed photos (hosted in media/fixed/) for colours
@@ -1136,6 +1234,9 @@ def main():
 
     # Per-style: replace an underside/inside shot sitting in the front slot.
     products = fix_front_images(products, filters.get("fix_front_image_styles"))
+    # Hats: straight-on fronts and backs where SanMar has them (before crops).
+    if filters.get("prefer_front_on_hat_images", True):
+        products = prefer_front_on_hat_images(products)
     products = apply_front_overrides(products, filters.get("front_image_overrides"))
     products = apply_color_crops(products)
     # A pale garment can defeat the measurement; the other colours correct it.
