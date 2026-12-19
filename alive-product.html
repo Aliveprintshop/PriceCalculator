@@ -6832,6 +6832,13 @@ window.addEventListener('message', function(ev){
       out.inks = {front: cfg.frontColors, back: cfg.backColors};
       Object.keys(sizes).forEach(function(z){ var u = E.sizeUpchargePer(S.p, z, cfg); if(u > 0) out.perSize[z] = u; });
       try{ out.shipPP = shipPPAt(qty) || 0; }catch(e){ out.shipPP = 0; }
+      /* Price breaks for the quote's "show price breaks" (Austin, 19 Dec 2026): the same breaks as the
+         "Price per piece" card, before shipping, for these imprints. */
+      try{ var mn = E.minQty(S.p, cfg) || 1, bl = [], last = null;
+        [mn, 24, 36, 48, 50, 72, 144, 300].filter(function(t, i, a){ return t >= mn && a.indexOf(t) === i; }).sort(function(a, b){ return a - b; }).forEach(function(t){
+          var c2 = {}; for(var k in cfg) c2[k] = cfg[k]; c2.qty = t;
+          var u = E.unitPrice(S.p, c2); if(u != null && (last == null || u < last - 0.004)){ bl.push({q:t, u:r2u(u)}); last = u; } });
+        out.breaks = bl; }catch(e){}
     }
   }catch(e){ out.ok = false; out.error = String(e && e.message || e); }
   try{ ev.source.postMessage(out, ev.origin); }catch(e){}
