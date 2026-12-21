@@ -322,6 +322,11 @@
 #alive-flow .stale a{color:var(--blue);font-weight:700;}
 /* order summary: open at the top on phones, right column on desktop — never both */
 #alive-flow .morder{display:none;}
+#alive-flow .quoteask{margin-top:14px;padding-top:14px;border-top:1px solid #e6e8ee;text-align:center;font-size:13px;}
+#alive-flow .quoteask .linkbtn{font-size:14px;}
+#alive-flow .quoteask p{margin:6px 0 0;color:#5b6270;font-size:12.5px;line-height:1.45;}
+#alive-flow .quoteask.sent{background:#eef6ff;border:1px solid #cfe3ff;border-radius:10px;padding:14px;text-align:left;}
+#alive-flow .quoteask.sent b{display:block;font-size:14px;margin-bottom:4px;}
 @media(max-width:899px){
   #alive-flow .morder{display:block;}
   #alive-flow .sorder{display:none;}
@@ -1152,6 +1157,13 @@ root.AliveEngine={
       /* Set when the payment page could not be opened: the order is still
          recorded in full, and the dashboard says to call the customer. */
       checkout_issue: ctx.checkoutIssue || null,
+      /* Where the customer came from (14 Dec 2026): utm tags and the Google /
+         Meta click ids from the landing URL, kept in raw_payload. The orders
+         export (Analytics → Download last 90 days) reads it back so paid
+         orders can be uploaded to Google Ads as real sales. */
+      attribution: (function(){ try{ var a = attribution() || {}; return a.source || a.gclid || a.fbclid || a.gbraid || a.wbraid ? {
+        utm_source: a.source || null, utm_medium: a.medium || null, utm_campaign: a.campaign || null, utm_term: a.term || null, utm_content: a.content || null,
+        gclid: a.gclid || null, gbraid: a.gbraid || null, wbraid: a.wbraid || null, fbclid: a.fbclid || null, landed_at: a.at || null } : undefined; }catch(e){ return undefined; } })(),
       items: items,
       files: buildFiles(ctx.items)
     };
@@ -1387,10 +1399,18 @@ function deviceClass(){
   return w < 640 ? 'phone' : (w < 1024 ? 'tablet' : 'desktop');
 }
 function attribution(){
+  /* Click ids too (14 Dec 2026): Google's gclid/gbraid/wbraid and Meta's
+     fbclid ride along with the utm tags so a paid order can be matched to the
+     ad click that brought it (Google offline conversion import). A Google ad
+     with auto-tagging and no utm still counts as a fresh visit: source google. */
   var k = 'alive_attr', cur = qp('utm_source');
+  var ids = {gclid: qp('gclid'), gbraid: qp('gbraid'), wbraid: qp('wbraid'), fbclid: qp('fbclid')};
+  var gAd = ids.gclid || ids.gbraid || ids.wbraid, mAd = ids.fbclid;
   try{
-    if(cur){
-      var fresh = {source: cur, medium: qp('utm_medium'), campaign: qp('utm_campaign')};
+    if(cur || gAd || mAd){
+      var fresh = {source: cur || (gAd ? 'google' : 'facebook'), medium: qp('utm_medium') || (cur ? null : 'cpc'), campaign: qp('utm_campaign'),
+                   term: qp('utm_term'), content: qp('utm_content'),
+                   gclid: ids.gclid, gbraid: ids.gbraid, wbraid: ids.wbraid, fbclid: ids.fbclid, at: Date.now()};
       localStorage.setItem(k, JSON.stringify(fresh));
       return fresh;
     }
@@ -1557,7 +1577,7 @@ var TIPS = {
   turnaround:['Turnaround', 'Counted in business days, Monday to Friday, skipping the days we are closed, after you approve your proof. Order before 4 PM and today counts as day one. Rush moves you up the queue. Woven hem tags add 5 business days.'],
   payment:['Payment', 'You pay securely by card through Stripe. We email a proof before anything prints. Custom orders are made for you, so they can’t be returned — but if we get it wrong, we reprint it.'],
   shipping:['Shipping', 'Free Shipping anywhere in the lower 48 states (not Alaska, Hawaii or US territories). Delivery dates come from FedEx and start the day your order ships. Need it faster? Pick 2Day or overnight at checkout for an extra charge. Or pick it up free at our North Las Vegas shop.'],
-  tax:['Sales tax', 'Nevada sales tax is added at payment.']
+  tax:['Sales tax', 'We show an estimate at the Las Vegas rate (8.375%). The exact tax is worked out on the payment page from your address. Tax exempt? Tick the box and we verify your certificate.']
 };
 function tip(keys){ return '<button type="button" class="qi" data-tip="' + keys + '" aria-label="How this works">?</button>'; }
 function openBox(inner, cls){
@@ -1982,6 +2002,24 @@ function totals(){
   return {base:+(base + inc).toFixed(2), addons:+(withAdd - base).toFixed(2), rush:+(fin - withAdd).toFixed(2), total:tot, shipIncluded:inc,
           ship:sh.cost, boxes:sh.boxes, upgrade:sh.upgrade, off:off, grand:+(tot + sh.cost - off).toFixed(2),
           pieces:S.items.reduce(function(t, it){ return t + (it.qty|0); }, 0)};
+}
+/* Estimated sales tax (14 Dec 2026). Display only: the order payload still
+   sends tax 0 and Stripe works out the real tax on the payment page (see
+   buildOrderPayload). Shown so the customer sees a number before paying
+   instead of "At payment". Clark County rate, used for pickup and Nevada
+   addresses; other states show "At payment". Update if the rate changes. */
+var EST_TAX_RATE = 0.08375;
+function estTax(base, stage){
+  if(S.form.taxExempt) return null;
+  var st = String(S.form.state || '').trim();
+  var nv = S.ship === 'pickup' || /^(nv|nevada)$/i.test(st) || (stage === 'cart' && !st);
+  return nv ? +(base * EST_TAX_RATE).toFixed(2) : null;
+}
+function taxRows(base, stage){
+  var tx = estTax(base, stage);
+  if(S.form.taxExempt) return '<div class="row"><span>Sales tax' + tip('tax') + '</span><b class="num">Exempt (we verify)</b></div>';
+  if(tx === null) return '<div class="row"><span>Sales tax' + tip('tax') + '</span><b class="num">At payment</b></div>';
+  return '<div class="row"><span>Est. sales tax' + tip('tax') + '</span><b class="num">' + money(tx) + '</b></div>';
 }
 function rushExtra(key){
   var withAdd = sum(function(it){ return priceItem(it, priceable(it) ? S.addon : it.addons, priceable(it) ? 'std' : it.rush).line; });
@@ -2483,8 +2521,8 @@ function renderCart(t, promo){
       (t.rush ? '<div class="row"><span>' + (S.rush === 'rush' ? '7-day rush (+15%)' : '5-day rush (+25%)') + '</span><b class="num">' + money(t.rush) + '</b></div>' : '') +
       promoRow(promo, offC, t) +
       '<div class="row"><span>Shipping' + tip('shipping') + '</span><b class="num free">Free Shipping</b></div>' +
-      '<div class="row"><span>Sales tax</span><b class="num">At payment</b></div>' +
-      '<div class="row big"><span>Total</span><span class="v num">' + money(sub) + '</span></div>' +
+      taxRows(sub, 'cart') +
+      '<div class="row big"><span>' + (estTax(sub, 'cart') !== null ? 'Est. total' : 'Total') + '</span><span class="v num">' + money(+(sub + (estTax(sub, 'cart') || 0)).toFixed(2)) + '</span></div>' +
       '<div class="shipnote">Free Shipping to the lower 48 states, or free pickup at our shop.</div>' +
       '<div class="row due"><span>Ready to ship</span><b class="num">' + esc(fmtDate(readyDate(S.rush))) + '</b></div>' +
       '<div class="cartship">Free Shipping · Rush options at checkout</div>' +
@@ -2526,12 +2564,13 @@ function renderDetails(t, pickup, promo){
       promoRow(promo, t.off, t) +
       '<div class="row"><span>' + (pickup ? 'Pickup at our shop' : 'Shipping') + tip('shipping') + '</span><b class="num free">' + (pickup ? 'Free' : 'Free Shipping') + '</b></div>' +
       (t.upgrade ? '<div class="row"><span>Faster shipping · ' + esc(t.upgrade.name) + '</span><b class="num">+' + money(t.upgrade.amount) + '</b></div>' : '') +
-      '<div class="row"><span>Sales tax' + tip('tax') + '</span><b class="num">' + (S.form.taxExempt ? 'Exempt (we verify)' : 'At payment') + '</b></div>' +
-      '<div class="row big"><span>Total</span><span class="v num">' + money(t.grand) + '</span></div>' +
+      taxRows(t.grand, 'details') +
+      '<div class="row big"><span>' + (estTax(t.grand, 'details') !== null ? 'Est. total' : 'Total') + '</span><span class="v num">' + money(+(t.grand + (estTax(t.grand, 'details') || 0)).toFixed(2)) + '</span></div>' +
       keyDateRow() +
       (S.err ? '<div class="warn">' + S.err + '</div>' : '') +
       '<button class="cta submit-d" type="button" data-submit="1"' + (S.busy ? ' disabled' : '') + '>' + (S.busy ? 'Starting secure checkout…' : 'Pay &amp; place order') + '</button>' +
-      '<div class="paynote">Secure payment by Stripe · proof before we print' + tip('payment') + '</div>' + RATING +
+      '<div class="paynote">Secure payment by Stripe · proof before we print' + tip('payment') + '</div>' +
+      quoteBlock() + RATING +
     '</div>' + orderList;
   root.innerHTML = stepper() +
     '<div class="wrap"><div class="co">' +
@@ -2890,6 +2929,7 @@ function wire(){
   root.querySelectorAll('[data-edit]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); nav(a.getAttribute('href')); }; });
   root.querySelectorAll('[data-reup]').forEach(function(b){ b.onclick = function(){ reupload(b.dataset.reup); }; });
   root.querySelectorAll('#co-submit,[data-submit]').forEach(function(b){ b.onclick = submit; });
+  root.querySelectorAll('[data-quote]').forEach(function(b){ b.onclick = requestQuote; });
   root.querySelectorAll('[data-next]').forEach(function(b){ b.onclick = function(){
     if(staleItems().length){ S.err = 'One item in your cart has an old price. Remove it and add it again, then continue.'; render(); scrollToEl(root.querySelector('.stale')); return; }
     goStage('details'); }; });
@@ -2924,6 +2964,53 @@ function wire(){
   }; });
 }
 
+/* "Email me a quote to approve" (14 Dec 2026). For buyers who cannot pay by
+   card on the spot (a boss or office has to sign off, they want ACH, a PO or
+   a deposit). Sends the cart and their details to ALIVE OS, which makes a
+   lead, a customer and a DRAFT quote with these lines and gives the rep a task.
+   The rep checks it and sends it; the customer approves and pays on the quote
+   page (card, ACH or 50% deposit). Nothing is charged here, and the cart
+   stays so they can still pay now. */
+function quoteBlock(){
+  var q = S.quote || {};
+  if(q.sent) return '<div class="quoteask sent"><b>Quote request sent' + (q.no ? ' · #' + esc(q.no) : '') + '</b>' +
+    (q.rep ? esc(q.rep) + ' will' : 'We will') + ' email your quote to ' + esc(S.form.email || 'you') + ' within 1 business day. Approve it and pay by card or bank transfer from the quote. Questions? Call ' + esc(CONFIG.phone) + '.</div>';
+  return '<div class="quoteask">' +
+    (q.err ? '<div class="warn">' + esc(q.err) + '</div>' : '') +
+    '<button type="button" class="linkbtn" data-quote="1"' + (q.busy ? ' disabled' : '') + '>' + (q.busy ? 'Sending…' : 'Need approval first? Email me a quote') + '</button>' +
+    '<p>We email a quote with these items. Approve it and pay by card or bank transfer when you are ready.</p></div>';
+}
+function requestQuote(){
+  if(S.quote && (S.quote.busy || S.quote.sent)) return;
+  var bad = {};
+  Object.keys(REQUIRED).forEach(function(k){ if(!String(S.form[k]||'').trim()) bad[k] = REQUIRED[k]; });
+  if(S.form.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(S.form.email.trim())) bad.email = 'That email does not look right';
+  if(String(S.form.phone||'').replace(/\D/g, '').length < 10 && !bad.phone) bad.phone = 'A 10-digit phone number, please';
+  if(Object.keys(bad).length){
+    S.bad = bad; S.quote = {err:'Add your name, email and phone above and we will send the quote.'}; render();
+    scrollToEl(root.querySelector('.f.bad')); return;
+  }
+  var a = {}; try{ a = attribution() || {}; }catch(e){}
+  var f = S.form, sp = stripePromo();
+  var body = {name:f.name, email:f.email, phone:f.phone, company:f.company || '',
+    delivery: S.ship === 'pickup' ? 'pickup' : 'ship', zip: S.ship === 'pickup' ? '' : (f.zip || ''),
+    note: f.notes || '', needBy: ymd(readyDate(S.rush)), promo: sp ? sp.code : '', taxExempt: !!f.taxExempt,
+    items: S.items.map(function(it){ var c = Object.assign({}, it); delete c.mock; return c; }),
+    utm: {utm_source:a.source || '', utm_medium:a.medium || '', utm_campaign:a.campaign || '', utm_term:a.term || '', utm_content:a.content || '',
+          gclid:a.gclid || '', gbraid:a.gbraid || '', wbraid:a.wbraid || '', fbclid:a.fbclid || ''},
+    page: (function(){ try{ return window.top.location.href; }catch(e){ return window.location.href; } })(), hp:''};
+  S.quote = {busy:true}; render();
+  /* text/plain keeps this a "simple" request (no CORS preflight). */
+  fetch(ORDERS_BASE + '/api/quote-request', {method:'POST', headers:{'Content-Type':'text/plain;charset=UTF-8'}, body:JSON.stringify(body)})
+    .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return {ok:r.ok, j:j}; }); })
+    .then(function(res){
+      if(res.ok && res.j.ok){
+        S.quote = {sent:true, no:res.j.quote || '', rep:res.j.rep || ''};
+        track('generate_lead', {currency:'USD', value:totals().grand, lead_source:'checkout_quote'});
+      } else S.quote = {err:(res.j && res.j.error) || 'That did not go through. Please try again, or call ' + CONFIG.phone + '.'};
+      render();
+    }, function(){ S.quote = {err:'That did not go through. Please try again, or call ' + CONFIG.phone + '.'}; render(); });
+}
 var REQUIRED = {name:'Please tell us your name', email:'We need an email to send your proof to', phone:'A phone number helps us reach you quickly'};
 function validate(){
   S.bad = {};
