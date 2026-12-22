@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:25:31Z",
+ "generated_at": "2026-12-22T20:54:29Z",
  "source": "PCNA PromoStandards",
  "pricing": "coded all-in incl. setup, run, freight",
  "product_count": 73,
@@ -144,8 +144,8 @@
    "brand": "Bullet",
    "category": "Drinkware",
    "subcategory": "",
-   "description": "The Carol 30oz RPET Single Wall Sports Bottle features single-wall construction and a straw lid. The body of the bottle is made from 100% recycled plastic and is perfect for workouts, travel, school, the office, and everyday use. Its lightweight single-wall design makes it easy to carry wherever your day takes you, while the generous 30oz capacity helps you stay refreshed longer. Through a partnership with 1% For The Planet, one percent of sales of EcoSmart products will be donated to environmental nonprofits. Hand wash only. This product is not for hot beverages over 140 °F. 30oz Capacity.",
-   "desc": "The Carol 30oz RPET Single Wall Sports Bottle features single-wall construction and a straw lid. The body of the bottle is made from 100% recycled plastic and is perfect for workouts, travel, school, the office, and everyday use. Its lightweight single-wall design makes it easy to carry wherever your day takes you, while the generous 30oz capacity helps you stay refreshed longer. Through a partnership with 1% For The Planet, one percent of sales of EcoSmart products will be donated to environmental nonprofits. Hand wash only. This product is not for hot beverages over 140 °F. 30oz Capacity.",
+   "description": "The Carol 30oz RPET Single Wall Sports Bottle features single-wall construction and a straw lid. The body of the bottle is made from 100% recycled plastic and is perfect for workouts, travel, school, the office, and everyday use. Its lightweight single-wall design makes it easy to carry wherever your day takes you, while the generous 30oz capacity helps you stay refreshed longer. Through a partnership with 1% For The Planet, one percent of sales of EcoSmart products will be donated to environmental nonprofits. Hand wash only. This product is not for hot beverages over 140 °F. 30oz Capacity. Bulk Bulk Bulk Bulk Bulk Bulk",
+   "desc": "The Carol 30oz RPET Single Wall Sports Bottle features single-wall construction and a straw lid. The body of the bottle is made from 100% recycled plastic and is perfect for workouts, travel, school, the office, and everyday use. Its lightweight single-wall design makes it easy to carry wherever your day takes you, while the generous 30oz capacity helps you stay refreshed longer. Through a partnership with 1% For The Planet, one percent of sales of EcoSmart products will be donated to environmental nonprofits. Hand wash only. This product is not for hot beverages over 140 °F. 30oz Capacity. Bulk Bulk Bulk Bulk Bulk Bulk",
    "features": [
     "{080304} PLASTIC SPORT BOTTLES",
     "EA789579771A12D428DD0F1D38BE16B1",
@@ -3393,19 +3393,14 @@
      "hex": "#0C2340",
      "sku": "1625-85NY",
      "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_B_BACK.jpg",
+      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_Lifestyle.jpg",
+      "back_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_B_BACK.jpg",
       "gallery": [
        "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_D_FR_3446.jpg",
        "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_A_AL-1.jpg"
       ]
      },
-     "imprintBox": [
-      0.39,
-      0.4,
-      0.22,
-      0.3
-     ],
-     "_view": "_B_BACK"
+     "_view": "_LIFESTYLE"
     },
     {
      "name": "Orange",
@@ -3621,19 +3616,14 @@
      "hex": "#0C2340",
      "sku": "1625-85NY",
      "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_B_BACK.jpg",
+      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_Lifestyle.jpg",
+      "back_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_B_BACK.jpg",
       "gallery": [
        "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_D_FR_3446.jpg",
        "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1625-85NY_A_AL-1.jpg"
       ]
      },
-     "imprintBox": [
-      0.39,
-      0.4,
-      0.22,
-      0.3
-     ],
-     "_view": "_B_BACK"
+     "_view": "_LIFESTYLE"
     },
     {
      "name": "Orange",
@@ -6270,8 +6260,8 @@
    "brand": "Hydro Flask",
    "category": "Drinkware",
    "subcategory": "",
-   "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk Bulk Bulk",
-   "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk Bulk Bulk",
+   "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
+   "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
    "features": [
     "{080102} VACUUM MUGS & TUMBLERS",
     "PRODUCT",
@@ -6294,49 +6284,6 @@
    "_maxInk": 1,
    "colors": [
     {
-     "name": "White",
-     "hex": "#FFFFFF",
-     "sku": "1601-93WH",
-     "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_B_FR.jpg",
-      "gallery": [
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_D_FR.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_D_FR_GRP.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93_WH_D_FR_GRP.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_A_AR-1.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_D_DET-1.jpg"
-      ]
-     },
-     "imprintBox": [
-      0.36,
-      0.5,
-      0.27,
-      0.33
-     ],
-     "_view": "_B_FR"
-    },
-    {
-     "name": "Black",
-     "hex": "#000000",
-     "sku": "1601-93BK",
-     "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_B_FR.jpg",
-      "gallery": [
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_FR.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_AR-1.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_DET-1.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_BACK.jpg"
-      ]
-     },
-     "imprintBox": [
-      0.36,
-      0.5,
-      0.27,
-      0.33
-     ],
-     "_view": "_B_FR"
-    },
-    {
      "name": "Cascade",
      "hex": "#519DE6",
      "sku": "1601-93CSD",
@@ -6356,24 +6303,6 @@
       0.33
      ],
      "_view": "_B_FR"
-    },
-    {
-     "name": "Harbor Blue",
-     "hex": "#434D5F",
-     "sku": "1601-93HBL",
-     "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93HBL_B_1.jpg",
-      "gallery": [
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93HBL_D_1.jpg"
-      ]
-     },
-     "imprintBox": [
-      0.37,
-      0.6,
-      0.24,
-      0.28
-     ],
-     "_view": "_B"
     }
    ],
    "_imprintBox": [
@@ -6421,8 +6350,8 @@
    "brand": "Hydro Flask",
    "category": "Drinkware",
    "subcategory": "",
-   "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk Bulk Bulk",
-   "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk Bulk Bulk",
+   "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
+   "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
    "features": [
     "{080102} VACUUM MUGS & TUMBLERS",
     "PRODUCT",
@@ -6445,49 +6374,6 @@
    "_maxInk": 1,
    "colors": [
     {
-     "name": "White",
-     "hex": "#FFFFFF",
-     "sku": "1601-93WH",
-     "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_B_FR.jpg",
-      "gallery": [
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_D_FR.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_D_FR_GRP.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93_WH_D_FR_GRP.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_A_AR-1.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93WH_D_DET-1.jpg"
-      ]
-     },
-     "imprintBox": [
-      0.36,
-      0.5,
-      0.27,
-      0.33
-     ],
-     "_view": "_B_FR"
-    },
-    {
-     "name": "Black",
-     "hex": "#000000",
-     "sku": "1601-93BK",
-     "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_B_FR.jpg",
-      "gallery": [
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_FR.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_AR-1.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_DET-1.jpg",
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_BACK.jpg"
-      ]
-     },
-     "imprintBox": [
-      0.36,
-      0.5,
-      0.27,
-      0.33
-     ],
-     "_view": "_B_FR"
-    },
-    {
      "name": "Cascade",
      "hex": "#519DE6",
      "sku": "1601-93CSD",
@@ -6507,24 +6393,6 @@
       0.33
      ],
      "_view": "_B_FR"
-    },
-    {
-     "name": "Harbor Blue",
-     "hex": "#434D5F",
-     "sku": "1601-93HBL",
-     "images": {
-      "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93HBL_B_1.jpg",
-      "gallery": [
-       "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93HBL_D_1.jpg"
-      ]
-     },
-     "imprintBox": [
-      0.37,
-      0.6,
-      0.24,
-      0.28
-     ],
-     "_view": "_B"
     }
    ],
    "_imprintBox": [
@@ -7172,8 +7040,8 @@
    "brand": "Bullet",
    "category": "Journals & Notebooks",
    "subcategory": "",
-   "description": "The 5.5\" x 8.5\" FSC Recycled Viper RPET Bound Notebook combines modern design with practical organization for meetings, note-taking, and everyday writing. Crafted with a recycled polyester front cover, it includes 80 sheets of FSC recycled paper for a smooth writing experience in a notebook designed for daily use. Thoughtfully designed for convenience, it features an elastic closure, ribbon page marker, and a spine-mounted pen loop made from 60% polyurethane and 40% recycled post-consumer polyester, keeping your writing essentials close at hand. By choosing this product, you're supporting environmental nonprofits through a partnership with 1% For The Planet.",
-   "desc": "The 5.5\" x 8.5\" FSC Recycled Viper RPET Bound Notebook combines modern design with practical organization for meetings, note-taking, and everyday writing. Crafted with a recycled polyester front cover, it includes 80 sheets of FSC recycled paper for a smooth writing experience in a notebook designed for daily use. Thoughtfully designed for convenience, it features an elastic closure, ribbon page marker, and a spine-mounted pen loop made from 60% polyurethane and 40% recycled post-consumer polyester, keeping your writing essentials close at hand. By choosing this product, you're supporting environmental nonprofits through a partnership with 1% For The Planet.",
+   "description": "The 5.5\" x 8.5\" FSC Recycled Viper RPET Bound Notebook combines modern design with practical organization for meetings, note-taking, and everyday writing. Crafted with a recycled polyester front cover, it includes 80 sheets of FSC recycled paper for a smooth writing experience in a notebook designed for daily use. Thoughtfully designed for convenience, it features an elastic closure, ribbon page marker, and a spine-mounted pen loop made from 60% polyurethane and 40% recycled post-consumer polyester, keeping your writing essentials close at hand. By choosing this product, you're supporting environmental nonprofits through a partnership with 1% For The Planet. Bulk Bulk",
+   "desc": "The 5.5\" x 8.5\" FSC Recycled Viper RPET Bound Notebook combines modern design with practical organization for meetings, note-taking, and everyday writing. Crafted with a recycled polyester front cover, it includes 80 sheets of FSC recycled paper for a smooth writing experience in a notebook designed for daily use. Thoughtfully designed for convenience, it features an elastic closure, ribbon page marker, and a spine-mounted pen loop made from 60% polyurethane and 40% recycled post-consumer polyester, keeping your writing essentials close at hand. By choosing this product, you're supporting environmental nonprofits through a partnership with 1% For The Planet. Bulk Bulk",
    "features": [
     "{070302} NOTEBOOKS AND JOURNALS",
     "9662C947CDD2AED3CAE3CEB24901EF48"
