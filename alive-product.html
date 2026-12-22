@@ -3111,7 +3111,7 @@ var EMBEDDED = window.self !== window.top;
 var QUOTE = qp('quote') === '1';
 /* ALIVE runs on aliveprintshop.app and the old workers.dev address (7 Dec 2026):
    answer whichever one opened this page. */
-var QUOTE_ORIGINS = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? ['http://127.0.0.1:8787'] : ['https://aliveprintshop.app', 'https://alive-orders.austin-662.workers.dev'];
+var QUOTE_ORIGINS = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? ['http://127.0.0.1:8787'] : ['https://aliveprintshop.app', 'https://alive-orders.austin-662.workers.dev', 'https://my.aliveprintshop.com'];   /* my.aliveprintshop.com: the customer portal's reorder prices (22 Dec 2026) */
 var QUOTE_ORIGIN = (function(){ try{ var a = location.ancestorOrigins; if(a && a.length && QUOTE_ORIGINS.indexOf(a[0]) > -1) return a[0]; }catch(e){} return QUOTE_ORIGINS[0]; })();
 function quoteOk(o){ if(QUOTE_ORIGINS.indexOf(o) < 0) return false; QUOTE_ORIGIN = o; return true; }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(m){
