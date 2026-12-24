@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:15:51Z",
+ "generated_at": "2026-12-24T20:12:34Z",
  "source": "S&S Activewear API v2",
  "brands": [
   "Imperial",
@@ -56,38 +56,6 @@
        173,
        981,
        828,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Royal/ Nantucket/ Grey",
-     "code": "75",
-     "hex": "#374158",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100599_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100599_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100599_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       174,
-       983,
-       826,
-       800
-      ],
-      "b": [
-       19,
-       170,
-       981,
-       830,
        800
       ]
      }
@@ -1529,38 +1497,6 @@
    "size_upcharges": {},
    "colors": [
     {
-     "name": "Black Cherry/ Deep Gold",
-     "code": "23",
-     "hex": "#6F2C3F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142133_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142133_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142133_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       201,
-       983,
-       799,
-       800
-      ],
-      "b": [
-       19,
-       184,
-       983,
-       816,
-       800
-      ]
-     }
-    },
-    {
      "name": "Black/ Black",
      "code": "03",
      "hex": "#1B151A",
@@ -1684,102 +1620,6 @@
        190,
        981,
        811,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Deep Gold/ Black",
-     "code": "24",
-     "hex": "#BBA370",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142134_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142134_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142134_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       201,
-       983,
-       801,
-       800
-      ],
-      "b": [
-       19,
-       180,
-       983,
-       820,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Forest Green/ Gold",
-     "code": "16",
-     "hex": "#09322F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142127_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142127_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142127_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       199,
-       981,
-       801,
-       800
-      ],
-      "b": [
-       19,
-       191,
-       983,
-       808,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Grass Green/ White",
-     "code": "26",
-     "hex": "#397E58",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142135_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142135_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142135_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       201,
-       981,
-       799,
-       800
-      ],
-      "b": [
-       19,
-       180,
-       981,
-       820,
        800
       ]
      }
@@ -1945,38 +1785,6 @@
      }
     },
     {
-     "name": "Olive Green/ Black",
-     "code": "45",
-     "hex": "#5D5D3D",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/129944_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/129944_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/129944_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       199,
-       983,
-       801,
-       800
-      ],
-      "b": [
-       19,
-       192,
-       983,
-       809,
-       800
-      ]
-     }
-    },
-    {
      "name": "Powder Blue/ Navy",
      "code": "47",
      "hex": "#3474A6",
@@ -2036,38 +1844,6 @@
        136,
        981,
        864,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Robins Egg/ White",
-     "code": "27",
-     "hex": "#9CDBD9",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142136_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142136_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142136_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       196,
-       981,
-       804,
-       800
-      ],
-      "b": [
-       19,
-       184,
-       981,
-       818,
        800
       ]
      }
@@ -2611,38 +2387,6 @@
      }
     },
     {
-     "name": "Khaki/ Charcoal",
-     "code": "24",
-     "hex": "#C3B091",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142145_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142145_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142145_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       187,
-       981,
-       815,
-       800
-      ],
-      "b": [
-       19,
-       179,
-       981,
-       821,
-       800
-      ]
-     }
-    },
-    {
      "name": "Navy/ White",
      "code": "65",
      "hex": "#252A36",
@@ -2669,38 +2413,6 @@
        19,
        179,
        983,
-       821,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Orange/ White",
-     "code": "66",
-     "hex": "#EA733E",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142146_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142146_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142146_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       177,
-       981,
-       823,
-       800
-      ],
-      "b": [
-       19,
-       179,
-       981,
        821,
        800
       ]
@@ -2862,38 +2574,6 @@
        190,
        981,
        810,
-       800
-      ]
-     }
-    },
-    {
-     "name": "White/ Orange-Orange",
-     "code": "16",
-     "hex": "#FFFFFF",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142150_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142150_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142150_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       182,
-       983,
-       818,
-       800
-      ],
-      "b": [
-       19,
-       179,
-       969,
-       823,
        800
       ]
      }
@@ -4341,36 +4021,6 @@
    "size_upcharges": {},
    "colors": [
     {
-     "name": "Earth Green",
-     "code": "54",
-     "hex": "#AED776",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/107206_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/107206_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": []
-     },
-     "crop": {
-      "f": [
-       19,
-       78,
-       981,
-       923,
-       800
-      ],
-      "b": [
-       19,
-       73,
-       981,
-       928,
-       800
-      ]
-     }
-    },
-    {
      "name": "Mustard",
      "code": "12",
      "hex": "#DDA300",
@@ -4636,7 +4286,7 @@
    "sale_start_date": null,
    "sale_end_date": null,
    "msrp": null,
-   "piece_weight_lbs": 0.28,
+   "piece_weight_lbs": 0.25,
    "product_status": "Regular",
    "discontinued": false,
    "available_sizes": [
@@ -4644,38 +4294,6 @@
    ],
    "size_upcharges": {},
    "colors": [
-    {
-     "name": "Black Cherry/ Deep Gold",
-     "code": "53",
-     "hex": "#6F2C3F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142138_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142138_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142138_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       17,
-       199,
-       983,
-       801,
-       800
-      ],
-      "b": [
-       19,
-       182,
-       983,
-       818,
-       800
-      ]
-     }
-    },
     {
      "name": "Black/ White",
      "code": "50",
@@ -5466,38 +5084,6 @@
        124,
        979,
        879,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Black Cherry",
-     "code": "56",
-     "hex": "#6F2C3F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142151_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142151_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142151_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       174,
-       983,
-       826,
-       800
-      ],
-      "b": [
-       19,
-       179,
-       983,
-       821,
        800
       ]
      }
@@ -6535,38 +6121,6 @@
      }
     },
     {
-     "name": "Olive Green",
-     "code": "54",
-     "hex": "#625D52",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142144_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142144_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142144_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       184,
-       981,
-       816,
-       800
-      ],
-      "b": [
-       19,
-       179,
-       983,
-       823,
-       800
-      ]
-     }
-    },
-    {
      "name": "White",
      "code": "00",
      "hex": "#FFFFFF",
@@ -6624,38 +6178,6 @@
    ],
    "size_upcharges": {},
    "colors": [
-    {
-     "name": "Black Cherry/ Black",
-     "code": "53",
-     "hex": "#6F2C3F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142155_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142155_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142155_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       233,
-       983,
-       769,
-       800
-      ],
-      "b": [
-       19,
-       236,
-       983,
-       764,
-       800
-      ]
-     }
-    },
     {
      "name": "Black/ White",
      "code": "50",
@@ -10058,38 +9580,6 @@
      }
     },
     {
-     "name": "Black Cherry",
-     "code": "56",
-     "hex": "#6F2C3F",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142160_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142160_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142160_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       177,
-       983,
-       823,
-       800
-      ],
-      "b": [
-       19,
-       187,
-       981,
-       813,
-       800
-      ]
-     }
-    },
-    {
      "name": "Breaker Blue",
      "code": "25",
      "hex": "#5D7079",
@@ -10565,38 +10055,6 @@
        145,
        977,
        850,
-       800
-      ]
-     }
-    },
-    {
-     "name": "Walnut",
-     "code": "62",
-     "hex": "#B59F88",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/142165_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/142165_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/142165_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       177,
-       983,
-       823,
-       800
-      ],
-      "b": [
-       19,
-       189,
-       983,
-       811,
        800
       ]
      }
@@ -12025,38 +11483,6 @@
      }
     },
     {
-     "name": "Glacier/ White",
-     "code": "12",
-     "hex": "#A4BCC2",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn.ssactivewear.com/Images/Color/100618_f_fl.jpg",
-      "back_flat": "https://cdn.ssactivewear.com/Images/Color/100618_b_fl.jpg",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn.ssactivewear.com/Images/Color/100618_d_fl.jpg"
-      ]
-     },
-     "crop": {
-      "f": [
-       19,
-       160,
-       981,
-       842,
-       800
-      ],
-      "b": [
-       19,
-       194,
-       983,
-       806,
-       800
-      ]
-     }
-    },
-    {
      "name": "Light Grey/ White",
      "code": "09",
      "hex": "#D3D3D3",
@@ -12946,7 +12372,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "6.5 oz./yd², (210 gm) 80/20 ring-spun cotton/polyester with 100% cotton 40 singles face yarn . Heather colors are 52/48 cotton/polyester. Camo colors are 80/20 cotton/polyester with 100% cotton 40 singles face yarn with water-based camouflage print. Pre-laundered. Split-stitched double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs. Tear away label (Tie-Dye Cotton Candy has a woven label) .",
+   "description": "6.5 oz./yd². (210 gm), 80/20 ring-spun cotton/polyester with 100% cotton 40 singles face yarn. Heather Colors is 52/48 ring-spun cotton/polyester . Camo Colors is 80/20 ring-spun cotton/polyester with 100% cotton 40 singles face yarn with water-based camouflage print. Pre-laundered. Standard fit. Twill neck tape. Split stitch double needle sewing on all seams. 1x1 ribbing at cuffs. Tear away label.",
    "case_price": 12.05,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -13253,7 +12679,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "6.5 oz./yd² (US), 10.8 oz./L yd (CA), 80/20 ring-spun cotton/polyester with 100% cotton face, 40 singles. Grey Heather is 52/48 cotton/polyester. Camo colors are water-based camouflaged print. Pre-laundered . Split-stitched double-needle sewing on all seams. 3/8” flat drawcord. Twill neck tape. 1x1 ribbing at cuffs. Sewn eyelets. Tear away label ( Tie-Dye Cotton Candy has a woven label) .",
+   "description": "6.5 oz./yd². (US), 10.8 oz./L yd (CA) (210 gm), Solid color & Tie-dyed are 80/20 ring-spun cotton/polyester with 100% cotton 40 singles face yarn. Heather Colors is 52/48 ring-spun cotton/polyester . Camo Colors is 80/20 ring-spun cotton/polyester with 100% cotton 40 singles face yarn with water-based camouflage print. Pre-laundered. Standard fit. Unlined hood. 3/8\" flat drawcord. Sewn eyelets. Twill neck tape. Split stitch double needle sewing on all seams. 1x1 ribbing at cuffs. Tear away label.",
    "case_price": 17.3,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -13763,7 +13189,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "6.5 oz./yd² (US), 11 oz./L yd (CA), 80/20 ring-spun cotton/polyester blend fleece with 100% cotton face, 40 singles. Charcoal Heather is 55/45 cotton/polyester. Gunmetal Heather is 65/35 cotton/polyester. Pre-laundered . Unisex, slim fit. Double-needle split stitched throughout. Unlined hood with nickel eyelets. Plastic tipped white round drawcord. Twill neck tape. White coil kissing zipper with nickel pull. 1x1 ribbing at cuffs, waistband & pocket openings. Split-pouch pockets. Tear away label.",
+   "description": "6.5 oz./yd² (US), 11 oz./L yd (CA) (210 gm), Solid Colors & Camo are 80/20 ring-spun cotton/polyester with 100% cotton 40 singles face yarn. Charcoal Heather is 55/45 ring-spun cotton/polyester. Gunmetal Heather is 65/35 ring-spun cotton/polyester . Pre-laundered . Slim fit. Unlined hood. Plastic tipped white round drawcord. Nickel eyelets. Twill neck tape. 1x1 ribbing at cuffs, waistband & pocket openings. #5 white coil kissing zipper with nickel pull. Split stitch double needle sewing on all seams. Tear away label.",
    "case_price": 18.18,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -14100,11 +13526,11 @@
   },
   {
    "style": "EXP100PFZ",
-   "name": "Independent Trading Co. Men's Puffer Jacket. EXP100PFZ",
+   "name": "Independent Trading Co. Men's Hyper-Loft Puffer Jacket. EXP100PFZ",
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "100% nylon exterior shell. 100% polyester lining, 60 gm hyper-loft poly fill insulation. Wind- and water-resistant. #5 reverse coil zippers at chest and pockets. Packable pocket with #3 reverse coil zipper. Capped elastic sleeve cuffs. Locker loop at wearer's back neck. Plastic cinche toggle at wearer's right side waist. Chest pocket for concealed embroidery access. Tear away label.",
+   "description": "100% nylon exterior shell. 60gm Hyper-Loft poly fill insulation. 100% polyester lining. Standard fit. #5 reverse coil zippers. Packable chest pocket. Concealed embroidery access. Capped elastic sleeve cuff. Locker loop. Plastic cinch toggle. Tear away label.",
    "case_price": 36.36,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -14338,11 +13764,11 @@
   },
   {
    "style": "EXP120PFV",
-   "name": "Independent Trading Co. Men's Puffer Vest. EXP120PFV",
+   "name": "Independent Trading Co. Men's Hyper-Loft Puffer Vest. EXP120PFV",
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "100% nylon exterior shell. 100% polyester lining, 60 gm hyper-loft poly fill insulation. Wind- and water-resistant. #5 reverse coil zippers at chest and pockets. Packable into chest pocket with reverse coil zipper . Capped elastic armhole binding. Locker loop at wearer's back neck. Plastic cinche toggle at wearer's right side waist. Chest pocket for concealed embroidery access. Tear away label.",
+   "description": "100% nylon exterior shell. 60gm Hyper-Loft poly fill insulation. 100% polyester lining. Standard fit. #5 reverse coil zippers. Packable chest pocket. Concealed embroidery access. Capped elastic sleeve openings. Locker loop. Plastic cinch toggle. Tear away label.",
    "case_price": 27.14,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -14411,7 +13837,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "8 oz./yd².,60/35/5 cotton/polyester/spandex. Four-way stretch French terry fabric for increased mobility. 100% ring-spun cotton face yarn. Pre-laundered fabric. Reverse coil zipper. Hip height body length. Drop shoulder. Tear away label.",
+   "description": "8 oz./yd². (280gm), 60/35/5 ring-spun cotton/polyester/spandex with 100% ring-spun cotton face yarn. Four-way stretch French terry. Pre-laundered . Standard fit. Reverse coil zipper. Hip height body length. Drop shoulder. Tear away label.",
    "case_price": 13.45,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -15201,7 +14627,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "8.5 oz./yd², (280gm) 60/35/5 cotton/polyester/spandex. Four-way stretch French Terry fabric for increased mobility . Standard fit. 100% ring-spun cotton face yarns for printability. Pre-laundered fabric to reduce shrinking. Sewn eyelets. Flat drawcord with capped tip. Double layer 3-panel hood. 320gm 1x1 ribbing at cuff and waistband. Hidden welt pockets. Tear away label.",
+   "description": "8.5 oz./yd², (280gm) 60/35/5 ring-spun cotton/polyester/spandex with 100% ring-spun cotton face yarn. Moisture-management. Four-way stretch French Terry. Pre-laundered. Standard fit. Double layer three panel hood. Sewn eyelets. Flat drawcord with silicone tip. 320gm 1x1 ribbing at cuff and waistband. Hidden welt pockets. Tear away label.",
    "case_price": 15.65,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -15543,7 +14969,7 @@
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "13.8 oz./yd², (300 gm) 100% waterproof polyester shell bonded to 160gm micro fleece lining. Waterproof coating: 20,000 mm. Inner PU coating: breathability/permeability = 5,000. 3 panel scuba hood. #5 water-resistant zippers. Toggles at hood and bottom side seams. Antique nickel eyelets. Zippered left chest pocket and welt pockets (Concealed embroidery access for embellishing) . Media pocket. Tear away label.",
+   "description": "13.8 oz./yd², (300 gm) 100% waterproof polyester shell . Bonded to 160gm micro fleece lining. Waterproof coating: 20,000 mm. Inner PU coating: breathability/permeability = 5,000. Generous fit. Three panel hood. Antique nickel eyelets. Scuba neck. Neck taping. #5 reverse coil water-resistant zippers. Metal zipper pull with pull tab. Zipper garage. Zippered left chest pocket and welt pockets (Concealed embroidery access for embellishing) . Media pocket. Cinch toggles at hood and waistband. Tear away label.",
    "case_price": 38.69,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -15716,7 +15142,7 @@
    "brand": "Independent Trading Co.",
    "category": "Woven Shirts",
    "subcategory": "Wovens",
-   "description": "5.9 oz./yd², 60/40 cotton/polyester blend flannel. Button closure. Double front pockets with top flap opening. Rollup sleeve vents. Tear away label.",
+   "description": "5.9 oz./yd². (200gm), 60/40 cotton/polyester blend flannel. Standard fit. Button closure. Double front pockets with top flap opening. Rollup sleeve vents. Tear away label.",
    "case_price": 26.13,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -16235,8 +15661,8 @@
     "3XL"
    ],
    "size_upcharges": {
-    "3XL": 1.71,
-    "2XL": 1.71
+    "2XL": 1.71,
+    "3XL": 1.71
    },
    "colors": [
     {
@@ -16505,11 +15931,11 @@
   },
   {
    "style": "EXP54LWZ",
-   "name": "Independent Trading Co. Men's Lightweight Windbreaker Full-Zip Jacket. EXP54LWZ",
+   "name": "Independent Trading Co. Unisex Lightweight Windbreaker Jacket. EXP54LWZ",
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "2.5 oz./yd² (US) 4.5 oz./L yd (CA), 100% polyester fabric with interior water-resistant coating. Waterproof pressure resistance: 600 mm. No lining. Matte finish eyelets and zippers. #4 zipper with zipper pull & rubber zipper pull tab. Reversed zipper tape. Single layer body with fine mesh hood liner. Three panel hood. Scuba neck. Self-neck tape. Welt pockets with mesh pocket bags. Tightening toggle at waistband. Elastic cuffs. Locker loop in center back. Tear away label.",
+   "description": "2.5 oz./yd² (US) 4.5 oz./L yd (CA) (82 gm), 100% polyester fabric with interior water-resistant coating. Waterproof Pressure Resistance: 600 mm. No Lining . Standard fit. Three panel hood. Fine mesh hood liner. Scuba neck. Self-neck tape. Matte finish eyelets and zippers. #4 reverse coil zipper with rubber zipper pull tab. Reversed zipper tape. Welt pockets with mesh pocket bags. Bungee toggle at waistband. Elastic cuffs. Locker loop in center back. Tear away label.",
    "case_price": 16.5,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -16848,10 +16274,12 @@
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/79653_f_fl.jpg",
       "back_flat": "https://cdn.ssactivewear.com/Images/Color/79653_b_fl.jpg",
-      "front_model": null,
+      "front_model": "https://cdn.ssactivewear.com/Images/ModelColor/79653_omf_fl.jpg",
       "back_model": null,
       "side_model": null,
       "gallery": [
+       "https://cdn.ssactivewear.com/Images/ModelColor/79653_omb_fl.jpg",
+       "https://cdn.ssactivewear.com/Images/ModelColor/79653_oms_fl.jpg",
        "https://cdn.ssactivewear.com/Images/Color/79653_d_fl.jpg"
       ]
      },
@@ -17192,7 +16620,7 @@
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "10.6 oz./yd², (360gm) 100% cotton canvas shell. Hyper-loft 100% polyester quilted insulation lining. 3 panel hood. Heavy duty brass zippers. 2x2 ribbing at cuffs & waistband. Locker patch center back. 23'' wide hidden zipper for embroidery access. Tear away label.",
+   "description": "10.6 oz./yd². (360gm), 100% cotton canvas shell. 60gm Hyper-Loft poly fill insulation. 100% polyester lining. Generous fit . Three panel hood. Antique brass eyelets. 100% cotton drawcord. Interior back neck locker patch. Heavy duty antique brass zipper. #3 hidden embroidery access zipper. Articulated elbows. 2x2 cuff & waistband ribbing. Triple needle stitching. Tear Away Label.",
    "case_price": 43.45,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -17532,7 +16960,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Outerwear",
-   "description": "100% polyester fabric with interior water-resistant coating. Waterproof pressure resistance: 600 mm. Matte finish eyelets and zippers. #4 zipper with zipper pull . Reversed zipper tape. Single layer body with fine mesh hood liner. Three panel hood. Scuba neck. Self-neck tape. Tightening toggle at waistband. Elastic cuffs. Locker loop in center back. Tear away label.",
+   "description": "2.5 oz./yd² (US) 4.5 oz./L yd (CA) (82 gm), 100% polyester fabric with interior water-resistant coating. Waterproof Pressure Resistance: 600 mm. No Lining . Standard fit. Three panel hood. Fine mesh hood liner. Scuba neck. Self-neck tape. Matte finish eyelets and zippers. #4 reverse coil zipper with zipper pull string. Reversed zipper tape. Horizontal zipper pocket . Packs into the horizontal zipper pocket . Bungee toggle at waistband. Elastic cuffs. Locker loop in center back. Tear away label.",
    "case_price": 17.97,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -17703,7 +17131,7 @@
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Knits & Layering",
-   "description": "6.5 oz./yd², 100% polyester fleece. Unisex, regular fit. Two stripes down raglan sleeves. 1x1 ribbing at cuffs & waistband. Coil kissing zipper. Twill neck tape. Media pocket and eyelet. Tear away label.",
+   "description": "6.5 oz./yd². (220gm), 100% polyester fleece. Water-resistant. Moisture-management. Standard fit. Two stripes on raglan sleeves ( no stripes on Black/ Black ). 1x1 ribbing at cuffs & waistband. #5 coil kissing zipper. Nickel zipper pull. Twill neck tape. Media pocket . Tear away label.",
    "case_price": 20.14,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -17903,11 +17331,11 @@
   },
   {
    "style": "EXP90SHZ",
-   "name": "Independent Trading Co. Unisex Sherpa-Lined Hooded Sweatshirt. EXP90SHZ",
+   "name": "Independent Trading Co. Unisex Heavyweight Sherpa-Lined Hooded Sweatshirt. EXP90SHZ",
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA), 70/30 ring spun cotton/polyester blend French terry, 32 singles. 4.7 oz./yd² (US) 7.8 oz./L yd (CA), 100% polyester sherpa lined interior (The two fabrics, fleece and Sherpa lining are NOT bonded together) . Pre-laundered . Unisex fit. Split stitch double needle sewing. 1x1 ribbing at cuffs & waistband. Antique nickel eyelets with antique nickel tipped flat drawcord. Two drawcords (1-dyed-to-match & 1-Natural). #5 antique nickel exposed zipper. Media pocket & eyelet in front pocket. Thumbhole on cuffs. Twill neck tape. Tear away label.",
+   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA) (250gm), 70/30 ring-spun cotton/polyester blend French terry, 32 singles face yarn. 4.7 oz./yd² (US) 7.8 oz./L yd (CA), 100% polyester sherpa lined interior (The two fabrics, fleece and Sherpa lining are NOT bonded together) . Pre-laundered . Unisex fit. Split stitch double needle sewing. Twill neck tape. Antique nickel eyelets. Two drawcords (1-dyed-to-match & 1-Natural). Antique nickel tipped flat drawcord. #5 antique nickel exposed zipper. 1x1 ribbing at cuffs & waistband. Media pocket & eyelet in front pocket. Thumbholes at cuffs. Tear away label.",
    "case_price": 25.12,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -18003,11 +17431,11 @@
   },
   {
    "style": "EXP94NAW",
-   "name": "Independent Trading Co. Men's Nylon Anorak. EXP94NAW",
+   "name": "Independent Trading Co. Men's Heavyweight Water-Resistant Windbreaker Anorak Jacket. EXP94NAW",
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "100% nylon 330D with interior PU waterproof coating. Nylon outer shell: waterproof coating = level 3. Inner PU coating: breathability/permeability = 5,000. Water pressure resistance = 10,000 mm. Dyed to match neck taping. #5 dyed-to-match body coil zipper. Matte metal zipper pull. Rubber zipper pull tab. Zipper garage. Single layer body with fine mesh hood liner. Matte nickel metal eyelets. Three panel hood. Scuba neck. Round poly drawcord. Hidden snaps inside front pocket flap. Side slit pockets. Tightening toggle at waistband. Elastic cuffs. Tear away label.",
+   "description": "150gm, 100% nylon 320 denier with interior PU waterproof coating. Nylon outer shell is waterproof coating = level 3. Inner PU coating is breathability/permeability = 5,000. Water pressure resistance = 10,000 mm. Standard fit. Three panel hood. Fine mesh hood liner. Matte nickel metal eyelets. Round poly drawstring. DTM neck taping. Scuba neck. #5 DTM body coil zipper. Matte metal zipper pull. Rubber zipper pull tab. Zipper garage. Hidden snaps inside front pocket flap. Side slit pockets. Elastic cuffs. Tightening toggle at waistband. Tear away label.",
    "case_price": 25.99,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -18210,11 +17638,11 @@
   },
   {
    "style": "EXP95NB",
-   "name": "Independent Trading Co. Men's Water-Resistant Hooded Windbreaker. EXP95NB",
+   "name": "Independent Trading Co. Men's Heavyweight Coaches Windbreaker Jacket. EXP95NB",
    "brand": "Independent Trading Co.",
    "category": "Outerwear",
    "subcategory": "Outerwear",
-   "description": "100% nylon 330D with interior PU waterproof coating. Nylon outer shell: waterproof coating = level 3. Inner PU coating: breathability/permeability = 5,000. Water pressure resistance = 10,000 mm. Classic fit. Unlined hood. No lining. Self-neck tape. Antique brass eyelets (black/black color = matte black metal eyelets). Antique brass 6 snap front closure (black/black color = matte black metal snaps). Elastic cuffs. Underarm grommets. Drawcord closure at hood and bottom opening. Tear away label.",
+   "description": "150gm, 100% nylon 320 denier with interior PU waterproof coating. Nylon outer shell is waterproof coating = level 3. Inner PU coating is breathability/permeability = 5,000. Water pressure resistance = 10,000 mm. No lining. Standard fit. Unlined hood. Antique brass eyelets (black/black color = matte black metal eyelets). Self-neck tape. Underarm grommets. Antique brass six snap front closure (black/black color = matte black metal snaps). Elastic cuffs. Drawcord closure at hood and bottom opening. Tear away label.",
    "case_price": 26.12,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -18523,7 +17951,7 @@
    "brand": "Independent Trading Co.",
    "category": "Bottoms",
    "subcategory": "Bottoms",
-   "description": "8.5 oz./yd² (US) 14.2 oz./L yd (CA) 80/20 ring-spun cotton/polyester blend fleece with 100% cotton face . Grey Heather is 52/48 cotton/polyester. Elastic waistband with shoestring drawcord. Relaxed fit. 1x1 ribbing at ankle cuffs. Sewn eyelets. Sewn fly detail. Back pocket & jersey lined hand pockets. Tear away label.",
+   "description": "8.5 oz./yd². (US) 14.2 oz./L yd. (CA) (280 gm), 80/20 ring-spun cotton/polyester with 100% cotton face yarn. Grey Heather is 52/48 ring-spun cotton/polyester. Relaxed fit. Elastic waistband. Shoestring drawcord. Sewn eyelets. Sewn fly detail. Back pocket. Jersey lined hand pockets. 1x1 ribbing at ankle cuffs. Tear away label.",
    "case_price": 16.13,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -19535,7 +18963,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "8.5 oz./yd² (280gm) 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton face yarns on solid colors, 32 singles. Ash Heather is 70/30 cotton/polyester. Grey Heather is 52/48 cotton/polyester. Premium midweight. Oversized fit . Drop shoulder. No drawcord. Double layer single piece hood . Blindstitch sewing on all seams for an understated simplified design. 1x1 ribbing at cuff and waistband. Pouch pocket. Tear away label (woven label on Pigment Black).",
+   "description": "8.5 oz./yd². (280gm), 80/20 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Grey Heather is 52/48 ring-spun cotton/polyester. Ash Heather is 75/25 ring-spun cotton/polyester. 3-end fleece. Generous boxy fit . Double layer 1 piece hood. No drawcords. Twill neck tape. Drop shoulder. Blind stitch sewing on all seams. 350gm 1x1 ribbing. Tear away label (mill dye). Sewn woven label (pigment-dyed).",
    "case_price": 14.95,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -20564,10 +19992,12 @@
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/140119_f_fl.jpg",
       "back_flat": "https://cdn.ssactivewear.com/Images/Color/140119_b_fl.jpg",
-      "front_model": null,
+      "front_model": "https://cdn.ssactivewear.com/Images/ModelColor/140119_omf_fl.jpg",
       "back_model": null,
       "side_model": null,
       "gallery": [
+       "https://cdn.ssactivewear.com/Images/ModelColor/140119_omb_fl.jpg",
+       "https://cdn.ssactivewear.com/Images/ModelColor/140119_oms_fl.jpg",
        "https://cdn.ssactivewear.com/Images/Color/140119_d_fl.jpg"
       ]
      },
@@ -20907,7 +20337,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "10 oz./yd² (330 gm) 70/30 ring-spun cotton/polyester blend 3-end fleece with 100% cotton face yarn, 32 singles. Deadwood Tree Camo is 70/30 cotton/polyester . Heather colors are 52/48 cotton/polyester. Boxy fit with drop shoulder. No drawcord. Double layer 1-piece hood . Blind stitch sewing on all seams for an understated simplified design. Tear away label (woven label on Pigment Black).",
+   "description": "10 oz./yd². (330 gm) Solid & Pigment-Dyed colors are 70/30 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Heather colors are 52/48 ring-spun cotton/polyester. Deadwood Tree Camo is 70/30 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Darkwood Tree Camo is 75/25 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. 3-end fleece. Generous boxy fit. Double layer 1 piece hood. No drawcords. Twill neck tape. Drop shoulder. Blind stitch sewing on all seams. 1x1 ribbing. Tear away label (mill dye). Sewn woven label (pigment-dyed).",
    "case_price": 18.75,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -21497,11 +20927,11 @@
   },
   {
    "style": "IND330PANT",
-   "name": "Independent Trading Co. Unisex 10 oz. Heavyweight Fleece Joggers. IND330PANT",
+   "name": "Independent Trading Co. Unisex 10 oz. Heavyweight Fleece Pants. IND330PANT",
    "brand": "Independent Trading Co.",
    "category": "Bottoms",
    "subcategory": "Bottoms",
-   "description": "10 oz./yd²., 70/30 ring-spun cotton/polyester, 32 singles . 100% cotton face yarn. Elastic waistband and ankle cuffs. Interior shoestring drawcord. Sewn eyelets. Jersey lined hand pockets. No outseam for full leg screen prints. Tear away label.",
+   "description": "10 oz./yd². (330gm), 70/30 ring-spun cotton/polyester, 100% cotton 32 singles face yarn. Relaxed fit. Elastic waistband. Elastic ankle cuffs. Interior shoestring drawcord. Sewn eyelets. No outerseam (for full leg screen printing). Jersey lined welt pockets. Tear away label.",
    "case_price": 15.65,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -21566,7 +20996,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "10 oz./yd² (US) 16.7 oz./L yd (CA), 70/30 ring-spun cotton/polyester blend 3-end fleece with 100% cotton face, 32 singles (Solids & Houndstooth) . Deadwood Tree Camo is 70/30 cotton/polyester . Camo colors are 75/25 cotton/polyester, (Forest Camo, Black Camo, Tiger Camo, Army Camo, Snow Camo & Duck Camo) . Heather colors are 52/48 cotton/polyester, (Ash Heather, Charcoal Heather, Gunmetal Heather & Grey Heather) . Safety colors are 52/48 cotton/polyester with 65/35 polyester/cotton face yarn. Generous fit. Fleece lined hood. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs and waistband. Nickel eyelets. Tear away label .",
+   "description": "10 oz./yd² (US) 16.7 oz./L yd (CA) (330gm), 70/30 cotton/polyester with 100% cotton 32 singles face yarn. Heather colors are 52/48 cotton/polyester. Safety colors are 52/48 cotton/polyester. Deadwood Tree Camo is 70/30 cotton/polyester with 100% cotton 32 singles face yarn. All other Camo colors are 75/25 cotton/polyester with 100% cotton 32 singles face yarn. Generous fit. Fleece lined hood. Nickel eyelets. 100% cotton round braided drawcord (Solids)/ flat drawcord (Camo). Twill neck tape. 1x1 ribbing. Split stitch double needle sewing. Front pouch pocket. Tear away label.",
    "case_price": 16.85,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -23236,7 +22666,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "10 oz./yd² (US), 16.7 oz./L yd (CA), 70/30 ring-spun cotton/polyester blend fleece with 100% cotton face, 32 singles. Heather colors are 52/48 cotton/polyester. Forest Camo is 75/25 cotton/polyester. Generous fit. Fleece lined hood. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs and waistband. Nickel eyelets. #5 nickel kissing zipper. Tear away label .",
+   "description": "10 oz./yd² (US), 16.7 oz./L yd (CA) (330 gm), 70/30 cotton/polyester with 100% cotton 32 singles face yarn. Heather colors are 52/48 cotton/polyester. Camo colors are 75/25 cotton/polyester with 100% cotton 32 singles face yarn. Generous fit. Fleece lined hood. Nickel eyelets. Twill neck tape. 1x1 ribbing. Split stitch double needle sewing. #5 nickel kissing zipper. Tear away label.",
    "case_price": 21.7,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -23721,11 +23151,11 @@
   },
   {
    "style": "IND40RP",
-   "name": "Independent Trading Co. Unisex Raglan Hooded Sweatshirt. IND40RP",
+   "name": "Independent Trading Co. Unisex Lightweight Raglan Hooded Sweatshirt. IND40RP",
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7 oz./yd² (US), 11.7 oz (CA), 55/45 ring-spun cotton/polyester blend fleece. Slim fit. Raglan sleeves. Jersey lined hood with nickel eyelets. Split stitch double-needle sewing. Twill neck tape. 1x1 ribbing at cuffs and waistband. Pouch pocket. Tear away label.",
+   "description": "7 oz./yd² (US), 11.7 oz (CA) (230 gm), 55/45 ring-spun cotton/polyester blend fleece. Slim fit. Jersey lined hood. Nickel eyelets. Twill neck tape. Raglan sleeves. 1x1 cuff ribbing. Front pouch pocket. Split stitch double needle sewing. 1x1 waistband ribbing. Tear away label.",
    "case_price": 17.75,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -24032,7 +23462,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "12.5 oz./yd² (420gm), 75/25 ring-spun cotton/polyester 3-end fleece with 100% cotton face yarns on solid colors, 21 singles. Grey Heather is 52/48 ring-spun cotton/polyester. Premium heavyweight. Specialty yarns for a durable dry hand feel. Oversized fit . Drop shoulder. No drawcord. Double layer single piece hood . Blindstitch sewing on all seams for an understated simplified design. 100% cotton 1x1 ribbing at cuff and waistband. Tear away label (woven label on Pigment Black).",
+   "description": "12.5 oz./yd² (420gm), 75/25 cotton/polyester with 100% cotton 21 singles face yarn. Heather colors are 75/25 cotton/polyester. 3-end fleece. Pre-laundered fabric. Generous boxy fit . Double layer 1 piece hood. No drawcord. Drop shoulder. Blind stitch sewing on all seams. 500gm 1x1 ribbing. Front pouch pocket. Tear away label (mill dye). Sewn woven label (pigment-dyed).",
    "case_price": 22.05,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -24562,11 +23992,11 @@
   },
   {
    "style": "IND5000C",
-   "name": "Independent Trading Co. Unisex Legend Premium Heavyweight Cross-Grain Crewneck Sweatshirt. IND5000C",
+   "name": "Independent Trading Co. Unisex Legend Heavyweight Cross-Grain Crewneck Sweatshirt. IND5000C",
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "13.5 oz./yd² (US) 22.5 oz./L yd (CA), 70/30 ring-spun cotton/polyester 3-end fleece with 100% cotton face yarns on solid colors, 20 singles. Double ribbing side panels for stretch. Reverse coverstitch sewing on all seams for durability and a premium finish. Body panels sewn cross grain to limit shrinkage & shortening after wash. 520gm 100% cotton 1x1 ribbing at cuffs and waistband. Tear away woven label.",
+   "description": "13.5 oz./yd² (US) 22.5 oz./L yd (CA) (450gm), Solids & Grey Heather are 70/30 ring-spun cotton/polyester 100% cotton 21 singles face yarns. Charcoal Heather is 60/40 ring-spun cotton/polyester with cotton/polyester blend face yarn . 3-end fleece. Cross-grain body panels. Standard fit . Double ribbing side panels. 520gm, 100% cotton 1x1 ribbing. Reverse coverstitch sewing on all seams. Tear away label.",
    "case_price": 24.29,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -25039,11 +24469,11 @@
   },
   {
    "style": "IND5000P",
-   "name": "Independent Trading Co. Unisex Legend Premium Heavyweight Cross-Grain Hooded Sweatshirt. IND5000P",
+   "name": "Independent Trading Co. Unisex Legend Heavyweight Cross-Grain Hooded Sweatshirt. IND5000P",
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "13.5 oz./yd² (US) 22.5 oz./L yd (CA), 70/30 ring-spun cotton/polyester fleece with 100% cotton face yarns on solid colors, 20 singles . Double fleece lined hood. Antique silver eyelets. Heavy duty 100% cotton shoestring drawcord with antique silver tips. Double ribbing side panels for stretch. Reverse coverstitch sewing on all seams for durability and a premium finish. Body and hood panels sewn cross-grain to limit shrinkage & shortening after wash. 520gm 100% cotton 1x1 ribbing at cuffs and waistband. Tear away woven label.",
+   "description": "13.5 oz./yd² (US) 22.5 oz./L yd (CA) (450gm), Solids & Grey Heather are 70/30 ring-spun cotton/polyester 100% cotton 21 singles face yarns. Charcoal Heather is 60/40 ring-spun cotton/polyester with cotton/polyester blend face yarn. 3-end fleece. Cross-grain body & hood panels. Standard fit. Double fleece lined hood. Antique silver eyelets. 100% cotton shoestring drawcord. Antique silver drawcord tips. Double ribbing side panels. 520gm, 100% cotton 1x1 ribbing. Reverse coverstitch sewing on all seams. Front pouch pocket. Tear away label.",
    "case_price": 29.71,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -25909,11 +25339,11 @@
   },
   {
    "style": "INDDUFBAG",
-   "name": "Independent Trading Co. 29L Day Tripper Duffel Bag. INDDUFBAG",
+   "name": "Independent Trading Co. Day Tripper 29L Duffel Bag. INDDUFBAG",
    "brand": "Independent Trading Co.",
    "category": "Bags",
    "subcategory": "Bags",
-   "description": "10.5 oz./yd² (US), 17.5 oz/L yd (CA), (360 gm) 100% polyester. Waterproof interior PVC coating. Zipped mesh pocket on inside. Carrying handles. Removable shoulder strap.",
+   "description": "10.5 oz./yd². (US), 17.5 oz/L yd. (CA) (360 gm), 100% polyester. Waterproof interior PVC coating. Zipped mesh pocket on inside. Carrying handles. Removable shoulder strap.",
    "case_price": 16.72,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -26179,7 +25609,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "9.5 oz./yd²., 57/38/5 cotton/modal/spandex, 320gm fleece . Generous fit. Blind stitch sewing on all seams. 400gm 1x1 ribbing. Tear away label.",
+   "description": "9.5 oz./yd². (320gm), 57/38/5 cotton/modal/spandex. Generous fit. Blind stitch sewing on all seams. 400gm 1x1 ribbing. Tear away label.",
    "case_price": 24.75,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -26242,10 +25672,12 @@
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/134897_f_fl.jpg",
       "back_flat": "https://cdn.ssactivewear.com/Images/Color/134897_b_fl.jpg",
-      "front_model": null,
+      "front_model": "https://cdn.ssactivewear.com/Images/ModelColor/134897_omf_fl.jpg",
       "back_model": null,
       "side_model": null,
       "gallery": [
+       "https://cdn.ssactivewear.com/Images/ModelColor/134897_omb_fl.jpg",
+       "https://cdn.ssactivewear.com/Images/ModelColor/134897_oms_fl.jpg",
        "https://cdn.ssactivewear.com/Images/Color/134897_d_fl.jpg"
       ]
      },
@@ -26274,11 +25706,11 @@
   },
   {
    "style": "INDLUXHOOD",
-   "name": "Independent Trading Co. Lux Heavyweight Modal Hooded Sweatshirt. INDLUXHOOD",
+   "name": "Independent Trading Co. Unisex Lux Heavyweight Modal Hooded Sweatshirt. INDLUXHOOD",
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "9.5 oz./yd²., 57/38/5 cotton/modal/spandex, 320gm fleece . Generous boxy fit. Double layer one piece hood. Drop shoulder. No drawcords. Blind stitch sewing on all seams. 400gm 1x1 ribbing. Tear away label.",
+   "description": "9.5 oz./yd². (320gm), 57/38/5 cotton/modal/spandex, 320gm fleece . 320gm 4-way stretch fleece. Generous boxy fit. Double layer 1 piece hood. Drop shoulder. No drawcords. Blind stitch sewing on all seams. 400gm 1x1 ribbing. Front pouch pocket. Tear away label.",
    "case_price": 27.1,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -26341,10 +25773,12 @@
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/134935_f_fl.jpg",
       "back_flat": "https://cdn.ssactivewear.com/Images/Color/134935_b_fl.jpg",
-      "front_model": null,
+      "front_model": "https://cdn.ssactivewear.com/Images/ModelColor/134935_omf_fl.jpg",
       "back_model": null,
       "side_model": null,
       "gallery": [
+       "https://cdn.ssactivewear.com/Images/ModelColor/134935_omb_fl.jpg",
+       "https://cdn.ssactivewear.com/Images/ModelColor/134935_oms_fl.jpg",
        "https://cdn.ssactivewear.com/Images/Color/134935_d_fl.jpg"
       ]
      },
@@ -26377,7 +25811,7 @@
    "brand": "Independent Trading Co.",
    "category": "Infant & Toddler",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "6.5 oz./yd², 52/48 ring-spun cotton/polyester blend, 32 singles. Raglan sleeves. Unlined hood. Reverse coverstitch sewing. Twill neck tape. 1x1 ribbing at cuff, and waistband. Tear away label.",
+   "description": "6.5 oz./yd². (210 gm), 52/48 ring-spun cotton/polyester blend, 32 singles. Standard fit. Unlined hood. No drawcord. Raglan sleeves. Twill neck tape. 1x1 ribbing at cuff, and waistband. Split stitch double needle sewing. Tear away label.",
    "case_price": 8.21,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -27093,7 +26527,7 @@
    "brand": "Independent Trading Co.",
    "category": "Infant & Toddler",
    "subcategory": "Bottoms",
-   "description": "6.5 oz./yd², 52/48 ring-spun cotton/polyester blend, 32 singles. Relaxed fit. Elastic waistband. Flat drawcord. Sewn eyelets. Sewn fly detail. Back pocket. Jersey lined hand pockets. 1x1 ribbing at cuffs. Tear away label.",
+   "description": "6.5 oz./yd² (210 gm), 52/48 ring-spun cotton/polyester blend, 32 singles. Standard fit. Elastic waistband. Flat drawcord. Sewn eyelets. Sewn fly detail. Back pocket. Jersey lined hand pockets. 1x1 ribbing at ankle cuffs. Tear away label.",
    "case_price": 8.89,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -27925,7 +27359,7 @@
    "brand": "Independent Trading Co.",
    "category": "Youth",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "6.5 oz./yd² (US), 10.85 oz/L yd (CA) 52/48 ring-spun cotton/polyester blend, 32 singles. Raglan sleeves. Unlined hood. Reverse coverstitch sewing. Twill neck tape. No drawcord. 1x1 ribbing at cuffs and waistband. Tear away label.",
+   "description": "6.5 oz./yd² (US), 10.85 oz/L yd (CA) (210 gm), 52/48 ring-spun cotton/polyester blend, 32 singles. Standard fit. Unlined hood. No drawcord. Twill neck tape. Raglan sleeves. 1x1 ribbing at cuffs and waistband. Split stitch double needle sewing. Tear away label.",
    "case_price": 10.46,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -28617,7 +28051,7 @@
    "brand": "Independent Trading Co.",
    "category": "Youth",
    "subcategory": "Bottoms",
-   "description": "6.5 oz./yd², 52/48 ring-spun cotton/polyester blend, 32 singles. Relaxed fit. Elastic waistband. Flat drawcord. Sewn eyelets. Sewn fly detail. Back pocket. Jersey lined hand pockets. 1x1 ribbing at cuffs. Tear away label.",
+   "description": "6.5 oz./yd² (210 gm), 52/48 ring-spun cotton/polyester blend, 32 singles. Standard fit. Elastic waistband. Flat drawcord. Sewn eyelets. Sewn fly detail. Back pocket. Jersey lined hand pockets. 1x1 ribbing at ankle cuffs. Tear away label.",
    "case_price": 10.99,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -28881,7 +28315,7 @@
    "brand": "Independent Trading Co.",
    "category": "T-Shirts",
    "subcategory": "T-Shirts - Long Sleeve",
-   "description": "5.3 oz./yd²., 100% ring-spun cotton, 26 singles. Grey Heather is 60/40 cotton/polyester. Standard fit. 1x1 neck ribbing. Jersey neck taping. Side seams. Tear away label.",
+   "description": "5.3 oz./yd². (180gm), 100% ring-spun cotton, 26 singles. Grey Heather is 60/40 ring-spun cotton/polyester. Standard fit. 1x1 ribbing at neck and cuffs. Jersey neck taping. Side seams. Tear away label.",
    "case_price": 9.75,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -29349,7 +28783,7 @@
    "brand": "Independent Trading Co.",
    "category": "T-Shirts",
    "subcategory": "T-Shirts - Premium",
-   "description": "5.3 oz./yd², (180 gm) 100% ring-spun cotton, 26 singles. Grey Heather is 60/40 cotton/polyester. 1x1 ribbing. Jersey neck taping. Side seams. Tear away label.",
+   "description": "5.3 oz./yd². (180 gm), 100% ring-spun cotton, 26 singles. Grey Heather is 60/40 ring-spun cotton/polyester. Ash Grey is 80/20 ring-spun cotton/polyester. Standard fit. Jersey neck taping. 1x1 neck ribbing. Side seams. Tear away label.",
    "case_price": 7.0,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -30927,11 +30361,11 @@
   },
   {
    "style": "PRM20SRT",
-   "name": "Independent Trading Co. Women’s Lightweight California Wave Wash Fleece Shorts. PRM20SRT",
+   "name": "Independent Trading Co. Women’s California Wave Wash Fleece Shorts. PRM20SRT",
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Bottoms",
-   "description": "7 oz./yd², (230 gm) 55/45 ring-spun cotton/polyester blend 3-end fleece. Wave wash garment-washed for softness and unique color. Classic fit. Blindstitch & coverstitch sewing. Elastic waistband with shoestring drawcord. Sewn eyelets. Jersey lined hand pockets. Woven label.",
+   "description": "7 oz./yd², (230 gm) 55/45 ring-spun cotton/polyester blend 3-end fleece. Standard fit. Elastic waistband with shoestring drawcord. Sewn eyelets. Jersey lined hand pockets. Blindstitch & coverstitch sewing. Woven label.",
    "case_price": 10.91,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -31272,7 +30706,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7 oz./yd² (US) 11.7 oz./L yd (CA), 52/48 ring-spun cotton/polyester blend 3-end fleece. Wave wash garment-washed for softness and unique color. Classic fit. Raglan sleeves. Blindstitch & coverstitch. Sewn eyelets. Twill neck tape. Woven label.",
+   "description": "7 oz./yd², (230 gm) 52/48 ring-spun cotton/polyester blend 3-end fleece. Standard fit. Twill neck tape. Sewn eyelets. Raglan sleeves. Blind stitch& coverstitching sewing. Woven label.",
    "case_price": 22.1,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -31611,7 +31045,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7 oz./yd², 52/48 ring-spun cotton/polyester blend 3-end fleece. Wave wash garment-washed for softness and unique color. Classic fit . Raglan sleeves. Blindstitch & coverstitch sewing. Sewn eyelets. Antique nickel zipper. Twill neck tape. Woven label.",
+   "description": "7 oz./yd², (230 gm) 52/48 ring-spun cotton/polyester blend 3-end fleece. Standard fit. Twill neck tape. Sewn eyelets. Raglan sleeves. Antique nickel exposed zipper. Blind stitch& coverstitching sewing. Woven label.",
    "case_price": 21.6,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -31882,7 +31316,7 @@
    "brand": "Independent Trading Co.",
    "category": "Women's",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7 oz./yd², (230 gm) 52/48 ring-spun cotton/polyester blend 3-end fleece. Wave wash garment-washed for softness and unique color. Boxy fit. Set-in sleeves. No drawcord. Blindstitch. 1x1 ribbing at waist and sleeves. Twill neck tape. Tear away label.",
+   "description": "7 oz./yd², (230 gm) 52/48 ring-spun cotton/polyester blend 3-end fleece. Pigment Black is 80/20 ring-spun cotton/polyester. Boxy fit, hip height. Jersey lined hood. No drawcords. Twill neck tape. Drop shoulder. Blind stitch& coverstitching sewing. 1x1 ribbing at cuff & waistband. Woven label.",
    "case_price": 16.17,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -32263,7 +31697,7 @@
     "3XL"
    ],
    "size_upcharges": {
-    "2XL": 1.68,
+    "2XL": 0.63,
     "3XL": 1.68
    },
    "colors": [
@@ -32619,7 +32053,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "8 oz./yd² (US), 13.36 oz/L yd (CA), 52/48 ring-spun cotton/polyester blend, 32 singles. Unisex, slim fit. Reverse coverstitch sewing. Twill neck tape. 1x1 ribbing at neck, cuffs and waistband. Sewn eyelets. Self-fabric side panel inserts. Tear away label.",
+   "description": "8 oz./yd² (US), 13.36 oz/L yd (CA) (270gm), 52/48 ring-spun cotton/polyester blend, 32 singles . Slim fit. Unlined hood. Flat drawcords. Sewn eyelets. Twill neck tape. Raglan sleeves. Reverse coverstitch sewing. 1x1 ribbing at neck, cuffs and waistband. Self-fabric side panel inserts. Tear away label.",
    "case_price": 21.63,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -33164,7 +32598,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "8 oz./yd², 52/48 ring-spun cotton/polyester blend fleece, 32 singles. Unisex, slim fit. Raglan sleeves. Unlined hood. Reverse coverstitch sewing. Twill neck tape. 1x1 ribbing at cuffs and waistband. Sewn eyelets. Self-fabric side panel inserts. YKK antique nickel kissing zipper. Tear away label .",
+   "description": "8 oz./yd² (270 gm), 52/48 ring-spun cotton/polyester blend fleece, 32 singles. Slim fit. Unlined hood. Flat drawcord. Sewn eyelets. Twill neck tape. Raglan sleeves. #5 antique nickel kissing zipper. Reverse coverstitch sewing. 1x1 ribbing at cuffs and waistband. Self-fabric side panel inserts. Tear away label .",
    "case_price": 22.56,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -33426,7 +32860,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "9 oz./yd² (US) 15 oz./L yd (CA), 80/20 ring-spun cotton/polyester blend with 100% cotton face, 30 singles. Classic fit. Split stitch double needle sewing on all seams. Twill neck tape. 1x1 ribbing at neck, cuffs and waistband. Woven label.",
+   "description": "9 oz./yd² (US) 15 oz./L yd (CA) (300gm), 80/20 ring-spun cotton/polyester blend with 100% cotton 30 singles face yarn. Standard fit. Split stitch double needle sewing on all seams. Twill neck tape. 1x1 ribbing at neck, cuffs and waistband. Woven label.",
    "case_price": 20.17,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -34379,7 +33813,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "9 oz./yd² (US) 15 oz./L yd (CA), 80/20 ring-spun cotton/polyester blend with 100% cotton face, 30 singles. Classic fit. Jersey lined hood with sewn eyelets. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs and waistband. Dyed-to-match drawcord. Pouch pocket. Woven label.",
+   "description": "9 oz./yd² (US) 15 oz./L yd (CA), 80/20 ring-spun cotton/polyester blend with 100% cotton 30 singles face yarn. Standard fit. Jersey lined hood with sewn eyelets. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs and waistband. Dyed-to-match drawcord. Pouch pocket. Woven label.",
    "case_price": 22.95,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -35024,7 +34458,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "9 oz./yd² (US), 15 oz/L yd (CA), 80/20 ring-spun cotton/polyester blend with 100% cotton face, 30 singles. Unisex, classic fit. Jersey lined hood. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs and waistband. Sewn eyelets. Woven label.",
+   "description": "9 oz./yd² (US), 15 oz/L yd (CA) (300gm), 80/20 ring-spun cotton/polyester blend with 100% cotton 30 singles face yarn. Standard fit. Jersey lined hood with flat drawcord. Sewn eyelets. Split stitch double-needle sewing . Twill neck tape. 1x1 ribbing at cuffs and waistband. Woven label.",
    "case_price": 24.05,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -35093,7 +34527,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "9 oz./yd², (US), 15 oz/L yd (CA), 80/20 ring-spun cotton/polyester blend with 100% cotton face, 30 singles. Classic fit. Jersey lined hood. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at cuffs and waistband. Sewn eyelets. Woven label.",
+   "description": "9 oz./yd², (US), 15 oz/L yd (CA) (300 gm), 80/20 ring-spun cotton/polyester blend with 100% cotton 30 singles face yarn. Standard fit. Jersey lined hood. Sewn eyelets. Twill neck tape. 1x1 ribbing at cuffs and waistband. Split stitch double-needle sewing. Woven label.",
    "case_price": 24.99,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -35112,8 +34546,8 @@
     "3XL"
    ],
    "size_upcharges": {
-    "2XL": 2.0,
-    "3XL": 2.0
+    "3XL": 2.0,
+    "2XL": 2.0
    },
    "colors": [
     {
@@ -35672,7 +35106,7 @@
    "brand": "Independent Trading Co.",
    "category": "Bottoms",
    "subcategory": "Bottoms",
-   "description": "9 oz./yd², 80/20 ring-spun cotton/polyester blend with 100% cotton face, 30 singles. Relaxed fit. Elastic waistband with flat drawcord. 1x1 ribbing at ankle cuffs. Sewn eyelets. Sewn fly detail. Back pocket & jersey lined hand pockets. Woven label.",
+   "description": "9 oz./yd². (300gm), 80/20 ring-spun cotton/polyester blend with 100% cotton 30 singles face yarn. Relaxed fit. Elastic waistband with flat drawcord. Sewn eyelets. Sewn fly detail. Back pocket & jersey lined hand pockets. 1x1 ribbing at ankle cuffs. Woven label.",
    "case_price": 19.07,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -35909,7 +35343,7 @@
    "brand": "Independent Trading Co.",
    "category": "Bottoms",
    "subcategory": "Bottoms",
-   "description": "9 oz./yd², 80/20 ring-spun cotton/polyester blend with 100% cotton face, 30 singles. Relaxed fit . Elastic waistband with flat drawcord. 1x1 ribbing at ankle cuffs. Sewn eyelets. Sewn fly detail. Back pocket & jersey lined hand pockets. Woven label.",
+   "description": "9 oz./yd². (300gm), 80/20 ring-spun cotton/polyester blend with 100% cotton 30 singles face yarn. Relaxed fit . Elastic waistband with flat drawcord. Sewn eyelets. Sewn fly detail. Back pocket & jersey lined hand pockets. 1x1 ribbing at ankle cuffs. Woven label.",
    "case_price": 20.16,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -37114,7 +36548,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA), 55/45 ring-spun cotton/polyester blend fabric, 32 singles. Unisex fit. Loopback terry 3-end fabric. Antique silver eyelets. Double shoelace drawcords with antique silver metal tips. Choose from dyed-to-match or natural - easily remove one or keep them both. Single shoelace drawcord on Bone and White. Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
+   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA) (250gm), 55/45 ring-spun cotton/polyester blend fabric, 32 singles. Loopback terry 3-end fabric. Slim fit. Antique silver eyelets. Double shoelace drawcords with antique silver metal tips. Choose from dyed-to-match or natural - easily remove one or keep them both. Single shoelace drawcord on Bone and White. Antique silver drawcord tips. Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
    "case_price": 13.68,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -37557,7 +36991,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA) 55/45 ring-spun cotton/polyester blend fabric, 32 singles. Unisex fit. Loopback terry 3-end fabric. Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
+   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA) (250gm), 55/45 ring-spun cotton/polyester blend fabric, 32 singles. Loopback terry 3-end fabric. Slim fit. Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
    "case_price": 10.93,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -38000,7 +37434,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA), 55/45 ring-spun cotton/polyester blend fabric, 32 singles. Unisex fit. Loopback terry 3-endfabric. Antique silver eyelets, zipper & zipper pull. Double shoelace drawcords with antique silver metal tips. Choose from dyed-to-match or natural - easily remove one or keep them both . Single shoelace drawcord on Bone and White . Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
+   "description": "7.5 oz./yd² (US) 12.5 oz./L yd (CA) (250gm), 55/45 ring-spun cotton/polyester blend fabric, 32 singles. Loopback terry 3-end fabric. Slim fit. Antique silver eyelets. Double shoelace drawcords with antique silver metal tips. Choose from dyed-to-match or natural - easily remove one or keep them both. Single shoelace drawcord on Bone and White. Antique silver drawcord tips. Twill neck tape. Antique silver zipper & zipper pull. 1x1 ribbing at cuffs & waistband. Tear away label.",
    "case_price": 16.84,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -38133,10 +37567,12 @@
      "images": {
       "front_flat": "https://cdn.ssactivewear.com/Images/Color/89744_f_fl.jpg",
       "back_flat": "https://cdn.ssactivewear.com/Images/Color/89744_b_fl.jpg",
-      "front_model": null,
+      "front_model": "https://cdn.ssactivewear.com/Images/ModelColor/89744_omf_fl.jpg",
       "back_model": null,
       "side_model": null,
       "gallery": [
+       "https://cdn.ssactivewear.com/Images/ModelColor/89744_omb_fl.jpg",
+       "https://cdn.ssactivewear.com/Images/ModelColor/89744_oms_fl.jpg",
        "https://cdn.ssactivewear.com/Images/Color/89744_d_fl.jpg"
       ]
      },
@@ -39838,7 +39274,7 @@
    "brand": "Independent Trading Co.",
    "category": "Youth",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "8.5 oz./yd² (US) 14.1 oz./L yd (CA), (280gm) Solid Colors are 80/20 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Grey Heather is 75/25 ring-spun cotton/polyester. All other Heather Colors are 55/45 ring-spun cotton/polyester (Charcoal Heather & Royal Heather) . 3-end fleece. Standard fit. Split stitch double-needle sewing on all seams. Jersey lined hood, no drawcord. Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
+   "description": "8.5 oz./yd² (US) 14.1 oz./L yd (CA) (280gm), 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton 32 singles face yarn. Grey Heather is 75/25 ring-spun cotton/polyester. Charcoal Heather is 55/45 ring-spun cotton/polyester . Standard fit. Jersey lined hood. No drawcord. Twill neck tape. 1x1 ribbing at cuffs & waistband. Split stitch double-needle sewing on all seams. Tear away label.",
    "case_price": 10.35,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -40450,7 +39886,7 @@
    "brand": "Independent Trading Co.",
    "category": "Youth",
    "subcategory": "Fleece - Premium - Hood",
-   "description": "8.5 oz./yd² (US) 14.1 oz./L yd (CA), (280gm) Solid Colors are 80/20 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Grey Heather is 75/25 ring-spun cotton/polyester. All other Heather Colors are 55/45 ring-spun cotton/polyester (Charcoal Heather & Royal Heather) . 3-end fleece. Standard fit. Split stitch double-needle sewing on all seams. Jersey lined hood, no drawcord. #5 metal kissing zipper. Twill neck tape. 1x1 ribbing at cuffs & waistband. Tear away label.",
+   "description": "8.5 oz./yd² (US) 14.1 oz./L yd (CA) (280gm), 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton 32 singles face yarn. Grey Heather is 75/25 ring-spun cotton/polyester. Charcoal Heather is 55/45 ring-spun cotton/polyester. Standard fit. Jersey lined hood. No drawcord. Twill neck tape. #5 metal kissing zipper. 1x1 ribbing at cuffs & waistband. Split stitch double-needle sewing on all seams. Tear away label.",
    "case_price": 12.19,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -40748,7 +40184,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Core - Hood",
-   "description": "8.5 oz./yd² (US) 14.1 oz./L yd, (CA), (280gm) Solid Colors & Camo are 80/20 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Gunmetal Heather & Grey Heather are 75/25 ring-spun cotton/polyester. Ash Heather is 60/40 ring-spun cotton/polyester. All other Heather & Safety Colors are 55/45 ring-spun cotton/polyester. 3-end fleece. Standard fit. Jersey lined hood . Metal eyelets. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at collar, cuffs and waistband. Tear away label.",
+   "description": "8.5 oz./yd² (US) 14.1 oz./L yd, (CA), (280gm) Solid Colors & Camo are 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton 32 singles face yarn. Gunmetal Heather & Grey Heather are 75/25 ring-spun cotton/polyester with 32 singles face yarn. Ash Heather is 58/42 ring-spun cotton/polyester with 32 singles face yarn. All Other Heather Colors are 55/45 ring-spun cotton/polyester with 32 singles face yarn. Safety Colors are 55/45 ring-spun cotton/polyester. Standard fit. Jersey lined hood . Metal eyelets. Twill neck tape. Split stitch double-needle sewing on all seams. 1x1 ribbing at collar, cuffs and waistband. Tear away label.",
    "case_price": 9.5,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -42370,7 +41806,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Core - Hood",
-   "description": "8.5 oz./yd² (US) 14.1 oz./L yd, (CA), (280gm) Solid Colors are 80/20 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Gunmetal Heather & Grey Heather are 75/25 ring-spun cotton/polyester. All other Heather Colors are 55/45 ring-spun cotton/polyester (Charcoal Heather, Classic Navy Heather, & Army Heather) . 3-end fleece. Standard fit. Jersey lined hood . Metal eyelets. #5 metal kissing zipper. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at collar, cuffs and waistband. Tear away label.",
+   "description": "8.5 oz./yd² (US) 14.1 oz./L yd, (CA), (280gm) Solid Colors are 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton 32 singles face yarn. Gunmetal Heather & Grey Heather are 75/25 ring-spun cotton/polyester. All other Heather Colors are 55/45 ring-spun cotton/polyester (Charcoal Heather, Classic Navy Heather, & Army Heather) . Standard fit. Jersey lined hood . Metal eyelets. Twill neck tape. #5 metal kissing zipper. Split stitch double-needle sewing on all seams. 1x1 ribbing at collar, cuffs and waistband. Tear away label.",
    "case_price": 14.21,
    "case_sale_price": null,
    "sale_start_date": null,
@@ -42990,7 +42426,7 @@
    "brand": "Independent Trading Co.",
    "category": "Sweatshirts/Fleece",
    "subcategory": "Fleece - Premium - Crew",
-   "description": "8.5 oz./yd² (US) 14.1 oz./L yd, (CA), (280gm) Solid Colors are 80/20 ring-spun cotton/polyester with 100% cotton 32 singles face yarn. Grey Heather is 75/25 ring-spun cotton/polyester. 3-end fleece. Standard fit. #5 metal kissing zipper. Split stitch double-needle sewing on all seams. Twill neck tape. 1x1 ribbing at collar, cuffs and waistband. Tear away label.",
+   "description": "8.5 oz./yd² (US) 14.1 oz./L yd, (CA), (280gm), 80/20 ring-spun cotton/polyester 3-end fleece with 32 singles 100% cotton face yarn. Grey Heather is 75/25 ring-spun cotton/polyester with 32 singles face yarn. Ash Heather is 52/48 ring-spun cotton/polyester with 32 singles face yarn. Standard fit. Split stitch double-needle sewing on all seams. Twill neck tape. #5 metal kissing zipper. 1x1 ribbing at collar, cuffs and waistband. Tear away label.",
    "case_price": 11.92,
    "case_sale_price": null,
    "sale_start_date": null,
