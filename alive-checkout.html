@@ -21,9 +21,9 @@
 :root,#alive-flow{
   --bg:#f2f4f7;--surface:#fff;--surface2:#f7f8fa;
   --border:#e2e6eb;--border2:#c8cdd5;
-  --text:#0f1117;--text2:#4b5563;--text3:#9ca3af;
+  --text:#0f1117;--text2:#4b5563;--text3:#6b7280;
   --blue:#1b6cce;--blue-light:#eef4fc;--blue-mid:#a8c8f0;--blue-dark:#1558a8;
-  --green:#16a34a;--green-light:#f0fdf4;
+  --green:#15803d;--green-light:#f0fdf4;
   --amber:#b45309;--amber-light:#fffbeb;
   --ink:#0f1117;--r:8px;--r-lg:14px;--r-xl:20px;
   --disp:'Montserrat',sans-serif;--body:'Open Sans',sans-serif;
@@ -109,8 +109,8 @@
   overflow:hidden;position:relative;}
 #alive-flow .item-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;}
 #alive-flow .item h3{font-size:15px;font-weight:800;}
-#alive-flow .item dl{margin-top:5px;font-size:12.5px;color:var(--text2);display:grid;gap:2px;}
-#alive-flow .item dl b{color:var(--text);font-weight:600;}
+#alive-flow .item .dl{margin-top:5px;font-size:12.5px;color:var(--text2);display:grid;gap:2px;}
+#alive-flow .item .dl b{color:var(--text);font-weight:600;}
 #alive-flow .item .line{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-top:9px;}
 #alive-flow .item .line .amt{font-size:14px;font-weight:600;color:var(--text2);}   /* quiet: the Total is the one number that stands out */
 #alive-flow .item .rm{font-size:12px;color:var(--text3);text-decoration:underline;background:none;}
@@ -442,12 +442,12 @@
    per page load; later re-renders show it without the bounce. */
 #alive-flow .stp.has-disc{position:relative;}
 #alive-flow .disc-badge{position:absolute;left:calc(50% + 24px);top:2px;z-index:2;white-space:nowrap;
-  display:inline-flex;align-items:center;gap:4px;background:#16a34a;color:#fff;
+  display:inline-flex;align-items:center;gap:4px;background:#15803d;color:#fff;
   font-family:var(--disp);font-size:12.5px;font-weight:800;letter-spacing:.2px;line-height:1;
   padding:6px 9px 6px 7px;border-radius:999px;transform:rotate(-4deg);transform-origin:left center;
   box-shadow:0 2px 6px rgba(22,163,74,.28);pointer-events:none;}
 #alive-flow .disc-badge:before{content:"";position:absolute;left:-5px;top:50%;margin-top:-5px;
-  border-style:solid;border-width:5px 5px 5px 0;border-color:transparent #16a34a transparent transparent;}
+  border-style:solid;border-width:5px 5px 5px 0;border-color:transparent #15803d transparent transparent;}
 #alive-flow .disc-badge svg{width:13px;height:13px;flex:0 0 auto;}
 #alive-flow .disc-badge.pop{animation:aliveDiscPop .55s cubic-bezier(.34,1.7,.5,1) both;animation-delay:.25s;}
 @keyframes aliveDiscPop{0%{opacity:0;transform:scale(0) rotate(-12deg);}100%{opacity:1;transform:scale(1) rotate(-4deg);}}
@@ -2283,12 +2283,12 @@ function itemHtml(it){
   return '<div class="item">' +
     (mk ? '<button type="button" class="item-art mock" data-mock="' + esc(it.id) + '" aria-label="See your design larger">' + mk + '</button>'
         : '<div class="item-art">' + (it.productImage ? '<img src="' + esc(it.productImage) + '" alt="">' : '') + '</div>') +
-    '<div><h3>' + esc(it.productName || it.style) + '</h3><dl>' +
+    '<div><h3>' + esc(it.productName || it.style) + '</h3><div class="dl">' +
       '<div>Color: <b>' + esc(it.color || '—') + '</b></div>' +
       (sizes ? '<div>Sizes: <b>' + esc(sizes) + '</b></div>' : '') +
       '<div>' + (em ? 'Embroidery' : 'Decoration') + ': <b>' + esc(deco) + '</b></div>' +
       (it.artworkLater ? '<div>Artwork: <b>you’ll email it after ordering</b></div>' : '') +
-    '</dl>' +
+    '</div>' +
     (staleDeal(it) ? '<div class="stale">Our pricing on this item has changed. Please remove it and add it again to see today’s price. <a href="' + esc(CONFIG.pages[FLOW].product + '?style=' + encodeURIComponent(it.style || '')) + '" data-readd="1">Add it again &rarr;</a></div>' : '') +
     '<div class="line"><span>' + (it.qty|0) + ' pcs · ' + money(shippedUnit(it)) + '/pc' +
       '<span class="iacts"><a class="rm" href="' + esc(editUrl(it, 'artwork')) + '" data-edit="1">Edit design</a>' +

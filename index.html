@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alive Print Shop — Browse Products</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,9 +10,9 @@
 <style>
 :root{
   --blue:#1B6CCE; --blue-mid:#5294D9; --blue-light:#E8F1FB; --blue-dark:#1558A8;
-  --green:#1F8B4C; --green-light:#E5F4EC;
+  --green:#17733E; --green-light:#E5F4EC;
   --surface:#FFFFFF; --surface2:#F7F8FA; --border:#E2E5EC; --border2:#CBD2DB;
-  --text:#1A2330; --text2:#3D4A5C; --text3:#7B8696;
+  --text:#1A2330; --text2:#3D4A5C; --text3:#5F6B7A;
   --r:8px; --r-lg:12px;
   --sidebar-w:240px;
 }
@@ -140,19 +140,19 @@ html:not(.proj-embedded) .proj-bar{top:auto;bottom:0;}
   .proj-count{width:100%;}
   .proj-btn{flex:1;text-align:center;}
 }
-.card-badge{position:absolute;top:8px;left:8px;z-index:2;background:#16a34a;color:#fff;font-family:'Montserrat',sans-serif;font-size:10px;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;padding:4px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,0.2);display:inline-flex;align-items:center;gap:3px;line-height:1;}
+.card-badge{position:absolute;top:8px;left:8px;z-index:2;background:#15803d;color:#fff;font-family:'Montserrat',sans-serif;font-size:10px;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;padding:4px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,0.2);display:inline-flex;align-items:center;gap:3px;line-height:1;}
 /* Best Seller = brand blue (top 3). Most Popular = amber (next tier). */
 .card-badge.seller{background:var(--blue);}
-.card-badge.popular{background:#d97706;}
+.card-badge.popular{background:#b45309;}
 .card-badge.sale{background:#C8322B;}
 /* Featured-pick tags. Each says WHY this one is on screen. */
 .card-badge.soft{background:#7c3aed;}
 .card-badge.heavy{background:#0f766e;}
 .card-badge.tough{background:#92400e;}
-.card-badge.new{background:#0284c7;}
+.card-badge.new{background:#0369a1;}
 .card-badge.fan{background:#db2777;}
 .card-badge.premium{background:#111827;}
-.card-badge.trend{background:#ea580c;}
+.card-badge.trend{background:#c2410c;}
 .card-badge.fit{background:#4f46e5;}
 /* ── Load more: the first view is small on purpose; this reveals the rest ── */
 .loadmore-wrap{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:26px 16px 6px;}
