@@ -3172,10 +3172,18 @@ function deviceClass(){
    arrives without keeps it. That is last-touch, which is how an ad platform
    reports its own results. */
 function attribution(){
+  /* Click ids too (14 Dec 2026): Google's gclid/gbraid/wbraid and Meta's
+     fbclid ride along with the utm tags so a paid order can be matched to the
+     ad click that brought it (Google offline conversion import). A Google ad
+     with auto-tagging and no utm still counts as a fresh visit: source google. */
   var k = 'alive_attr', cur = qp('utm_source');
+  var ids = {gclid: qp('gclid'), gbraid: qp('gbraid'), wbraid: qp('wbraid'), fbclid: qp('fbclid')};
+  var gAd = ids.gclid || ids.gbraid || ids.wbraid, mAd = ids.fbclid;
   try{
-    if(cur){
-      var fresh = {source: cur, medium: qp('utm_medium'), campaign: qp('utm_campaign')};
+    if(cur || gAd || mAd){
+      var fresh = {source: cur || (gAd ? 'google' : 'facebook'), medium: qp('utm_medium') || (cur ? null : 'cpc'), campaign: qp('utm_campaign'),
+                   term: qp('utm_term'), content: qp('utm_content'),
+                   gclid: ids.gclid, gbraid: ids.gbraid, wbraid: ids.wbraid, fbclid: ids.fbclid, at: Date.now()};
       localStorage.setItem(k, JSON.stringify(fresh));
       return fresh;
     }
