@@ -315,7 +315,18 @@
   var GRID=null,GRID_ORIGIN='https://aliveprintshop.github.io',INPUTS=[];
   var PRODUCT_PAGE=/^\/insta-price/.test(location.pathname)||!!document.querySelector('iframe[src*="alive-product"]');
   function gridSend(m){try{GRID.contentWindow.postMessage(m,GRID_ORIGIN);}catch(e){}}
-  function gridSearch(q){gridSend({type:'alive-grid-search',q:q});}
+  function gridSearch(q){gridSend({type:'alive-grid-search',q:q});searchUrl(q);}
+  /* Shareable searches (Austin, 28 Dec 2026, like SanMar's ?q=nike%20crewneck): the address bar follows
+     what's typed, so the page's link can be copied and opens on the same search. Other parts of the link
+     (?b= brand, ?cat=) stay; only q and the #search- tag change. replaceState: no extra Back steps. */
+  function searchUrl(q){
+    try{
+      var u=new URL(location.href),w=String(q||'').trim();
+      if(w){u.searchParams.set('q',w);u.hash='search-'+norm(w).trim().replace(/\s+/g,'-');}
+      else{u.searchParams.delete('q');if(/^#search-/.test(u.hash))u.hash='';}
+      if(u.href!==location.href)history.replaceState(history.state,'',u.pathname+u.search+u.hash);
+    }catch(e){}
+  }
   function scrollToGrid(){
     try{var hd=document.querySelector('header.elementor-element-92c3014:not(.elementor-sticky__spacer)');
       var top=GRID.getBoundingClientRect().top+window.pageYOffset-(hd?hd.getBoundingClientRect().bottom:0)-8;
@@ -334,6 +345,7 @@
       if(d.type==='alive-gridmodel'&&d.model&&typeof d.model.q==='string'){
         INPUTS.forEach(function(i){if(document.activeElement!==i&&i.value!==d.model.q){i.value=d.model.q;
           var w=i.closest('.aps-sb');if(w)w.classList.toggle('has-q',!!d.model.q.trim());}});
+        searchUrl(d.model.q);
       }
     },false);
   }
