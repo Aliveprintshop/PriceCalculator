@@ -336,13 +336,18 @@
     GRID=document.getElementById('alive-frame');
     if(!GRID)return;
     document.body.classList.add('aps-onesearch');
-    function hello(){gridSend({type:'alive-ext-search'});}
+    /* A shared link (?q=nike+crewneck, even with the #part stripped by GHL) opens on that search:
+       the words are sent to the grid when it's ready, and the grid's empty report while it loads
+       doesn't wipe them from the bar or the address. */
+    var INIT_Q='';try{INIT_Q=(new URLSearchParams(location.search).get('q')||'').trim();}catch(e){}
+    function hello(){gridSend({type:'alive-ext-search'});if(INIT_Q)gridSend({type:'alive-grid-search',q:INIT_Q});}
     hello();GRID.addEventListener('load',hello);
     window.addEventListener('message',function(e){
       if(e.origin!==GRID_ORIGIN)return;var d=e.data||{};
       if(d.type==='alive-gridready')hello();
       /* the grid reports its search words (e.g. cleared by a category chip): show them in the bar */
       if(d.type==='alive-gridmodel'&&d.model&&typeof d.model.q==='string'){
+        if(INIT_Q){if(d.model.q.trim()===INIT_Q)INIT_Q='';else return;}
         INPUTS.forEach(function(i){if(document.activeElement!==i&&i.value!==d.model.q){i.value=d.model.q;
           var w=i.closest('.aps-sb');if(w)w.classList.toggle('has-q',!!d.model.q.trim());}});
         searchUrl(d.model.q);
