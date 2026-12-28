@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:13:30Z",
+ "generated_at": "2026-12-28T23:57:02Z",
  "source": "OTTO CAP public catalog",
  "product_count": 6,
  "products": [
@@ -755,23 +755,6 @@
       "gallery": [
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-1732-FB.medium.jpg",
        "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-1732-I.medium.jpg"
-      ]
-     }
-    },
-    {
-     "name": "Light Loden/Brown/Kelly/Natural",
-     "code": "18070531",
-     "hex": "#DFD2A8",
-     "otto_sku": "31-069-18070531-A",
-     "images": {
-      "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-F.medium.jpg",
-      "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-B.medium.jpg",
-      "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-F.medium.jpg",
-      "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-B.medium.jpg",
-      "side_model": null,
-      "gallery": [
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-FB.medium.jpg",
-       "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-I.medium.jpg"
       ]
      }
     },
