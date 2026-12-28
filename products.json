@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:45:41.136142+00:00",
+  "generated_at": "2026-12-28T23:59:01.538473+00:00",
   "source": "SanMar SFTP (ftp.sanmar.com) + custom-products.xlsx",
   "markup_percent": 50,
   "turnaround": {
@@ -795313,23 +795313,6 @@
             "gallery": [
               "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-1732-FB.medium.jpg",
               "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-1732-I.medium.jpg"
-            ]
-          }
-        },
-        {
-          "name": "Light Loden/Brown/Kelly/Natural",
-          "code": "18070531",
-          "hex": "#DFD2A8",
-          "otto_sku": "31-069-18070531-A",
-          "images": {
-            "front_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-F.medium.jpg",
-            "back_flat": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-B.medium.jpg",
-            "front_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-F.medium.jpg",
-            "back_model": "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-B.medium.jpg",
-            "side_model": null,
-            "gallery": [
-              "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-FB.medium.jpg",
-              "https://s3-us-west-2.amazonaws.com/ottocap/media/products/otto/31-069/31-069-18070531-I.medium.jpg"
             ]
           }
         },
