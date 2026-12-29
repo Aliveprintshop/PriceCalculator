@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:47:10.425845+00:00",
+  "generated_at": "2026-12-29T21:56:47.528631+00:00",
   "source": "SanMar SFTP (ftp.sanmar.com) + custom-products.xlsx",
   "markup_percent": 50,
   "turnaround": {
@@ -726087,17 +726087,17 @@
       "brand": "Hydro Flask",
       "category": "Drinkware",
       "subcategory": "",
-      "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
-      "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
+      "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk",
+      "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk",
       "features": [
         "{080102} VACUUM MUGS & TUMBLERS",
         "PRODUCT",
         "INLINE",
+        "DROP",
         "WATCH",
         "F00FA77321059FE0D0635BC833449DD1",
         "720A73E5C14EBEEC8E9EA90F252A11BA",
-        "2B598C22EAEE6F4B76DA94122B1E45F4",
-        "B17B6B6F8005340DD6C2B7215DC43188"
+        "2B598C22EAEE6F4B76DA94122B1E45F4"
       ],
       "available_sizes": [
         "Qty"
@@ -726121,6 +726121,27 @@
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93CSD_A_AR.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93CSD_A_BACK.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93CSD_A_BACK_HOLDING.jpg"
+            ]
+          },
+          "imprintBox": [
+            0.36,
+            0.5,
+            0.27,
+            0.33
+          ],
+          "_view": "_B_FR"
+        },
+        {
+          "name": "Black",
+          "hex": "#000000",
+          "sku": "1601-93BK",
+          "images": {
+            "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_B_FR.jpg",
+            "gallery": [
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_FR.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_AR-1.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_DET-1.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_BACK.jpg"
             ]
           },
           "imprintBox": [
@@ -726177,17 +726198,17 @@
       "brand": "Hydro Flask",
       "category": "Drinkware",
       "subcategory": "",
-      "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
-      "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk",
+      "description": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk",
+      "desc": "Whether your first sip is in the kitchen, car, or campsite, the 20 oz Coffee with Flex Sip Lid lets you enjoy your favorite brew leak-free. So, go ahead, start your day with confidence and know that your favorite beverage will be by your side. Fits under most coffee brewing systems. Use as a small at most coffee shops for less paper cup waste. Exterior is soft to the touch with comfortable handles. BPA-Free. 20oz. Handwash Only. Bulk Bulk",
       "features": [
         "{080102} VACUUM MUGS & TUMBLERS",
         "PRODUCT",
         "INLINE",
+        "DROP",
         "WATCH",
         "F00FA77321059FE0D0635BC833449DD1",
         "720A73E5C14EBEEC8E9EA90F252A11BA",
-        "2B598C22EAEE6F4B76DA94122B1E45F4",
-        "B17B6B6F8005340DD6C2B7215DC43188"
+        "2B598C22EAEE6F4B76DA94122B1E45F4"
       ],
       "available_sizes": [
         "Qty"
@@ -726211,6 +726232,27 @@
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93CSD_A_AR.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93CSD_A_BACK.jpg",
               "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93CSD_A_BACK_HOLDING.jpg"
+            ]
+          },
+          "imprintBox": [
+            0.36,
+            0.5,
+            0.27,
+            0.33
+          ],
+          "_view": "_B_FR"
+        },
+        {
+          "name": "Black",
+          "hex": "#000000",
+          "sku": "1601-93BK",
+          "images": {
+            "front_flat": "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_B_FR.jpg",
+            "gallery": [
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_FR.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_AR-1.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_D_DET-1.jpg",
+              "https://assets.pcna.com/t_PS_EXTRALARGE2/Images/1601-93BK_A_BACK.jpg"
             ]
           },
           "imprintBox": [
