@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:43:26Z",
+ "generated_at": "2026-12-29T21:45:09Z",
  "source": "AS Colour API v1",
  "brands": [
   "AS Colour"
@@ -6487,41 +6487,6 @@
      }
     },
     {
-     "name": "Seafoam",
-     "code": "SEAFOAM",
-     "hex": "#E6F3F4",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/18224/1114_SURF_CAP_SEAFOAM__85667.1786927330.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/18225/1114_SURF_CAP_SEAFOAM_BACK__08160.1786927330.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/18226/1114_SURF_CAP_SEAFOAM_SIDE__09480.1786927330.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/8792/1114_SURF_CAP_MAIN__41558.1716847810.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/8790/1114_SURF_CAP_FRONT__27149.1670213491.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/8791/1114_SURF_CAP_TURN__84468.1670213496.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       228,
-       275,
-       770,
-       761,
-       1000
-      ],
-      "b": [
-       232,
-       275,
-       768,
-       704,
-       1000
-      ]
-     }
-    },
-    {
      "name": "Smoke",
      "code": "SMOKE",
      "hex": "#98A0A5",
@@ -6657,41 +6622,6 @@
        275,
        777,
        756,
-       1000
-      ]
-     }
-    },
-    {
-     "name": "Topaz",
-     "code": "TOPAZ",
-     "hex": "#58AE95",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/18117/1114_SURF_CAP_TOPAZ__15095.1786927330.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/18118/1114_SURF_CAP_TOPAZ_BACK__21846.1786927330.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/18119/1114_SURF_CAP_TOPAZ_SIDE__07618.1786927330.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/8792/1114_SURF_CAP_MAIN__41558.1716847810.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/8790/1114_SURF_CAP_FRONT__27149.1670213491.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/136/images/8791/1114_SURF_CAP_TURN__84468.1670213496.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       228,
-       275,
-       770,
-       769,
-       1000
-      ],
-      "b": [
-       230,
-       275,
-       770,
-       706,
        1000
       ]
      }
@@ -56969,71 +56899,6 @@
    "decoration_spec_sheet": null
   },
   {
-   "style": "5102S",
-   "name": "AS Colour Stencil Hood. 5102S",
-   "brand": "AS Colour",
-   "category": "Sweatshirts/Fleece",
-   "subcategory": "Hooded Sweatshirts",
-   "description": "Pullover hood, inset sleeves, kangaroo pocket, lined hood, tonal shoestring drawcord, sleeve cuff ribbing, preshrunk to minimise shrinkage Saving approx. 4.5 500ml plastic bottles from landfill. Heavy weight, 10.3 oz, 80% cotton 20% recycled polyester anti-pill CVC fleece.",
-   "case_price": 21.75,
-   "case_sale_price": null,
-   "sale_start_date": null,
-   "sale_end_date": null,
-   "msrp": null,
-   "piece_weight_lbs": 2.43,
-   "product_status": "Regular",
-   "discontinued": false,
-   "available_sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL",
-    "2XL",
-    "3XL"
-   ],
-   "size_upcharges": {},
-   "colors": [
-    {
-     "name": "Blue Graphite",
-     "code": "BLUE GRAPHITE",
-     "hex": "#293038",
-     "pms": null,
-     "images": {
-      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1145/images/24945/5102_STENCIL_HOOD_BLUE_GRAPHITE__01242.1781485311.1280.1280.jpg?c=1",
-      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1145/images/24944/5102_STENCIL_HOOD_BLUE_GRAPHITE_BACK__66577.1781485311.1280.1280.jpg?c=1",
-      "front_model": null,
-      "back_model": null,
-      "side_model": null,
-      "gallery": [
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1145/images/25325/5102_STENCIL_HOOD_BLUE_GRAPHITE_MAIN__43081.1781485313.1280.1280.jpg?c=1",
-       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/1145/images/25326/5102_STENCIL_HOOD_BLUE_GRAPHITE_FRONT__35739.1781485313.1280.1280.jpg?c=1"
-      ]
-     },
-     "crop": {
-      "f": [
-       134,
-       36,
-       868,
-       980,
-       1000
-      ],
-      "b": [
-       134,
-       36,
-       868,
-       978,
-       1000
-      ]
-     }
-    }
-   ],
-   "source": "ascolour",
-   "vendor_style": "5102S",
-   "spec_sheet": null,
-   "decoration_spec_sheet": null
-  },
-  {
    "style": "5103",
    "name": "AS Colour Stencil Crew. 5103",
    "brand": "AS Colour",
@@ -70007,6 +69872,146 @@
    "source": "ascolour",
    "vendor_style": "5945",
    "spec_sheet": null,
+   "decoration_spec_sheet": null
+  },
+  {
+   "style": "5983",
+   "name": "AS Colour Canvas Shorts 20\". 5983",
+   "brand": "AS Colour",
+   "category": "Bottoms",
+   "subcategory": "Shorts",
+   "description": "Introducing the 20\" Canvas Shorts, built for durability and comfort. Made from heavy 100% cotton duck canvas, with multiple pockets, YKK hardware, and an elastic waistband. Preshrunk for lasting fit. Heavy weight, 10.8 oz, 100% cotton duck canvas.",
+   "case_price": 21.1,
+   "case_sale_price": null,
+   "sale_start_date": null,
+   "sale_end_date": null,
+   "msrp": null,
+   "piece_weight_lbs": 1.98,
+   "product_status": "Regular",
+   "discontinued": false,
+   "available_sizes": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "38",
+    "40"
+   ],
+   "size_upcharges": {},
+   "colors": [
+    {
+     "name": "Army",
+     "code": "ARMY",
+     "hex": "#4E4A36",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/25956/5983_CANVAS_SHORTS_ARMY__80778.1790910737.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/25957/5983_CANVAS_SHORTS_ARMY_BACK__44742.1790910737.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12094/5983_CANVAS_SHORTS_MAIN__88689.1694465822.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12065/5983_CANVAS_SHORTS_FRONT__24044.1694464342.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12068/5983_CANVAS_SHORTS_BACK__36224.1694465821.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12067/5983_CANVAS_SHORTS_SIDE__37746.1694465821.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12066/5983_CANVAS_SHORTS_TURN__67691.1694465821.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       99,
+       137,
+       906,
+       884,
+       1000
+      ],
+      "b": [
+       99,
+       146,
+       904,
+       887,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Black",
+     "code": "BLACK",
+     "hex": "#000000",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12069/5983_CANVAS_SHORTS_BLACK__91569.1790910737.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12070/5983_CANVAS_SHORTS_BLACK_BACK__21199.1790910737.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12094/5983_CANVAS_SHORTS_MAIN__88689.1694465822.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12065/5983_CANVAS_SHORTS_FRONT__24044.1694464342.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12068/5983_CANVAS_SHORTS_BACK__36224.1694465821.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12067/5983_CANVAS_SHORTS_SIDE__37746.1694465821.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12066/5983_CANVAS_SHORTS_TURN__67691.1694465821.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       98,
+       134,
+       899,
+       881,
+       1000
+      ],
+      "b": [
+       101,
+       140,
+       901,
+       880,
+       1000
+      ]
+     }
+    },
+    {
+     "name": "Walnut",
+     "code": "WALNUT",
+     "hex": "#6B5A4A",
+     "pms": null,
+     "images": {
+      "front_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/23036/5983_CANVAS_SHORTS_WALNUT__96794.1790910737.1280.1280.jpg?c=1",
+      "back_flat": "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/23037/5983_CANVAS_SHORTS_WALNUT_BACK__76858.1790910737.1280.1280.jpg?c=1",
+      "front_model": null,
+      "back_model": null,
+      "side_model": null,
+      "gallery": [
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12094/5983_CANVAS_SHORTS_MAIN__88689.1694465822.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12065/5983_CANVAS_SHORTS_FRONT__24044.1694464342.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12068/5983_CANVAS_SHORTS_BACK__36224.1694465821.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12067/5983_CANVAS_SHORTS_SIDE__37746.1694465821.1280.1280.jpg?c=1",
+       "https://cdn11.bigcommerce.com/s-hsi95a83fz/products/854/images/12066/5983_CANVAS_SHORTS_TURN__67691.1694465821.1280.1280.jpg?c=1"
+      ]
+     },
+     "crop": {
+      "f": [
+       99,
+       137,
+       906,
+       884,
+       1000
+      ],
+      "b": [
+       99,
+       146,
+       904,
+       887,
+       1000
+      ]
+     }
+    }
+   ],
+   "source": "ascolour",
+   "vendor_style": "5983",
+   "spec_sheet": "https://cdn11.bigcommerce.com/s-hsi95a83fz/product_images/uploaded_images/SPEC_SHEET/SPEC_SHEET_5983_US.pdf",
    "decoration_spec_sheet": null
   }
  ]
