@@ -335,7 +335,7 @@ body.extsearch .toolbar{display:none !important;}
   .brand-banner.promo-mobile-only{margin:0 !important;}
   .brand-banner.promo-mobile-only .promo-strip{display:flex;align-items:center;gap:8px;padding:8px 14px;background:#EEF4FC;color:#1F2937;font-size:13px;line-height:1.3;border-top:1px solid #E2EAF5;border-bottom:1px solid #E2EAF5;}
   .promo-strip svg{flex:none;width:16px;height:16px;color:#1F6FD1;}
-  .promo-strip b{color:#1F6FD1;}
+  .promo-strip b{color:#1A5DB0;}
 }
 </style>
 </head>
@@ -436,7 +436,7 @@ body.extsearch .toolbar{display:none !important;}
       <div class="results-count" id="results-count"></div>
       <div class="sort-wrap">
         <label class="sort-label" for="sort-select">Sort</label>
-        <select id="sort-select" class="sort-select" onchange="changeSort(this.value)">
+        <select id="sort-select" class="sort-select" aria-label="Sort products" onchange="changeSort(this.value)">
           <option value="featured">Featured</option>
           <option value="price-asc">Price: Low to High</option>
           <option value="price-desc">Price: High to Low</option>
