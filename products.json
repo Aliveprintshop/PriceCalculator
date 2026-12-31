@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:51:00.636579+00:00",
+  "generated_at": "2026-12-31T21:03:33.837133+00:00",
   "source": "SanMar SFTP (ftp.sanmar.com) + custom-products.xlsx",
   "markup_percent": 50,
   "turnaround": {
@@ -750012,6 +750012,7 @@
             "side_model": null,
             "gallery": []
           },
+          "upcharge": 4.5,
           "crop": {
             "f": [
               123,
@@ -750102,6 +750103,7 @@
             "side_model": null,
             "gallery": []
           },
+          "upcharge": 4.5,
           "crop": {
             "f": [
               131,
@@ -759270,6 +759272,7 @@
         "2XL"
       ],
       "size_upcharges": {
+        "XS": 6.34,
         "2XL": 0.5
       },
       "colors": [
@@ -769441,8 +769444,8 @@
         "3XL"
       ],
       "size_upcharges": {
-        "2XL": 1.69,
-        "3XL": 1.69
+        "3XL": 1.69,
+        "2XL": 1.69
       },
       "colors": [
         {
@@ -771464,39 +771467,6 @@
               238,
               983,
               764,
-              800
-            ]
-          }
-        },
-        {
-          "name": "Forest Camo",
-          "code": "98",
-          "hex": "#706B57",
-          "pms": null,
-          "images": {
-            "front_flat": "https://cdn.ssactivewear.com/Images/Color/79657_f_fl.jpg",
-            "back_flat": "https://cdn.ssactivewear.com/Images/Color/79657_b_fl.jpg",
-            "front_model": null,
-            "back_model": null,
-            "side_model": null,
-            "gallery": [
-              "https://cdn.ssactivewear.com/Images/Color/79657_d_fl.jpg"
-            ]
-          },
-          "upcharge": 5.13,
-          "crop": {
-            "f": [
-              14,
-              329,
-              998,
-              751,
-              800
-            ],
-            "b": [
-              19,
-              194,
-              983,
-              808,
               800
             ]
           }
@@ -780813,8 +780783,8 @@
         "3XL"
       ],
       "size_upcharges": {
-        "3XL": 2.0,
-        "2XL": 2.0
+        "2XL": 2.0,
+        "3XL": 2.0
       },
       "colors": [
         {
